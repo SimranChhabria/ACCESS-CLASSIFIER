@@ -1,0 +1,3904 @@
+col_name,annotation,category,unit
+PATIENT_ID,Metadata,Metadata,PATIENT_ID
+SAMPLE_ID,Metadata,Metadata,SAMPLE_ID
+MONTH_ADDED,Metadata,Metadata,MONTH_ADDED
+WEEK_ADDED,Metadata,Metadata,WEEK_ADDED
+GENE_PANEL,Other (Clinical),Other,GENE_PANEL
+CANCER_TYPE,Metadata,Metadata,CANCER_TYPE
+CANCER_TYPE_DETAILED,Metadata,Metadata,CANCER_TYPE_DETAILED
+SAMPLE_TYPE,Metadata,Metadata,SAMPLE_TYPE
+PRIMARY_SITE,Metadata,Metadata,PRIMARY_SITE
+METASTATIC_SITE,Metadata,Metadata,METASTATIC_SITE
+ANCESTRY_LABEL,Other (Clinical),Other,ANCESTRY_LABEL
+YOST_INDEX_IMPUTED_MEDIAN,Other (Clinical),Other,YOST_INDEX_IMPUTED_MEDIAN
+CURRENT_AGE_DEID,Other (Clinical),Other,CURRENT_AGE_DEID
+MSI_SCORE,Other (Clinical),Other,MSI_SCORE
+MSI_TYPE,Other (Clinical),Other,MSI_TYPE
+CVR_TMB_SCORE,Other (Mutation Burden),Other,CVR_TMB_SCORE
+Sex_F,Other (Clinical),Other,Sex_F
+Sample_Primary,Other (Clinical),Other,Sample_Primary
+Classification_Category,Metadata,Metadata,Classification_Category
+LogSNV_Mb,Other (Mutation Burden),Other,LogSNV_Mb
+LogINDEL_Mb,Other (Mutation Burden),Other,LogINDEL_Mb
+AKT1,Any Mutation,Mutation,AKT1
+ALK,Any Mutation,Mutation,ALK
+APC,Any Mutation,Mutation,APC
+AR,Any Mutation,Mutation,AR
+ARAF,Any Mutation,Mutation,ARAF
+ARID1A,Any Mutation,Mutation,ARID1A
+ARID2,Any Mutation,Mutation,ARID2
+ATM,Any Mutation,Mutation,ATM
+B2M,Any Mutation,Mutation,B2M
+BCL2,Any Mutation,Mutation,BCL2
+BCOR,Any Mutation,Mutation,BCOR
+BRAF,Any Mutation,Mutation,BRAF
+BRCA1,Any Mutation,Mutation,BRCA1
+BRCA2,Any Mutation,Mutation,BRCA2
+CARD11,Any Mutation,Mutation,CARD11
+CBFB,Any Mutation,Mutation,CBFB
+CCND1,Any Mutation,Mutation,CCND1
+CDH1,Any Mutation,Mutation,CDH1
+CDK4,Any Mutation,Mutation,CDK4
+CDKN2A,Any Mutation,Mutation,CDKN2A
+CIC,Any Mutation,Mutation,CIC
+CREBBP,Any Mutation,Mutation,CREBBP
+CTCF,Any Mutation,Mutation,CTCF
+CTNNB1,Any Mutation,Mutation,CTNNB1
+DICER1,Any Mutation,Mutation,DICER1
+DIS3,Any Mutation,Mutation,DIS3
+DNMT3A,Any Mutation,Mutation,DNMT3A
+EGFR,Any Mutation,Mutation,EGFR
+EIF1AX,Any Mutation,Mutation,EIF1AX
+EP300,Any Mutation,Mutation,EP300
+ERBB2,Any Mutation,Mutation,ERBB2
+ERBB3,Any Mutation,Mutation,ERBB3
+ERCC2,Any Mutation,Mutation,ERCC2
+ESR1,Any Mutation,Mutation,ESR1
+EZH2,Any Mutation,Mutation,EZH2
+FBXW7,Any Mutation,Mutation,FBXW7
+FGFR1,Any Mutation,Mutation,FGFR1
+FGFR2,Any Mutation,Mutation,FGFR2
+FGFR3,Any Mutation,Mutation,FGFR3
+FGFR4,Any Mutation,Mutation,FGFR4
+FLT3,Any Mutation,Mutation,FLT3
+FOXA1,Any Mutation,Mutation,FOXA1
+FOXL2,Any Mutation,Mutation,FOXL2
+FOXO1,Any Mutation,Mutation,FOXO1
+FUBP1,Any Mutation,Mutation,FUBP1
+GATA3,Any Mutation,Mutation,GATA3
+GNA11,Any Mutation,Mutation,GNA11
+GNAQ,Any Mutation,Mutation,GNAQ
+GNAS,Any Mutation,Mutation,GNAS
+H3-3A,Any Mutation,Mutation,H3-3A
+H3C2,Any Mutation,Mutation,H3C2
+HRAS,Any Mutation,Mutation,HRAS
+IDH1,Any Mutation,Mutation,IDH1
+IDH2,Any Mutation,Mutation,IDH2
+IKZF1,Any Mutation,Mutation,IKZF1
+INPPL1,Any Mutation,Mutation,INPPL1
+JAK1,Any Mutation,Mutation,JAK1
+KDM6A,Any Mutation,Mutation,KDM6A
+KEAP1,Any Mutation,Mutation,KEAP1
+KIT,Any Mutation,Mutation,KIT
+KNSTRN,Any Mutation,Mutation,KNSTRN
+KRAS,Any Mutation,Mutation,KRAS
+MAP2K1,Any Mutation,Mutation,MAP2K1
+MAPK1,Any Mutation,Mutation,MAPK1
+MAX,Any Mutation,Mutation,MAX
+MED12,Any Mutation,Mutation,MED12
+MET,Any Mutation,Mutation,MET
+MLH1,Any Mutation,Mutation,MLH1
+MSH2,Any Mutation,Mutation,MSH2
+MSH3,Any Mutation,Mutation,MSH3
+MSH6,Any Mutation,Mutation,MSH6
+MTOR,Any Mutation,Mutation,MTOR
+MYC,Any Mutation,Mutation,MYC
+MYCN,Any Mutation,Mutation,MYCN
+MYD88,Any Mutation,Mutation,MYD88
+MYOD1,Any Mutation,Mutation,MYOD1
+NF1,Any Mutation,Mutation,NF1
+NFE2L2,Any Mutation,Mutation,NFE2L2
+NOTCH1,Any Mutation,Mutation,NOTCH1
+NRAS,Any Mutation,Mutation,NRAS
+NTRK1,Any Mutation,Mutation,NTRK1
+NTRK2,Any Mutation,Mutation,NTRK2
+NTRK3,Any Mutation,Mutation,NTRK3
+NUP93,Any Mutation,Mutation,NUP93
+PAK5,Any Mutation,Mutation,PAK5
+PDGFRA,Any Mutation,Mutation,PDGFRA
+PIK3CA,Any Mutation,Mutation,PIK3CA
+PIK3CB,Any Mutation,Mutation,PIK3CB
+PIK3R1,Any Mutation,Mutation,PIK3R1
+PIK3R2,Any Mutation,Mutation,PIK3R2
+PMS2,Any Mutation,Mutation,PMS2
+POLE,Any Mutation,Mutation,POLE
+PPP2R1A,Any Mutation,Mutation,PPP2R1A
+PPP6C,Any Mutation,Mutation,PPP6C
+PRKCI,Any Mutation,Mutation,PRKCI
+PTCH1,Any Mutation,Mutation,PTCH1
+PTEN,Any Mutation,Mutation,PTEN
+PTPN11,Any Mutation,Mutation,PTPN11
+RAC1,Any Mutation,Mutation,RAC1
+RAF1,Any Mutation,Mutation,RAF1
+RB1,Any Mutation,Mutation,RB1
+RET,Any Mutation,Mutation,RET
+RHOA,Any Mutation,Mutation,RHOA
+RIT1,Any Mutation,Mutation,RIT1
+ROS1,Any Mutation,Mutation,ROS1
+RRAS2,Any Mutation,Mutation,RRAS2
+RXRA,Any Mutation,Mutation,RXRA
+SETD2,Any Mutation,Mutation,SETD2
+SF3B1,Any Mutation,Mutation,SF3B1
+SMAD3,Any Mutation,Mutation,SMAD3
+SMAD4,Any Mutation,Mutation,SMAD4
+SMARCA4,Any Mutation,Mutation,SMARCA4
+SMARCB1,Any Mutation,Mutation,SMARCB1
+SOS1,Any Mutation,Mutation,SOS1
+SPOP,Any Mutation,Mutation,SPOP
+STAT3,Any Mutation,Mutation,STAT3
+STK11,Any Mutation,Mutation,STK11
+STK19,Any Mutation,Mutation,STK19
+TCF7L2,Any Mutation,Mutation,TCF7L2
+TERT,Any Mutation,Mutation,TERT
+TERTp,Promoter Mutation,Mutation,TERT
+TGFBR1,Any Mutation,Mutation,TGFBR1
+TGFBR2,Any Mutation,Mutation,TGFBR2
+TP53,Any Mutation,Mutation,TP53
+TP63,Any Mutation,Mutation,TP63
+TSC1,Any Mutation,Mutation,TSC1
+TSC2,Any Mutation,Mutation,TSC2
+U2AF1,Any Mutation,Mutation,U2AF1
+VHL,Any Mutation,Mutation,VHL
+XPO1,Any Mutation,Mutation,XPO1
+AKT1_TRUNC,Truncating Mutation,Mutation,AKT1
+ALK_TRUNC,Truncating Mutation,Mutation,ALK
+APC_TRUNC,Truncating Mutation,Mutation,APC
+AR_TRUNC,Truncating Mutation,Mutation,AR
+ARAF_TRUNC,Truncating Mutation,Mutation,ARAF
+ARID1A_TRUNC,Truncating Mutation,Mutation,ARID1A
+ARID2_TRUNC,Truncating Mutation,Mutation,ARID2
+ATM_TRUNC,Truncating Mutation,Mutation,ATM
+B2M_TRUNC,Truncating Mutation,Mutation,B2M
+BCL2_TRUNC,Truncating Mutation,Mutation,BCL2
+BCOR_TRUNC,Truncating Mutation,Mutation,BCOR
+BRAF_TRUNC,Truncating Mutation,Mutation,BRAF
+BRCA1_TRUNC,Truncating Mutation,Mutation,BRCA1
+BRCA2_TRUNC,Truncating Mutation,Mutation,BRCA2
+CARD11_TRUNC,Truncating Mutation,Mutation,CARD11
+CBFB_TRUNC,Truncating Mutation,Mutation,CBFB
+CCND1_TRUNC,Truncating Mutation,Mutation,CCND1
+CDH1_TRUNC,Truncating Mutation,Mutation,CDH1
+CDK4_TRUNC,Truncating Mutation,Mutation,CDK4
+CDKN2A_TRUNC,Truncating Mutation,Mutation,CDKN2A
+CIC_TRUNC,Truncating Mutation,Mutation,CIC
+CREBBP_TRUNC,Truncating Mutation,Mutation,CREBBP
+CTCF_TRUNC,Truncating Mutation,Mutation,CTCF
+CTNNB1_TRUNC,Truncating Mutation,Mutation,CTNNB1
+DICER1_TRUNC,Truncating Mutation,Mutation,DICER1
+DIS3_TRUNC,Truncating Mutation,Mutation,DIS3
+DNMT3A_TRUNC,Truncating Mutation,Mutation,DNMT3A
+EGFR_TRUNC,Truncating Mutation,Mutation,EGFR
+EIF1AX_TRUNC,Truncating Mutation,Mutation,EIF1AX
+EP300_TRUNC,Truncating Mutation,Mutation,EP300
+ERBB2_TRUNC,Truncating Mutation,Mutation,ERBB2
+ERBB3_TRUNC,Truncating Mutation,Mutation,ERBB3
+ERCC2_TRUNC,Truncating Mutation,Mutation,ERCC2
+ESR1_TRUNC,Truncating Mutation,Mutation,ESR1
+EZH2_TRUNC,Truncating Mutation,Mutation,EZH2
+FBXW7_TRUNC,Truncating Mutation,Mutation,FBXW7
+FGFR1_TRUNC,Truncating Mutation,Mutation,FGFR1
+FGFR2_TRUNC,Truncating Mutation,Mutation,FGFR2
+FGFR3_TRUNC,Truncating Mutation,Mutation,FGFR3
+FGFR4_TRUNC,Truncating Mutation,Mutation,FGFR4
+FLT3_TRUNC,Truncating Mutation,Mutation,FLT3
+FOXA1_TRUNC,Truncating Mutation,Mutation,FOXA1
+FOXL2_TRUNC,Truncating Mutation,Mutation,FOXL2
+FOXO1_TRUNC,Truncating Mutation,Mutation,FOXO1
+FUBP1_TRUNC,Truncating Mutation,Mutation,FUBP1
+GATA3_TRUNC,Truncating Mutation,Mutation,GATA3
+GNA11_TRUNC,Truncating Mutation,Mutation,GNA11
+GNAQ_TRUNC,Truncating Mutation,Mutation,GNAQ
+GNAS_TRUNC,Truncating Mutation,Mutation,GNAS
+H3-3A_TRUNC,Truncating Mutation,Mutation,H3-3A
+H3C2_TRUNC,Truncating Mutation,Mutation,H3C2
+HRAS_TRUNC,Truncating Mutation,Mutation,HRAS
+IDH1_TRUNC,Truncating Mutation,Mutation,IDH1
+IDH2_TRUNC,Truncating Mutation,Mutation,IDH2
+IKZF1_TRUNC,Truncating Mutation,Mutation,IKZF1
+INPPL1_TRUNC,Truncating Mutation,Mutation,INPPL1
+JAK1_TRUNC,Truncating Mutation,Mutation,JAK1
+KDM6A_TRUNC,Truncating Mutation,Mutation,KDM6A
+KEAP1_TRUNC,Truncating Mutation,Mutation,KEAP1
+KIT_TRUNC,Truncating Mutation,Mutation,KIT
+KNSTRN_TRUNC,Truncating Mutation,Mutation,KNSTRN
+KRAS_TRUNC,Truncating Mutation,Mutation,KRAS
+MAP2K1_TRUNC,Truncating Mutation,Mutation,MAP2K1
+MAPK1_TRUNC,Truncating Mutation,Mutation,MAPK1
+MAX_TRUNC,Truncating Mutation,Mutation,MAX
+MED12_TRUNC,Truncating Mutation,Mutation,MED12
+MET_TRUNC,Truncating Mutation,Mutation,MET
+MLH1_TRUNC,Truncating Mutation,Mutation,MLH1
+MSH2_TRUNC,Truncating Mutation,Mutation,MSH2
+MSH3_TRUNC,Truncating Mutation,Mutation,MSH3
+MSH6_TRUNC,Truncating Mutation,Mutation,MSH6
+MTOR_TRUNC,Truncating Mutation,Mutation,MTOR
+MYC_TRUNC,Truncating Mutation,Mutation,MYC
+MYCN_TRUNC,Truncating Mutation,Mutation,MYCN
+MYD88_TRUNC,Truncating Mutation,Mutation,MYD88
+MYOD1_TRUNC,Truncating Mutation,Mutation,MYOD1
+NF1_TRUNC,Truncating Mutation,Mutation,NF1
+NFE2L2_TRUNC,Truncating Mutation,Mutation,NFE2L2
+NOTCH1_TRUNC,Truncating Mutation,Mutation,NOTCH1
+NRAS_TRUNC,Truncating Mutation,Mutation,NRAS
+NTRK1_TRUNC,Truncating Mutation,Mutation,NTRK1
+NTRK2_TRUNC,Truncating Mutation,Mutation,NTRK2
+NTRK3_TRUNC,Truncating Mutation,Mutation,NTRK3
+NUP93_TRUNC,Truncating Mutation,Mutation,NUP93
+PAK5_TRUNC,Truncating Mutation,Mutation,PAK5
+PDGFRA_TRUNC,Truncating Mutation,Mutation,PDGFRA
+PIK3CA_TRUNC,Truncating Mutation,Mutation,PIK3CA
+PIK3CB_TRUNC,Truncating Mutation,Mutation,PIK3CB
+PIK3R1_TRUNC,Truncating Mutation,Mutation,PIK3R1
+PIK3R2_TRUNC,Truncating Mutation,Mutation,PIK3R2
+PMS2_TRUNC,Truncating Mutation,Mutation,PMS2
+POLE_TRUNC,Truncating Mutation,Mutation,POLE
+PPP2R1A_TRUNC,Truncating Mutation,Mutation,PPP2R1A
+PPP6C_TRUNC,Truncating Mutation,Mutation,PPP6C
+PRKCI_TRUNC,Truncating Mutation,Mutation,PRKCI
+PTCH1_TRUNC,Truncating Mutation,Mutation,PTCH1
+PTEN_TRUNC,Truncating Mutation,Mutation,PTEN
+PTPN11_TRUNC,Truncating Mutation,Mutation,PTPN11
+RAC1_TRUNC,Truncating Mutation,Mutation,RAC1
+RAF1_TRUNC,Truncating Mutation,Mutation,RAF1
+RB1_TRUNC,Truncating Mutation,Mutation,RB1
+RET_TRUNC,Truncating Mutation,Mutation,RET
+RHOA_TRUNC,Truncating Mutation,Mutation,RHOA
+RIT1_TRUNC,Truncating Mutation,Mutation,RIT1
+ROS1_TRUNC,Truncating Mutation,Mutation,ROS1
+RRAS2_TRUNC,Truncating Mutation,Mutation,RRAS2
+RXRA_TRUNC,Truncating Mutation,Mutation,RXRA
+SETD2_TRUNC,Truncating Mutation,Mutation,SETD2
+SF3B1_TRUNC,Truncating Mutation,Mutation,SF3B1
+SMAD3_TRUNC,Truncating Mutation,Mutation,SMAD3
+SMAD4_TRUNC,Truncating Mutation,Mutation,SMAD4
+SMARCA4_TRUNC,Truncating Mutation,Mutation,SMARCA4
+SMARCB1_TRUNC,Truncating Mutation,Mutation,SMARCB1
+SOS1_TRUNC,Truncating Mutation,Mutation,SOS1
+SPOP_TRUNC,Truncating Mutation,Mutation,SPOP
+STAT3_TRUNC,Truncating Mutation,Mutation,STAT3
+STK11_TRUNC,Truncating Mutation,Mutation,STK11
+STK19_TRUNC,Truncating Mutation,Mutation,STK19
+TCF7L2_TRUNC,Truncating Mutation,Mutation,TCF7L2
+TERT_TRUNC,Truncating Mutation,Mutation,TERT
+TGFBR1_TRUNC,Truncating Mutation,Mutation,TGFBR1
+TGFBR2_TRUNC,Truncating Mutation,Mutation,TGFBR2
+TP53_TRUNC,Truncating Mutation,Mutation,TP53
+TP63_TRUNC,Truncating Mutation,Mutation,TP63
+TSC1_TRUNC,Truncating Mutation,Mutation,TSC1
+TSC2_TRUNC,Truncating Mutation,Mutation,TSC2
+U2AF1_TRUNC,Truncating Mutation,Mutation,U2AF1
+VHL_TRUNC,Truncating Mutation,Mutation,VHL
+XPO1_TRUNC,Truncating Mutation,Mutation,XPO1
+AKT1_hotspot,Gene Specific Hotspot,Hotspots,AKT1
+ALK_hotspot,Gene Specific Hotspot,Hotspots,ALK
+APC_hotspot,Gene Specific Hotspot,Hotspots,APC
+AR_hotspot,Gene Specific Hotspot,Hotspots,AR
+ARAF_hotspot,Gene Specific Hotspot,Hotspots,ARAF
+ARID1A_hotspot,Gene Specific Hotspot,Hotspots,ARID1A
+ARID2_hotspot,Gene Specific Hotspot,Hotspots,ARID2
+ATM_hotspot,Gene Specific Hotspot,Hotspots,ATM
+B2M_hotspot,Gene Specific Hotspot,Hotspots,B2M
+BCL2_hotspot,Gene Specific Hotspot,Hotspots,BCL2
+BCOR_hotspot,Gene Specific Hotspot,Hotspots,BCOR
+BRAF_hotspot,Gene Specific Hotspot,Hotspots,BRAF
+BRCA2_hotspot,Gene Specific Hotspot,Hotspots,BRCA2
+CARD11_hotspot,Gene Specific Hotspot,Hotspots,CARD11
+CBFB_hotspot,Gene Specific Hotspot,Hotspots,CBFB
+CCND1_hotspot,Gene Specific Hotspot,Hotspots,CCND1
+CDH1_hotspot,Gene Specific Hotspot,Hotspots,CDH1
+CDK4_hotspot,Gene Specific Hotspot,Hotspots,CDK4
+CDKN2A_hotspot,Gene Specific Hotspot,Hotspots,CDKN2A
+CIC_hotspot,Gene Specific Hotspot,Hotspots,CIC
+CREBBP_hotspot,Gene Specific Hotspot,Hotspots,CREBBP
+CTCF_hotspot,Gene Specific Hotspot,Hotspots,CTCF
+CTNNB1_hotspot,Gene Specific Hotspot,Hotspots,CTNNB1
+DICER1_hotspot,Gene Specific Hotspot,Hotspots,DICER1
+DIS3_hotspot,Gene Specific Hotspot,Hotspots,DIS3
+DNMT3A_hotspot,Gene Specific Hotspot,Hotspots,DNMT3A
+EGFR_hotspot,Gene Specific Hotspot,Hotspots,EGFR
+EIF1AX_hotspot,Gene Specific Hotspot,Hotspots,EIF1AX
+EP300_hotspot,Gene Specific Hotspot,Hotspots,EP300
+ERBB2_hotspot,Gene Specific Hotspot,Hotspots,ERBB2
+ERBB3_hotspot,Gene Specific Hotspot,Hotspots,ERBB3
+ERCC2_hotspot,Gene Specific Hotspot,Hotspots,ERCC2
+ESR1_hotspot,Gene Specific Hotspot,Hotspots,ESR1
+EZH2_hotspot,Gene Specific Hotspot,Hotspots,EZH2
+FBXW7_hotspot,Gene Specific Hotspot,Hotspots,FBXW7
+FGFR1_hotspot,Gene Specific Hotspot,Hotspots,FGFR1
+FGFR2_hotspot,Gene Specific Hotspot,Hotspots,FGFR2
+FGFR3_hotspot,Gene Specific Hotspot,Hotspots,FGFR3
+FGFR4_hotspot,Gene Specific Hotspot,Hotspots,FGFR4
+FOXA1_hotspot,Gene Specific Hotspot,Hotspots,FOXA1
+FOXL2_hotspot,Gene Specific Hotspot,Hotspots,FOXL2
+FOXO1_hotspot,Gene Specific Hotspot,Hotspots,FOXO1
+FUBP1_hotspot,Gene Specific Hotspot,Hotspots,FUBP1
+GATA3_hotspot,Gene Specific Hotspot,Hotspots,GATA3
+GNA11_hotspot,Gene Specific Hotspot,Hotspots,GNA11
+GNAQ_hotspot,Gene Specific Hotspot,Hotspots,GNAQ
+GNAS_hotspot,Gene Specific Hotspot,Hotspots,GNAS
+HRAS_hotspot,Gene Specific Hotspot,Hotspots,HRAS
+IDH1_hotspot,Gene Specific Hotspot,Hotspots,IDH1
+IDH2_hotspot,Gene Specific Hotspot,Hotspots,IDH2
+IKZF1_hotspot,Gene Specific Hotspot,Hotspots,IKZF1
+INPPL1_hotspot,Gene Specific Hotspot,Hotspots,INPPL1
+JAK1_hotspot,Gene Specific Hotspot,Hotspots,JAK1
+KDM6A_hotspot,Gene Specific Hotspot,Hotspots,KDM6A
+KEAP1_hotspot,Gene Specific Hotspot,Hotspots,KEAP1
+KIT_hotspot,Gene Specific Hotspot,Hotspots,KIT
+KNSTRN_hotspot,Gene Specific Hotspot,Hotspots,KNSTRN
+KRAS_hotspot,Gene Specific Hotspot,Hotspots,KRAS
+MAP2K1_hotspot,Gene Specific Hotspot,Hotspots,MAP2K1
+MAPK1_hotspot,Gene Specific Hotspot,Hotspots,MAPK1
+MAX_hotspot,Gene Specific Hotspot,Hotspots,MAX
+MED12_hotspot,Gene Specific Hotspot,Hotspots,MED12
+MET_hotspot,Gene Specific Hotspot,Hotspots,MET
+MSH2_hotspot,Gene Specific Hotspot,Hotspots,MSH2
+MTOR_hotspot,Gene Specific Hotspot,Hotspots,MTOR
+MYC_hotspot,Gene Specific Hotspot,Hotspots,MYC
+MYCN_hotspot,Gene Specific Hotspot,Hotspots,MYCN
+MYD88_hotspot,Gene Specific Hotspot,Hotspots,MYD88
+MYOD1_hotspot,Gene Specific Hotspot,Hotspots,MYOD1
+NF1_hotspot,Gene Specific Hotspot,Hotspots,NF1
+NFE2L2_hotspot,Gene Specific Hotspot,Hotspots,NFE2L2
+NOTCH1_hotspot,Gene Specific Hotspot,Hotspots,NOTCH1
+NRAS_hotspot,Gene Specific Hotspot,Hotspots,NRAS
+NUP93_hotspot,Gene Specific Hotspot,Hotspots,NUP93
+PDGFRA_hotspot,Gene Specific Hotspot,Hotspots,PDGFRA
+PIK3CA_hotspot,Gene Specific Hotspot,Hotspots,PIK3CA
+PIK3CB_hotspot,Gene Specific Hotspot,Hotspots,PIK3CB
+PIK3R1_hotspot,Gene Specific Hotspot,Hotspots,PIK3R1
+PIK3R2_hotspot,Gene Specific Hotspot,Hotspots,PIK3R2
+PMS2_hotspot,Gene Specific Hotspot,Hotspots,PMS2
+POLE_hotspot,Gene Specific Hotspot,Hotspots,POLE
+PPP2R1A_hotspot,Gene Specific Hotspot,Hotspots,PPP2R1A
+PPP6C_hotspot,Gene Specific Hotspot,Hotspots,PPP6C
+PRKCI_hotspot,Gene Specific Hotspot,Hotspots,PRKCI
+PTEN_hotspot,Gene Specific Hotspot,Hotspots,PTEN
+PTPN11_hotspot,Gene Specific Hotspot,Hotspots,PTPN11
+RAC1_hotspot,Gene Specific Hotspot,Hotspots,RAC1
+RAF1_hotspot,Gene Specific Hotspot,Hotspots,RAF1
+RB1_hotspot,Gene Specific Hotspot,Hotspots,RB1
+RET_hotspot,Gene Specific Hotspot,Hotspots,RET
+RHOA_hotspot,Gene Specific Hotspot,Hotspots,RHOA
+RIT1_hotspot,Gene Specific Hotspot,Hotspots,RIT1
+RRAS2_hotspot,Gene Specific Hotspot,Hotspots,RRAS2
+RXRA_hotspot,Gene Specific Hotspot,Hotspots,RXRA
+SETD2_hotspot,Gene Specific Hotspot,Hotspots,SETD2
+SF3B1_hotspot,Gene Specific Hotspot,Hotspots,SF3B1
+SMAD3_hotspot,Gene Specific Hotspot,Hotspots,SMAD3
+SMAD4_hotspot,Gene Specific Hotspot,Hotspots,SMAD4
+SMARCA4_hotspot,Gene Specific Hotspot,Hotspots,SMARCA4
+SMARCB1_hotspot,Gene Specific Hotspot,Hotspots,SMARCB1
+SOS1_hotspot,Gene Specific Hotspot,Hotspots,SOS1
+SPOP_hotspot,Gene Specific Hotspot,Hotspots,SPOP
+STAT3_hotspot,Gene Specific Hotspot,Hotspots,STAT3
+STK11_hotspot,Gene Specific Hotspot,Hotspots,STK11
+STK19_hotspot,Gene Specific Hotspot,Hotspots,STK19
+TCF7L2_hotspot,Gene Specific Hotspot,Hotspots,TCF7L2
+TGFBR1_hotspot,Gene Specific Hotspot,Hotspots,TGFBR1
+TGFBR2_hotspot,Gene Specific Hotspot,Hotspots,TGFBR2
+TP53_hotspot,Gene Specific Hotspot,Hotspots,TP53
+TP63_hotspot,Gene Specific Hotspot,Hotspots,TP63
+TSC1_hotspot,Gene Specific Hotspot,Hotspots,TSC1
+U2AF1_hotspot,Gene Specific Hotspot,Hotspots,U2AF1
+VHL_hotspot,Gene Specific Hotspot,Hotspots,VHL
+XPO1_hotspot,Gene Specific Hotspot,Hotspots,XPO1
+AKT1.D323G,Allele Specific Hotspot,Hotspots,AKT1
+AKT1.D323N,Allele Specific Hotspot,Hotspots,AKT1
+AKT1.D323Y,Allele Specific Hotspot,Hotspots,AKT1
+AKT1.E17*,Allele Specific Hotspot,Hotspots,AKT1
+AKT1.E17K,Allele Specific Hotspot,Hotspots,AKT1
+AKT1.L52H,Allele Specific Hotspot,Hotspots,AKT1
+AKT1.L52R,Allele Specific Hotspot,Hotspots,AKT1
+AKT1.P68_C77dup,Allele Specific Hotspot,Hotspots,AKT1
+AKT1.Q79K,Allele Specific Hotspot,Hotspots,AKT1
+AKT1.T65_I75dup,Allele Specific Hotspot,Hotspots,AKT1
+ALK.F1174C,Allele Specific Hotspot,Hotspots,ALK
+ALK.F1174L,Allele Specific Hotspot,Hotspots,ALK
+ALK.F1174V,Allele Specific Hotspot,Hotspots,ALK
+ALK.F1245I,Allele Specific Hotspot,Hotspots,ALK
+ALK.F1245V,Allele Specific Hotspot,Hotspots,ALK
+ALK.R1275*,Allele Specific Hotspot,Hotspots,ALK
+ALK.R1275L,Allele Specific Hotspot,Hotspots,ALK
+ALK.R1275Q,Allele Specific Hotspot,Hotspots,ALK
+ALK.R395H,Allele Specific Hotspot,Hotspots,ALK
+ALK.R401*,Allele Specific Hotspot,Hotspots,ALK
+ALK.R401L,Allele Specific Hotspot,Hotspots,ALK
+ALK.R401Q,Allele Specific Hotspot,Hotspots,ALK
+APC.E1353*,Allele Specific Hotspot,Hotspots,APC
+APC.E1379*,Allele Specific Hotspot,Hotspots,APC
+APC.E1397*,Allele Specific Hotspot,Hotspots,APC
+APC.E1408*,Allele Specific Hotspot,Hotspots,APC
+APC.Q1294*,Allele Specific Hotspot,Hotspots,APC
+APC.Q1303*,Allele Specific Hotspot,Hotspots,APC
+APC.Q1328*,Allele Specific Hotspot,Hotspots,APC
+APC.Q1338*,Allele Specific Hotspot,Hotspots,APC
+APC.Q1367*,Allele Specific Hotspot,Hotspots,APC
+APC.Q1367E,Allele Specific Hotspot,Hotspots,APC
+APC.Q1378*,Allele Specific Hotspot,Hotspots,APC
+APC.Q1406*,Allele Specific Hotspot,Hotspots,APC
+APC.Q1406H,Allele Specific Hotspot,Hotspots,APC
+APC.Q1429*,Allele Specific Hotspot,Hotspots,APC
+APC.R213*,Allele Specific Hotspot,Hotspots,APC
+APC.S1315*,Allele Specific Hotspot,Hotspots,APC
+APC.Y935*,Allele Specific Hotspot,Hotspots,APC
+ARAF.P216L,Allele Specific Hotspot,Hotspots,ARAF
+ARAF.P216R,Allele Specific Hotspot,Hotspots,ARAF
+ARAF.S214A,Allele Specific Hotspot,Hotspots,ARAF
+ARAF.S214C,Allele Specific Hotspot,Hotspots,ARAF
+ARAF.S214F,Allele Specific Hotspot,Hotspots,ARAF
+ARAF.S214P,Allele Specific Hotspot,Hotspots,ARAF
+ARAF.S214Y,Allele Specific Hotspot,Hotspots,ARAF
+ARID1A.G2087E,Allele Specific Hotspot,Hotspots,ARID1A
+ARID1A.G2087R,Allele Specific Hotspot,Hotspots,ARID1A
+ARID1A.Q1142*,Allele Specific Hotspot,Hotspots,ARID1A
+ARID1A.R1276*,Allele Specific Hotspot,Hotspots,ARID1A
+ARID1A.R1276Q,Allele Specific Hotspot,Hotspots,ARID1A
+ARID1A.R1335*,Allele Specific Hotspot,Hotspots,ARID1A
+ARID1A.R1461*,Allele Specific Hotspot,Hotspots,ARID1A
+ARID1A.R1461Q,Allele Specific Hotspot,Hotspots,ARID1A
+ARID1A.R1721*,Allele Specific Hotspot,Hotspots,ARID1A
+ARID1A.R1722*,Allele Specific Hotspot,Hotspots,ARID1A
+ARID1A.R1989*,Allele Specific Hotspot,Hotspots,ARID1A
+ARID1A.R1989Q,Allele Specific Hotspot,Hotspots,ARID1A
+ARID1A.R2158*,Allele Specific Hotspot,Hotspots,ARID1A
+ARID1A.R2158Q,Allele Specific Hotspot,Hotspots,ARID1A
+ARID1A.R693*,Allele Specific Hotspot,Hotspots,ARID1A
+ARID1A.X911_splice,Allele Specific Hotspot,Hotspots,ARID1A
+ARID2.R314C,Allele Specific Hotspot,Hotspots,ARID2
+ARID2.R314S,Allele Specific Hotspot,Hotspots,ARID2
+ARID2.S297F,Allele Specific Hotspot,Hotspots,ARID2
+AR.H875Y,Allele Specific Hotspot,Hotspots,AR
+AR.L702H,Allele Specific Hotspot,Hotspots,AR
+AR.T878A,Allele Specific Hotspot,Hotspots,AR
+AR.T878S,Allele Specific Hotspot,Hotspots,AR
+AR.W742C,Allele Specific Hotspot,Hotspots,AR
+AR.W742L,Allele Specific Hotspot,Hotspots,AR
+ATM.I2888L,Allele Specific Hotspot,Hotspots,ATM
+ATM.I2888T,Allele Specific Hotspot,Hotspots,ATM
+ATM.L2890I,Allele Specific Hotspot,Hotspots,ATM
+ATM.L2890P,Allele Specific Hotspot,Hotspots,ATM
+ATM.L2890V,Allele Specific Hotspot,Hotspots,ATM
+ATM.N2875S,Allele Specific Hotspot,Hotspots,ATM
+ATM.R1466*,Allele Specific Hotspot,Hotspots,ATM
+ATM.R1466P,Allele Specific Hotspot,Hotspots,ATM
+ATM.R1466Q,Allele Specific Hotspot,Hotspots,ATM
+ATM.R250*,Allele Specific Hotspot,Hotspots,ATM
+ATM.R2832C,Allele Specific Hotspot,Hotspots,ATM
+ATM.R3008C,Allele Specific Hotspot,Hotspots,ATM
+ATM.R3008H,Allele Specific Hotspot,Hotspots,ATM
+ATM.R3008L,Allele Specific Hotspot,Hotspots,ATM
+ATM.R337C,Allele Specific Hotspot,Hotspots,ATM
+ATM.R337H,Allele Specific Hotspot,Hotspots,ATM
+B2M.L12P,Allele Specific Hotspot,Hotspots,B2M
+B2M.L12Q,Allele Specific Hotspot,Hotspots,B2M
+B2M.L7*,Allele Specific Hotspot,Hotspots,B2M
+B2M.L7S,Allele Specific Hotspot,Hotspots,B2M
+B2M.X23_splice,Allele Specific Hotspot,Hotspots,B2M
+BCL2.A131D,Allele Specific Hotspot,Hotspots,BCL2
+BCL2.A131V,Allele Specific Hotspot,Hotspots,BCL2
+BCL2.K22*,Allele Specific Hotspot,Hotspots,BCL2
+BCL2.N172S,Allele Specific Hotspot,Hotspots,BCL2
+BCOR.N1459S,Allele Specific Hotspot,Hotspots,BCOR
+BRAF.D594E,Allele Specific Hotspot,Hotspots,BRAF
+BRAF.D594G,Allele Specific Hotspot,Hotspots,BRAF
+BRAF.D594H,Allele Specific Hotspot,Hotspots,BRAF
+BRAF.D594N,Allele Specific Hotspot,Hotspots,BRAF
+BRAF.D594V,Allele Specific Hotspot,Hotspots,BRAF
+BRAF.D594Y,Allele Specific Hotspot,Hotspots,BRAF
+BRAF.F595L,Allele Specific Hotspot,Hotspots,BRAF
+BRAF.G464V,Allele Specific Hotspot,Hotspots,BRAF
+BRAF.G466A,Allele Specific Hotspot,Hotspots,BRAF
+BRAF.G466E,Allele Specific Hotspot,Hotspots,BRAF
+BRAF.G466V,Allele Specific Hotspot,Hotspots,BRAF
+BRAF.G469A,Allele Specific Hotspot,Hotspots,BRAF
+BRAF.G469E,Allele Specific Hotspot,Hotspots,BRAF
+BRAF.G469R,Allele Specific Hotspot,Hotspots,BRAF
+BRAF.G469S,Allele Specific Hotspot,Hotspots,BRAF
+BRAF.G469V,Allele Specific Hotspot,Hotspots,BRAF
+BRAF.G596C,Allele Specific Hotspot,Hotspots,BRAF
+BRAF.G596D,Allele Specific Hotspot,Hotspots,BRAF
+BRAF.G596R,Allele Specific Hotspot,Hotspots,BRAF
+BRAF.G596S,Allele Specific Hotspot,Hotspots,BRAF
+BRAF.G596V,Allele Specific Hotspot,Hotspots,BRAF
+BRAF.I592_A598dup,Allele Specific Hotspot,Hotspots,BRAF
+BRAF.K601E,Allele Specific Hotspot,Hotspots,BRAF
+BRAF.K601N,Allele Specific Hotspot,Hotspots,BRAF
+BRAF.L485F,Allele Specific Hotspot,Hotspots,BRAF
+BRAF.L485W,Allele Specific Hotspot,Hotspots,BRAF
+BRAF.L505H,Allele Specific Hotspot,Hotspots,BRAF
+BRAF.L597Q,Allele Specific Hotspot,Hotspots,BRAF
+BRAF.L597R,Allele Specific Hotspot,Hotspots,BRAF
+BRAF.L597S,Allele Specific Hotspot,Hotspots,BRAF
+BRAF.L597V,Allele Specific Hotspot,Hotspots,BRAF
+BRAF.N486_A489delinsK,Allele Specific Hotspot,Hotspots,BRAF
+BRAF.N486_P490del,Allele Specific Hotspot,Hotspots,BRAF
+BRAF.N581D,Allele Specific Hotspot,Hotspots,BRAF
+BRAF.N581H,Allele Specific Hotspot,Hotspots,BRAF
+BRAF.N581I,Allele Specific Hotspot,Hotspots,BRAF
+BRAF.N581S,Allele Specific Hotspot,Hotspots,BRAF
+BRAF.N581T,Allele Specific Hotspot,Hotspots,BRAF
+BRAF.N581Y,Allele Specific Hotspot,Hotspots,BRAF
+BRAF.P490_Q494del,Allele Specific Hotspot,Hotspots,BRAF
+BRAF.S467L,Allele Specific Hotspot,Hotspots,BRAF
+BRAF.T599dup,Allele Specific Hotspot,Hotspots,BRAF
+BRAF.V471I,Allele Specific Hotspot,Hotspots,BRAF
+BRAF.V600E,Allele Specific Hotspot,Hotspots,BRAF
+BRAF.V600G,Allele Specific Hotspot,Hotspots,BRAF
+BRAF.V600K,Allele Specific Hotspot,Hotspots,BRAF
+BRAF.V600R,Allele Specific Hotspot,Hotspots,BRAF
+BRAF.V600_K601delinsE,Allele Specific Hotspot,Hotspots,BRAF
+BRAF.W604L,Allele Specific Hotspot,Hotspots,BRAF
+BRAF.X327_splice,Allele Specific Hotspot,Hotspots,BRAF
+BRCA2.S2303F,Allele Specific Hotspot,Hotspots,BRCA2
+CARD11.D357N,Allele Specific Hotspot,Hotspots,CARD11
+CARD11.D357V,Allele Specific Hotspot,Hotspots,CARD11
+CARD11.E626*,Allele Specific Hotspot,Hotspots,CARD11
+CARD11.E626Q,Allele Specific Hotspot,Hotspots,CARD11
+CARD11.E93D,Allele Specific Hotspot,Hotspots,CARD11
+CARD11.E93K,Allele Specific Hotspot,Hotspots,CARD11
+CARD11.K215M,Allele Specific Hotspot,Hotspots,CARD11
+CARD11.K215N,Allele Specific Hotspot,Hotspots,CARD11
+CARD11.K215T,Allele Specific Hotspot,Hotspots,CARD11
+CARD11.R337*,Allele Specific Hotspot,Hotspots,CARD11
+CARD11.R337Q,Allele Specific Hotspot,Hotspots,CARD11
+CARD11.R423Q,Allele Specific Hotspot,Hotspots,CARD11
+CARD11.R423W,Allele Specific Hotspot,Hotspots,CARD11
+CBFB.W73*,Allele Specific Hotspot,Hotspots,CBFB
+CCND1.E9D,Allele Specific Hotspot,Hotspots,CCND1
+CCND1.E9K,Allele Specific Hotspot,Hotspots,CCND1
+CCND1.K46N,Allele Specific Hotspot,Hotspots,CCND1
+CCND1.P287A,Allele Specific Hotspot,Hotspots,CCND1
+CCND1.P287L,Allele Specific Hotspot,Hotspots,CCND1
+CCND1.P287R,Allele Specific Hotspot,Hotspots,CCND1
+CCND1.P287S,Allele Specific Hotspot,Hotspots,CCND1
+CCND1.P287T,Allele Specific Hotspot,Hotspots,CCND1
+CCND1.S41L,Allele Specific Hotspot,Hotspots,CCND1
+CCND1.T286A,Allele Specific Hotspot,Hotspots,CCND1
+CCND1.T286I,Allele Specific Hotspot,Hotspots,CCND1
+CCND1.Y44C,Allele Specific Hotspot,Hotspots,CCND1
+CCND1.Y44D,Allele Specific Hotspot,Hotspots,CCND1
+CDH1.A289V,Allele Specific Hotspot,Hotspots,CDH1
+CDH1.D221V,Allele Specific Hotspot,Hotspots,CDH1
+CDH1.D254E,Allele Specific Hotspot,Hotspots,CDH1
+CDH1.D254N,Allele Specific Hotspot,Hotspots,CDH1
+CDH1.D254Y,Allele Specific Hotspot,Hotspots,CDH1
+CDH1.D257G,Allele Specific Hotspot,Hotspots,CDH1
+CDH1.D257N,Allele Specific Hotspot,Hotspots,CDH1
+CDH1.D288N,Allele Specific Hotspot,Hotspots,CDH1
+CDH1.D290G,Allele Specific Hotspot,Hotspots,CDH1
+CDH1.D291N,Allele Specific Hotspot,Hotspots,CDH1
+CDH1.Q23*,Allele Specific Hotspot,Hotspots,CDH1
+CDH1.R222G,Allele Specific Hotspot,Hotspots,CDH1
+CDH1.R224H,Allele Specific Hotspot,Hotspots,CDH1
+CDH1.R335*,Allele Specific Hotspot,Hotspots,CDH1
+CDH1.R335Q,Allele Specific Hotspot,Hotspots,CDH1
+CDH1.R63*,Allele Specific Hotspot,Hotspots,CDH1
+CDH1.X177_splice,Allele Specific Hotspot,Hotspots,CDH1
+CDH1.X278_splice,Allele Specific Hotspot,Hotspots,CDH1
+CDH1.X440_splice,Allele Specific Hotspot,Hotspots,CDH1
+CDH1.X722_splice,Allele Specific Hotspot,Hotspots,CDH1
+CDH1.Y190C,Allele Specific Hotspot,Hotspots,CDH1
+CDK4.K22M,Allele Specific Hotspot,Hotspots,CDK4
+CDK4.K22Q,Allele Specific Hotspot,Hotspots,CDK4
+CDK4.R24C,Allele Specific Hotspot,Hotspots,CDK4
+CDK4.R24H,Allele Specific Hotspot,Hotspots,CDK4
+CDK4.R24L,Allele Specific Hotspot,Hotspots,CDK4
+CDK4.R24S,Allele Specific Hotspot,Hotspots,CDK4
+CDKN2A.A36_N39delinsD,Allele Specific Hotspot,Hotspots,CDKN2A
+CDKN2A.D108G,Allele Specific Hotspot,Hotspots,CDKN2A
+CDKN2A.D108H,Allele Specific Hotspot,Hotspots,CDKN2A
+CDKN2A.D108N,Allele Specific Hotspot,Hotspots,CDKN2A
+CDKN2A.D108V,Allele Specific Hotspot,Hotspots,CDKN2A
+CDKN2A.D108Y,Allele Specific Hotspot,Hotspots,CDKN2A
+CDKN2A.D74G,Allele Specific Hotspot,Hotspots,CDKN2A
+CDKN2A.D74N,Allele Specific Hotspot,Hotspots,CDKN2A
+CDKN2A.D74V,Allele Specific Hotspot,Hotspots,CDKN2A
+CDKN2A.D74Y,Allele Specific Hotspot,Hotspots,CDKN2A
+CDKN2A.D84A,Allele Specific Hotspot,Hotspots,CDKN2A
+CDKN2A.D84G,Allele Specific Hotspot,Hotspots,CDKN2A
+CDKN2A.D84N,Allele Specific Hotspot,Hotspots,CDKN2A
+CDKN2A.D84V,Allele Specific Hotspot,Hotspots,CDKN2A
+CDKN2A.D84Y,Allele Specific Hotspot,Hotspots,CDKN2A
+CDKN2A.E120*,Allele Specific Hotspot,Hotspots,CDKN2A
+CDKN2A.E27del,Allele Specific Hotspot,Hotspots,CDKN2A
+CDKN2A.E88*,Allele Specific Hotspot,Hotspots,CDKN2A
+CDKN2A.E88K,Allele Specific Hotspot,Hotspots,CDKN2A
+CDKN2A.G35_A36del,Allele Specific Hotspot,Hotspots,CDKN2A
+CDKN2A.H83D,Allele Specific Hotspot,Hotspots,CDKN2A
+CDKN2A.H83N,Allele Specific Hotspot,Hotspots,CDKN2A
+CDKN2A.H83Q,Allele Specific Hotspot,Hotspots,CDKN2A
+CDKN2A.H83R,Allele Specific Hotspot,Hotspots,CDKN2A
+CDKN2A.H83Y,Allele Specific Hotspot,Hotspots,CDKN2A
+CDKN2A.L130Q,Allele Specific Hotspot,Hotspots,CDKN2A
+CDKN2A.L130R,Allele Specific Hotspot,Hotspots,CDKN2A
+CDKN2A.L32_L37del,Allele Specific Hotspot,Hotspots,CDKN2A
+CDKN2A.N39_N42del,Allele Specific Hotspot,Hotspots,CDKN2A
+CDKN2A.N42H,Allele Specific Hotspot,Hotspots,CDKN2A
+CDKN2A.N42I,Allele Specific Hotspot,Hotspots,CDKN2A
+CDKN2A.N42K,Allele Specific Hotspot,Hotspots,CDKN2A
+CDKN2A.N42Y,Allele Specific Hotspot,Hotspots,CDKN2A
+CDKN2A.P114F,Allele Specific Hotspot,Hotspots,CDKN2A
+CDKN2A.P114H,Allele Specific Hotspot,Hotspots,CDKN2A
+CDKN2A.P114L,Allele Specific Hotspot,Hotspots,CDKN2A
+CDKN2A.P114S,Allele Specific Hotspot,Hotspots,CDKN2A
+CDKN2A.P114T,Allele Specific Hotspot,Hotspots,CDKN2A
+CDKN2A.P48L,Allele Specific Hotspot,Hotspots,CDKN2A
+CDKN2A.P48R,Allele Specific Hotspot,Hotspots,CDKN2A
+CDKN2A.Q50*,Allele Specific Hotspot,Hotspots,CDKN2A
+CDKN2A.Q50H,Allele Specific Hotspot,Hotspots,CDKN2A
+CDKN2A.Q50R,Allele Specific Hotspot,Hotspots,CDKN2A
+CDKN2A.R29_A34del,Allele Specific Hotspot,Hotspots,CDKN2A
+CDKN2A.R58*,Allele Specific Hotspot,Hotspots,CDKN2A
+CDKN2A.R80*,Allele Specific Hotspot,Hotspots,CDKN2A
+CDKN2A.S12*,Allele Specific Hotspot,Hotspots,CDKN2A
+CDKN2A.S12L,Allele Specific Hotspot,Hotspots,CDKN2A
+CDKN2A.V28_E33del,Allele Specific Hotspot,Hotspots,CDKN2A
+CDKN2A.W110*,Allele Specific Hotspot,Hotspots,CDKN2A
+CDKN2A.X153_splice,Allele Specific Hotspot,Hotspots,CDKN2A
+CDKN2A.X51_splice,Allele Specific Hotspot,Hotspots,CDKN2A
+CDKN2A.Y129*,Allele Specific Hotspot,Hotspots,CDKN2A
+CDKN2A.Y129C,Allele Specific Hotspot,Hotspots,CDKN2A
+CIC.N205S,Allele Specific Hotspot,Hotspots,CIC
+CIC.P203A,Allele Specific Hotspot,Hotspots,CIC
+CIC.P203L,Allele Specific Hotspot,Hotspots,CIC
+CIC.R1512C,Allele Specific Hotspot,Hotspots,CIC
+CIC.R1512H,Allele Specific Hotspot,Hotspots,CIC
+CIC.R1512L,Allele Specific Hotspot,Hotspots,CIC
+CIC.R1515C,Allele Specific Hotspot,Hotspots,CIC
+CIC.R1515H,Allele Specific Hotspot,Hotspots,CIC
+CIC.R201W,Allele Specific Hotspot,Hotspots,CIC
+CIC.R202Q,Allele Specific Hotspot,Hotspots,CIC
+CIC.R202W,Allele Specific Hotspot,Hotspots,CIC
+CIC.R215Q,Allele Specific Hotspot,Hotspots,CIC
+CIC.R215W,Allele Specific Hotspot,Hotspots,CIC
+CIC.S231N,Allele Specific Hotspot,Hotspots,CIC
+CIC.W238R,Allele Specific Hotspot,Hotspots,CIC
+CIC.X151_splice,Allele Specific Hotspot,Hotspots,CIC
+CREBBP.A1782T,Allele Specific Hotspot,Hotspots,CREBBP
+CREBBP.C1795R,Allele Specific Hotspot,Hotspots,CREBBP
+CREBBP.D1435G,Allele Specific Hotspot,Hotspots,CREBBP
+CREBBP.D1435H,Allele Specific Hotspot,Hotspots,CREBBP
+CREBBP.D1435N,Allele Specific Hotspot,Hotspots,CREBBP
+CREBBP.D1435Y,Allele Specific Hotspot,Hotspots,CREBBP
+CREBBP.I1431N,Allele Specific Hotspot,Hotspots,CREBBP
+CREBBP.I1431S,Allele Specific Hotspot,Hotspots,CREBBP
+CREBBP.L1499P,Allele Specific Hotspot,Hotspots,CREBBP
+CREBBP.L1499Q,Allele Specific Hotspot,Hotspots,CREBBP
+CREBBP.R1446C,Allele Specific Hotspot,Hotspots,CREBBP
+CREBBP.R1446G,Allele Specific Hotspot,Hotspots,CREBBP
+CREBBP.R1446H,Allele Specific Hotspot,Hotspots,CREBBP
+CREBBP.R1446L,Allele Specific Hotspot,Hotspots,CREBBP
+CREBBP.R1446P,Allele Specific Hotspot,Hotspots,CREBBP
+CREBBP.R1446S,Allele Specific Hotspot,Hotspots,CREBBP
+CREBBP.R1786C,Allele Specific Hotspot,Hotspots,CREBBP
+CREBBP.R413Q,Allele Specific Hotspot,Hotspots,CREBBP
+CREBBP.S1680del,Allele Specific Hotspot,Hotspots,CREBBP
+CREBBP.S1778L,Allele Specific Hotspot,Hotspots,CREBBP
+CREBBP.T396M,Allele Specific Hotspot,Hotspots,CREBBP
+CREBBP.V1802M,Allele Specific Hotspot,Hotspots,CREBBP
+CREBBP.W1472C,Allele Specific Hotspot,Hotspots,CREBBP
+CREBBP.W1472G,Allele Specific Hotspot,Hotspots,CREBBP
+CREBBP.W1472R,Allele Specific Hotspot,Hotspots,CREBBP
+CREBBP.W1472S,Allele Specific Hotspot,Hotspots,CREBBP
+CREBBP.W1502*,Allele Specific Hotspot,Hotspots,CREBBP
+CREBBP.W1502C,Allele Specific Hotspot,Hotspots,CREBBP
+CREBBP.W1502L,Allele Specific Hotspot,Hotspots,CREBBP
+CREBBP.W1502R,Allele Specific Hotspot,Hotspots,CREBBP
+CREBBP.Y1450C,Allele Specific Hotspot,Hotspots,CREBBP
+CREBBP.Y1450N,Allele Specific Hotspot,Hotspots,CREBBP
+CREBBP.Y1482C,Allele Specific Hotspot,Hotspots,CREBBP
+CREBBP.Y1482D,Allele Specific Hotspot,Hotspots,CREBBP
+CREBBP.Y1482H,Allele Specific Hotspot,Hotspots,CREBBP
+CREBBP.Y1482N,Allele Specific Hotspot,Hotspots,CREBBP
+CREBBP.Y1503C,Allele Specific Hotspot,Hotspots,CREBBP
+CTCF.H284P,Allele Specific Hotspot,Hotspots,CTCF
+CTCF.H284Y,Allele Specific Hotspot,Hotspots,CTCF
+CTCF.H288D,Allele Specific Hotspot,Hotspots,CTCF
+CTCF.H288R,Allele Specific Hotspot,Hotspots,CTCF
+CTCF.H288Y,Allele Specific Hotspot,Hotspots,CTCF
+CTCF.R377C,Allele Specific Hotspot,Hotspots,CTCF
+CTCF.R377H,Allele Specific Hotspot,Hotspots,CTCF
+CTCF.R448*,Allele Specific Hotspot,Hotspots,CTCF
+CTCF.S354F,Allele Specific Hotspot,Hotspots,CTCF
+CTCF.S354Y,Allele Specific Hotspot,Hotspots,CTCF
+CTCF.Y226C,Allele Specific Hotspot,Hotspots,CTCF
+CTNNB1.A43_P44dup,Allele Specific Hotspot,Hotspots,CTNNB1
+CTNNB1.D32A,Allele Specific Hotspot,Hotspots,CTNNB1
+CTNNB1.D32G,Allele Specific Hotspot,Hotspots,CTNNB1
+CTNNB1.D32H,Allele Specific Hotspot,Hotspots,CTNNB1
+CTNNB1.D32N,Allele Specific Hotspot,Hotspots,CTNNB1
+CTNNB1.D32V,Allele Specific Hotspot,Hotspots,CTNNB1
+CTNNB1.D32Y,Allele Specific Hotspot,Hotspots,CTNNB1
+CTNNB1.D32_I35delinsV,Allele Specific Hotspot,Hotspots,CTNNB1
+CTNNB1.D32_S33del,Allele Specific Hotspot,Hotspots,CTNNB1
+CTNNB1.D32_S37delinsA,Allele Specific Hotspot,Hotspots,CTNNB1
+CTNNB1.G34A,Allele Specific Hotspot,Hotspots,CTNNB1
+CTNNB1.G34E,Allele Specific Hotspot,Hotspots,CTNNB1
+CTNNB1.G34R,Allele Specific Hotspot,Hotspots,CTNNB1
+CTNNB1.G34V,Allele Specific Hotspot,Hotspots,CTNNB1
+CTNNB1.G34_S71del,Allele Specific Hotspot,Hotspots,CTNNB1
+CTNNB1.G38_P44del,Allele Specific Hotspot,Hotspots,CTNNB1
+CTNNB1.H36P,Allele Specific Hotspot,Hotspots,CTNNB1
+CTNNB1.I35S,Allele Specific Hotspot,Hotspots,CTNNB1
+CTNNB1.K292E,Allele Specific Hotspot,Hotspots,CTNNB1
+CTNNB1.K292T,Allele Specific Hotspot,Hotspots,CTNNB1
+CTNNB1.K335I,Allele Specific Hotspot,Hotspots,CTNNB1
+CTNNB1.K335T,Allele Specific Hotspot,Hotspots,CTNNB1
+CTNNB1.L31_I35del,Allele Specific Hotspot,Hotspots,CTNNB1
+CTNNB1.L31_S33del,Allele Specific Hotspot,Hotspots,CTNNB1
+CTNNB1.N387I,Allele Specific Hotspot,Hotspots,CTNNB1
+CTNNB1.N387K,Allele Specific Hotspot,Hotspots,CTNNB1
+CTNNB1.N387Y,Allele Specific Hotspot,Hotspots,CTNNB1
+CTNNB1.P44_S60del,Allele Specific Hotspot,Hotspots,CTNNB1
+CTNNB1.Q26_D32delinsH,Allele Specific Hotspot,Hotspots,CTNNB1
+CTNNB1.Q28_D32delinsH,Allele Specific Hotspot,Hotspots,CTNNB1
+CTNNB1.R535*,Allele Specific Hotspot,Hotspots,CTNNB1
+CTNNB1.R535Q,Allele Specific Hotspot,Hotspots,CTNNB1
+CTNNB1.S23_S33del,Allele Specific Hotspot,Hotspots,CTNNB1
+CTNNB1.S33A,Allele Specific Hotspot,Hotspots,CTNNB1
+CTNNB1.S33C,Allele Specific Hotspot,Hotspots,CTNNB1
+CTNNB1.S33F,Allele Specific Hotspot,Hotspots,CTNNB1
+CTNNB1.S33P,Allele Specific Hotspot,Hotspots,CTNNB1
+CTNNB1.S33T,Allele Specific Hotspot,Hotspots,CTNNB1
+CTNNB1.S33Y,Allele Specific Hotspot,Hotspots,CTNNB1
+CTNNB1.S33_A39del,Allele Specific Hotspot,Hotspots,CTNNB1
+CTNNB1.S37A,Allele Specific Hotspot,Hotspots,CTNNB1
+CTNNB1.S37C,Allele Specific Hotspot,Hotspots,CTNNB1
+CTNNB1.S37F,Allele Specific Hotspot,Hotspots,CTNNB1
+CTNNB1.S37P,Allele Specific Hotspot,Hotspots,CTNNB1
+CTNNB1.S37Y,Allele Specific Hotspot,Hotspots,CTNNB1
+CTNNB1.S45A,Allele Specific Hotspot,Hotspots,CTNNB1
+CTNNB1.S45C,Allele Specific Hotspot,Hotspots,CTNNB1
+CTNNB1.S45F,Allele Specific Hotspot,Hotspots,CTNNB1
+CTNNB1.S45P,Allele Specific Hotspot,Hotspots,CTNNB1
+CTNNB1.S45Y,Allele Specific Hotspot,Hotspots,CTNNB1
+CTNNB1.S45del,Allele Specific Hotspot,Hotspots,CTNNB1
+CTNNB1.T41A,Allele Specific Hotspot,Hotspots,CTNNB1
+CTNNB1.T41I,Allele Specific Hotspot,Hotspots,CTNNB1
+CTNNB1.T41N,Allele Specific Hotspot,Hotspots,CTNNB1
+CTNNB1.T41_S45del,Allele Specific Hotspot,Hotspots,CTNNB1
+CTNNB1.W25_D32del,Allele Specific Hotspot,Hotspots,CTNNB1
+CTNNB1.W25_H36del,Allele Specific Hotspot,Hotspots,CTNNB1
+CTNNB1.W383C,Allele Specific Hotspot,Hotspots,CTNNB1
+CTNNB1.W383G,Allele Specific Hotspot,Hotspots,CTNNB1
+CTNNB1.W383R,Allele Specific Hotspot,Hotspots,CTNNB1
+CTNNB1.W383S,Allele Specific Hotspot,Hotspots,CTNNB1
+CTNNB1.Y30_S33del,Allele Specific Hotspot,Hotspots,CTNNB1
+DICER1.D1709N,Allele Specific Hotspot,Hotspots,DICER1
+DICER1.D1810H,Allele Specific Hotspot,Hotspots,DICER1
+DICER1.D1810N,Allele Specific Hotspot,Hotspots,DICER1
+DICER1.D1810V,Allele Specific Hotspot,Hotspots,DICER1
+DICER1.D1810Y,Allele Specific Hotspot,Hotspots,DICER1
+DICER1.E1813A,Allele Specific Hotspot,Hotspots,DICER1
+DICER1.E1813G,Allele Specific Hotspot,Hotspots,DICER1
+DICER1.E1813K,Allele Specific Hotspot,Hotspots,DICER1
+DICER1.E1813Q,Allele Specific Hotspot,Hotspots,DICER1
+DICER1.S1344L,Allele Specific Hotspot,Hotspots,DICER1
+DIS3.D479G,Allele Specific Hotspot,Hotspots,DIS3
+DIS3.D479H,Allele Specific Hotspot,Hotspots,DIS3
+DIS3.D479V,Allele Specific Hotspot,Hotspots,DIS3
+DIS3.D479Y,Allele Specific Hotspot,Hotspots,DIS3
+DIS3.D488G,Allele Specific Hotspot,Hotspots,DIS3
+DIS3.D488H,Allele Specific Hotspot,Hotspots,DIS3
+DIS3.D488N,Allele Specific Hotspot,Hotspots,DIS3
+DIS3.D488Y,Allele Specific Hotspot,Hotspots,DIS3
+DIS3.L767F,Allele Specific Hotspot,Hotspots,DIS3
+DIS3.R382G,Allele Specific Hotspot,Hotspots,DIS3
+DIS3.R382Q,Allele Specific Hotspot,Hotspots,DIS3
+DIS3.R689G,Allele Specific Hotspot,Hotspots,DIS3
+DIS3.R689Q,Allele Specific Hotspot,Hotspots,DIS3
+DIS3.R780G,Allele Specific Hotspot,Hotspots,DIS3
+DIS3.R780K,Allele Specific Hotspot,Hotspots,DIS3
+DIS3.R780S,Allele Specific Hotspot,Hotspots,DIS3
+DIS3.R780T,Allele Specific Hotspot,Hotspots,DIS3
+DNMT3A.R882C,Allele Specific Hotspot,Hotspots,DNMT3A
+DNMT3A.R882H,Allele Specific Hotspot,Hotspots,DNMT3A
+DNMT3A.R882P,Allele Specific Hotspot,Hotspots,DNMT3A
+EGFR.A289D,Allele Specific Hotspot,Hotspots,EGFR
+EGFR.A289T,Allele Specific Hotspot,Hotspots,EGFR
+EGFR.A289V,Allele Specific Hotspot,Hotspots,EGFR
+EGFR.A750P,Allele Specific Hotspot,Hotspots,EGFR
+EGFR.A767_V769dup,Allele Specific Hotspot,Hotspots,EGFR
+EGFR.C264Y,Allele Specific Hotspot,Hotspots,EGFR
+EGFR.D256G,Allele Specific Hotspot,Hotspots,EGFR
+EGFR.D256Y,Allele Specific Hotspot,Hotspots,EGFR
+EGFR.D770_N771insG,Allele Specific Hotspot,Hotspots,EGFR
+EGFR.D770_N771insGF,Allele Specific Hotspot,Hotspots,EGFR
+EGFR.D770_N771insGL,Allele Specific Hotspot,Hotspots,EGFR
+EGFR.D770_N771insY,Allele Specific Hotspot,Hotspots,EGFR
+EGFR.D770_P772dup,Allele Specific Hotspot,Hotspots,EGFR
+EGFR.E709A,Allele Specific Hotspot,Hotspots,EGFR
+EGFR.E709K,Allele Specific Hotspot,Hotspots,EGFR
+EGFR.E709Q,Allele Specific Hotspot,Hotspots,EGFR
+EGFR.E709_T710delinsD,Allele Specific Hotspot,Hotspots,EGFR
+EGFR.E746_A750del,Allele Specific Hotspot,Hotspots,EGFR
+EGFR.E746_T751delinsA,Allele Specific Hotspot,Hotspots,EGFR
+EGFR.E84V,Allele Specific Hotspot,Hotspots,EGFR
+EGFR.F254I,Allele Specific Hotspot,Hotspots,EGFR
+EGFR.G598A,Allele Specific Hotspot,Hotspots,EGFR
+EGFR.G598E,Allele Specific Hotspot,Hotspots,EGFR
+EGFR.G598V,Allele Specific Hotspot,Hotspots,EGFR
+EGFR.G719A,Allele Specific Hotspot,Hotspots,EGFR
+EGFR.G719C,Allele Specific Hotspot,Hotspots,EGFR
+EGFR.G719D,Allele Specific Hotspot,Hotspots,EGFR
+EGFR.G719S,Allele Specific Hotspot,Hotspots,EGFR
+EGFR.H304Y,Allele Specific Hotspot,Hotspots,EGFR
+EGFR.H773_V774dup,Allele Specific Hotspot,Hotspots,EGFR
+EGFR.H773dup,Allele Specific Hotspot,Hotspots,EGFR
+EGFR.K745_E746insVPVAIK,Allele Specific Hotspot,Hotspots,EGFR
+EGFR.K754E,Allele Specific Hotspot,Hotspots,EGFR
+EGFR.L62R,Allele Specific Hotspot,Hotspots,EGFR
+EGFR.L747F,Allele Specific Hotspot,Hotspots,EGFR
+EGFR.L747P,Allele Specific Hotspot,Hotspots,EGFR
+EGFR.L747S,Allele Specific Hotspot,Hotspots,EGFR
+EGFR.L747_E749del,Allele Specific Hotspot,Hotspots,EGFR
+EGFR.L747_P753delinsS,Allele Specific Hotspot,Hotspots,EGFR
+EGFR.L747_S752del,Allele Specific Hotspot,Hotspots,EGFR
+EGFR.L747_T751del,Allele Specific Hotspot,Hotspots,EGFR
+EGFR.L833F,Allele Specific Hotspot,Hotspots,EGFR
+EGFR.L833M,Allele Specific Hotspot,Hotspots,EGFR
+EGFR.L833V,Allele Specific Hotspot,Hotspots,EGFR
+EGFR.L858R,Allele Specific Hotspot,Hotspots,EGFR
+EGFR.L861Q,Allele Specific Hotspot,Hotspots,EGFR
+EGFR.N771_H773dup,Allele Specific Hotspot,Hotspots,EGFR
+EGFR.N771_P772insH,Allele Specific Hotspot,Hotspots,EGFR
+EGFR.N771_P772insHH,Allele Specific Hotspot,Hotspots,EGFR
+EGFR.N771_P772insV,Allele Specific Hotspot,Hotspots,EGFR
+EGFR.P596L,Allele Specific Hotspot,Hotspots,EGFR
+EGFR.P596S,Allele Specific Hotspot,Hotspots,EGFR
+EGFR.P753L,Allele Specific Hotspot,Hotspots,EGFR
+EGFR.P753S,Allele Specific Hotspot,Hotspots,EGFR
+EGFR.P772_H773dup,Allele Specific Hotspot,Hotspots,EGFR
+EGFR.P772_H773insTPNP,Allele Specific Hotspot,Hotspots,EGFR
+EGFR.R108G,Allele Specific Hotspot,Hotspots,EGFR
+EGFR.R108K,Allele Specific Hotspot,Hotspots,EGFR
+EGFR.R222C,Allele Specific Hotspot,Hotspots,EGFR
+EGFR.R222H,Allele Specific Hotspot,Hotspots,EGFR
+EGFR.R252C,Allele Specific Hotspot,Hotspots,EGFR
+EGFR.R252H,Allele Specific Hotspot,Hotspots,EGFR
+EGFR.R832C,Allele Specific Hotspot,Hotspots,EGFR
+EGFR.R832H,Allele Specific Hotspot,Hotspots,EGFR
+EGFR.R836H,Allele Specific Hotspot,Hotspots,EGFR
+EGFR.S752_I759del,Allele Specific Hotspot,Hotspots,EGFR
+EGFR.S768I,Allele Specific Hotspot,Hotspots,EGFR
+EGFR.S768T,Allele Specific Hotspot,Hotspots,EGFR
+EGFR.S768_D770dup,Allele Specific Hotspot,Hotspots,EGFR
+EGFR.T263I,Allele Specific Hotspot,Hotspots,EGFR
+EGFR.T263P,Allele Specific Hotspot,Hotspots,EGFR
+EGFR.T363A,Allele Specific Hotspot,Hotspots,EGFR
+EGFR.T363I,Allele Specific Hotspot,Hotspots,EGFR
+EGFR.T363N,Allele Specific Hotspot,Hotspots,EGFR
+EGFR.T751_A755del,Allele Specific Hotspot,Hotspots,EGFR
+EGFR.T751_E758del,Allele Specific Hotspot,Hotspots,EGFR
+EGFR.T790M,Allele Specific Hotspot,Hotspots,EGFR
+EGFR.V769L,Allele Specific Hotspot,Hotspots,EGFR
+EGFR.V85M,Allele Specific Hotspot,Hotspots,EGFR
+EGFR.Y764_D770dup,Allele Specific Hotspot,Hotspots,EGFR
+EIF1AX.G15D,Allele Specific Hotspot,Hotspots,EIF1AX
+EIF1AX.G15V,Allele Specific Hotspot,Hotspots,EIF1AX
+EIF1AX.G6C,Allele Specific Hotspot,Hotspots,EIF1AX
+EIF1AX.G6D,Allele Specific Hotspot,Hotspots,EIF1AX
+EIF1AX.G6R,Allele Specific Hotspot,Hotspots,EIF1AX
+EIF1AX.G6S,Allele Specific Hotspot,Hotspots,EIF1AX
+EIF1AX.G8E,Allele Specific Hotspot,Hotspots,EIF1AX
+EIF1AX.G8R,Allele Specific Hotspot,Hotspots,EIF1AX
+EIF1AX.G9D,Allele Specific Hotspot,Hotspots,EIF1AX
+EIF1AX.G9R,Allele Specific Hotspot,Hotspots,EIF1AX
+EIF1AX.G9V,Allele Specific Hotspot,Hotspots,EIF1AX
+EIF1AX.K10E,Allele Specific Hotspot,Hotspots,EIF1AX
+EIF1AX.K10T,Allele Specific Hotspot,Hotspots,EIF1AX
+EIF1AX.N4I,Allele Specific Hotspot,Hotspots,EIF1AX
+EIF1AX.N4S,Allele Specific Hotspot,Hotspots,EIF1AX
+EIF1AX.N4Y,Allele Specific Hotspot,Hotspots,EIF1AX
+EIF1AX.P2L,Allele Specific Hotspot,Hotspots,EIF1AX
+EIF1AX.P2S,Allele Specific Hotspot,Hotspots,EIF1AX
+EIF1AX.R12G,Allele Specific Hotspot,Hotspots,EIF1AX
+EIF1AX.R13C,Allele Specific Hotspot,Hotspots,EIF1AX
+EIF1AX.R13G,Allele Specific Hotspot,Hotspots,EIF1AX
+EIF1AX.R13H,Allele Specific Hotspot,Hotspots,EIF1AX
+EIF1AX.R13L,Allele Specific Hotspot,Hotspots,EIF1AX
+EIF1AX.R13P,Allele Specific Hotspot,Hotspots,EIF1AX
+EIF1AX.X113_splice,Allele Specific Hotspot,Hotspots,EIF1AX
+EIF1AX.X6_splice,Allele Specific Hotspot,Hotspots,EIF1AX
+EP300.C1164Y,Allele Specific Hotspot,Hotspots,EP300
+EP300.D1399E,Allele Specific Hotspot,Hotspots,EP300
+EP300.D1399N,Allele Specific Hotspot,Hotspots,EP300
+EP300.D1399Y,Allele Specific Hotspot,Hotspots,EP300
+EP300.F1373L,Allele Specific Hotspot,Hotspots,EP300
+EP300.H1451L,Allele Specific Hotspot,Hotspots,EP300
+EP300.H1451Q,Allele Specific Hotspot,Hotspots,EP300
+EP300.H1451R,Allele Specific Hotspot,Hotspots,EP300
+EP300.L1398P,Allele Specific Hotspot,Hotspots,EP300
+EP300.L415P,Allele Specific Hotspot,Hotspots,EP300
+EP300.P1452L,Allele Specific Hotspot,Hotspots,EP300
+EP300.Q1455H,Allele Specific Hotspot,Hotspots,EP300
+EP300.Q1455R,Allele Specific Hotspot,Hotspots,EP300
+EP300.R1627Q,Allele Specific Hotspot,Hotspots,EP300
+EP300.R1627W,Allele Specific Hotspot,Hotspots,EP300
+EP300.S1396C,Allele Specific Hotspot,Hotspots,EP300
+EP300.W1466*,Allele Specific Hotspot,Hotspots,EP300
+EP300.W1466C,Allele Specific Hotspot,Hotspots,EP300
+EP300.W1466G,Allele Specific Hotspot,Hotspots,EP300
+EP300.W1466L,Allele Specific Hotspot,Hotspots,EP300
+EP300.W1466R,Allele Specific Hotspot,Hotspots,EP300
+EP300.X1429_splice,Allele Specific Hotspot,Hotspots,EP300
+EP300.X1539_splice,Allele Specific Hotspot,Hotspots,EP300
+EP300.Y1414C,Allele Specific Hotspot,Hotspots,EP300
+EP300.Y1446C,Allele Specific Hotspot,Hotspots,EP300
+EP300.Y1467C,Allele Specific Hotspot,Hotspots,EP300
+EP300.Y1467H,Allele Specific Hotspot,Hotspots,EP300
+EP300.Y1467K,Allele Specific Hotspot,Hotspots,EP300
+EP300.Y1467N,Allele Specific Hotspot,Hotspots,EP300
+EP300.Y1467S,Allele Specific Hotspot,Hotspots,EP300
+ERBB2.A293P,Allele Specific Hotspot,Hotspots,ERBB2
+ERBB2.A293T,Allele Specific Hotspot,Hotspots,ERBB2
+ERBB2.D277G,Allele Specific Hotspot,Hotspots,ERBB2
+ERBB2.D277H,Allele Specific Hotspot,Hotspots,ERBB2
+ERBB2.D277V,Allele Specific Hotspot,Hotspots,ERBB2
+ERBB2.D277Y,Allele Specific Hotspot,Hotspots,ERBB2
+ERBB2.D769H,Allele Specific Hotspot,Hotspots,ERBB2
+ERBB2.D769Y,Allele Specific Hotspot,Hotspots,ERBB2
+ERBB2.G660D,Allele Specific Hotspot,Hotspots,ERBB2
+ERBB2.G776S,Allele Specific Hotspot,Hotspots,ERBB2
+ERBB2.G776V,Allele Specific Hotspot,Hotspots,ERBB2
+ERBB2.G778_P780dup,Allele Specific Hotspot,Hotspots,ERBB2
+ERBB2.I767M,Allele Specific Hotspot,Hotspots,ERBB2
+ERBB2.L755A,Allele Specific Hotspot,Hotspots,ERBB2
+ERBB2.L755P,Allele Specific Hotspot,Hotspots,ERBB2
+ERBB2.L755S,Allele Specific Hotspot,Hotspots,ERBB2
+ERBB2.L869R,Allele Specific Hotspot,Hotspots,ERBB2
+ERBB2.M774dup,Allele Specific Hotspot,Hotspots,ERBB2
+ERBB2.R103Q,Allele Specific Hotspot,Hotspots,ERBB2
+ERBB2.R138W,Allele Specific Hotspot,Hotspots,ERBB2
+ERBB2.R678Q,Allele Specific Hotspot,Hotspots,ERBB2
+ERBB2.R678W,Allele Specific Hotspot,Hotspots,ERBB2
+ERBB2.S310F,Allele Specific Hotspot,Hotspots,ERBB2
+ERBB2.S310Y,Allele Specific Hotspot,Hotspots,ERBB2
+ERBB2.T733I,Allele Specific Hotspot,Hotspots,ERBB2
+ERBB2.T862A,Allele Specific Hotspot,Hotspots,ERBB2
+ERBB2.V659D,Allele Specific Hotspot,Hotspots,ERBB2
+ERBB2.V659E,Allele Specific Hotspot,Hotspots,ERBB2
+ERBB2.V697L,Allele Specific Hotspot,Hotspots,ERBB2
+ERBB2.V777L,Allele Specific Hotspot,Hotspots,ERBB2
+ERBB2.V777M,Allele Specific Hotspot,Hotspots,ERBB2
+ERBB2.V842I,Allele Specific Hotspot,Hotspots,ERBB2
+ERBB2.Y772_A775dup,Allele Specific Hotspot,Hotspots,ERBB2
+ERBB3.A232T,Allele Specific Hotspot,Hotspots,ERBB3
+ERBB3.A232V,Allele Specific Hotspot,Hotspots,ERBB3
+ERBB3.D297A,Allele Specific Hotspot,Hotspots,ERBB3
+ERBB3.D297H,Allele Specific Hotspot,Hotspots,ERBB3
+ERBB3.D297V,Allele Specific Hotspot,Hotspots,ERBB3
+ERBB3.D297Y,Allele Specific Hotspot,Hotspots,ERBB3
+ERBB3.E332K,Allele Specific Hotspot,Hotspots,ERBB3
+ERBB3.E332Q,Allele Specific Hotspot,Hotspots,ERBB3
+ERBB3.E928G,Allele Specific Hotspot,Hotspots,ERBB3
+ERBB3.E928K,Allele Specific Hotspot,Hotspots,ERBB3
+ERBB3.F219C,Allele Specific Hotspot,Hotspots,ERBB3
+ERBB3.F219L,Allele Specific Hotspot,Hotspots,ERBB3
+ERBB3.G284R,Allele Specific Hotspot,Hotspots,ERBB3
+ERBB3.H228Q,Allele Specific Hotspot,Hotspots,ERBB3
+ERBB3.H228R,Allele Specific Hotspot,Hotspots,ERBB3
+ERBB3.K329E,Allele Specific Hotspot,Hotspots,ERBB3
+ERBB3.K329R,Allele Specific Hotspot,Hotspots,ERBB3
+ERBB3.K329T,Allele Specific Hotspot,Hotspots,ERBB3
+ERBB3.M60K,Allele Specific Hotspot,Hotspots,ERBB3
+ERBB3.M60R,Allele Specific Hotspot,Hotspots,ERBB3
+ERBB3.M91I,Allele Specific Hotspot,Hotspots,ERBB3
+ERBB3.N126I,Allele Specific Hotspot,Hotspots,ERBB3
+ERBB3.N126K,Allele Specific Hotspot,Hotspots,ERBB3
+ERBB3.R103G,Allele Specific Hotspot,Hotspots,ERBB3
+ERBB3.R475W,Allele Specific Hotspot,Hotspots,ERBB3
+ERBB3.S846I,Allele Specific Hotspot,Hotspots,ERBB3
+ERBB3.T355A,Allele Specific Hotspot,Hotspots,ERBB3
+ERBB3.T355I,Allele Specific Hotspot,Hotspots,ERBB3
+ERBB3.T355P,Allele Specific Hotspot,Hotspots,ERBB3
+ERBB3.V104L,Allele Specific Hotspot,Hotspots,ERBB3
+ERBB3.V104M,Allele Specific Hotspot,Hotspots,ERBB3
+ERCC2.D609E,Allele Specific Hotspot,Hotspots,ERCC2
+ERCC2.E606Q,Allele Specific Hotspot,Hotspots,ERCC2
+ERCC2.N238S,Allele Specific Hotspot,Hotspots,ERCC2
+ERCC2.P463L,Allele Specific Hotspot,Hotspots,ERCC2
+ERCC2.P463Q,Allele Specific Hotspot,Hotspots,ERCC2
+ERCC2.P463S,Allele Specific Hotspot,Hotspots,ERCC2
+ERCC2.S246F,Allele Specific Hotspot,Hotspots,ERCC2
+ERCC2.S246Y,Allele Specific Hotspot,Hotspots,ERCC2
+ERCC2.T484A,Allele Specific Hotspot,Hotspots,ERCC2
+ERCC2.T484M,Allele Specific Hotspot,Hotspots,ERCC2
+ERCC2.Y14C,Allele Specific Hotspot,Hotspots,ERCC2
+ERCC2.Y24C,Allele Specific Hotspot,Hotspots,ERCC2
+ERCC2.Y72C,Allele Specific Hotspot,Hotspots,ERCC2
+ESR1.D538G,Allele Specific Hotspot,Hotspots,ESR1
+ESR1.E380Q,Allele Specific Hotspot,Hotspots,ESR1
+ESR1.L536H,Allele Specific Hotspot,Hotspots,ESR1
+ESR1.L536P,Allele Specific Hotspot,Hotspots,ESR1
+ESR1.L536Q,Allele Specific Hotspot,Hotspots,ESR1
+ESR1.L536R,Allele Specific Hotspot,Hotspots,ESR1
+ESR1.V422del,Allele Specific Hotspot,Hotspots,ESR1
+ESR1.Y537C,Allele Specific Hotspot,Hotspots,ESR1
+ESR1.Y537D,Allele Specific Hotspot,Hotspots,ESR1
+ESR1.Y537N,Allele Specific Hotspot,Hotspots,ESR1
+ESR1.Y537S,Allele Specific Hotspot,Hotspots,ESR1
+EZH2.K515R,Allele Specific Hotspot,Hotspots,EZH2
+EZH2.Y646C,Allele Specific Hotspot,Hotspots,EZH2
+EZH2.Y646F,Allele Specific Hotspot,Hotspots,EZH2
+EZH2.Y646H,Allele Specific Hotspot,Hotspots,EZH2
+EZH2.Y646N,Allele Specific Hotspot,Hotspots,EZH2
+FBXW7.A503V,Allele Specific Hotspot,Hotspots,FBXW7
+FBXW7.D520G,Allele Specific Hotspot,Hotspots,FBXW7
+FBXW7.D520H,Allele Specific Hotspot,Hotspots,FBXW7
+FBXW7.D520N,Allele Specific Hotspot,Hotspots,FBXW7
+FBXW7.D520V,Allele Specific Hotspot,Hotspots,FBXW7
+FBXW7.D520Y,Allele Specific Hotspot,Hotspots,FBXW7
+FBXW7.E287D,Allele Specific Hotspot,Hotspots,FBXW7
+FBXW7.E287K,Allele Specific Hotspot,Hotspots,FBXW7
+FBXW7.E287Q,Allele Specific Hotspot,Hotspots,FBXW7
+FBXW7.G423*,Allele Specific Hotspot,Hotspots,FBXW7
+FBXW7.G423V,Allele Specific Hotspot,Hotspots,FBXW7
+FBXW7.G437*,Allele Specific Hotspot,Hotspots,FBXW7
+FBXW7.G437E,Allele Specific Hotspot,Hotspots,FBXW7
+FBXW7.G437V,Allele Specific Hotspot,Hotspots,FBXW7
+FBXW7.G517E,Allele Specific Hotspot,Hotspots,FBXW7
+FBXW7.R14*,Allele Specific Hotspot,Hotspots,FBXW7
+FBXW7.R14Q,Allele Specific Hotspot,Hotspots,FBXW7
+FBXW7.R224*,Allele Specific Hotspot,Hotspots,FBXW7
+FBXW7.R224Q,Allele Specific Hotspot,Hotspots,FBXW7
+FBXW7.R278*,Allele Specific Hotspot,Hotspots,FBXW7
+FBXW7.R367*,Allele Specific Hotspot,Hotspots,FBXW7
+FBXW7.R393*,Allele Specific Hotspot,Hotspots,FBXW7
+FBXW7.R393Q,Allele Specific Hotspot,Hotspots,FBXW7
+FBXW7.R441G,Allele Specific Hotspot,Hotspots,FBXW7
+FBXW7.R441L,Allele Specific Hotspot,Hotspots,FBXW7
+FBXW7.R441Q,Allele Specific Hotspot,Hotspots,FBXW7
+FBXW7.R441W,Allele Specific Hotspot,Hotspots,FBXW7
+FBXW7.R465C,Allele Specific Hotspot,Hotspots,FBXW7
+FBXW7.R465G,Allele Specific Hotspot,Hotspots,FBXW7
+FBXW7.R465H,Allele Specific Hotspot,Hotspots,FBXW7
+FBXW7.R465L,Allele Specific Hotspot,Hotspots,FBXW7
+FBXW7.R465S,Allele Specific Hotspot,Hotspots,FBXW7
+FBXW7.R479*,Allele Specific Hotspot,Hotspots,FBXW7
+FBXW7.R479G,Allele Specific Hotspot,Hotspots,FBXW7
+FBXW7.R479L,Allele Specific Hotspot,Hotspots,FBXW7
+FBXW7.R479P,Allele Specific Hotspot,Hotspots,FBXW7
+FBXW7.R479Q,Allele Specific Hotspot,Hotspots,FBXW7
+FBXW7.R505C,Allele Specific Hotspot,Hotspots,FBXW7
+FBXW7.R505G,Allele Specific Hotspot,Hotspots,FBXW7
+FBXW7.R505H,Allele Specific Hotspot,Hotspots,FBXW7
+FBXW7.R505L,Allele Specific Hotspot,Hotspots,FBXW7
+FBXW7.R505P,Allele Specific Hotspot,Hotspots,FBXW7
+FBXW7.R505S,Allele Specific Hotspot,Hotspots,FBXW7
+FBXW7.R658*,Allele Specific Hotspot,Hotspots,FBXW7
+FBXW7.R658Q,Allele Specific Hotspot,Hotspots,FBXW7
+FBXW7.R689Q,Allele Specific Hotspot,Hotspots,FBXW7
+FBXW7.R689W,Allele Specific Hotspot,Hotspots,FBXW7
+FBXW7.S426L,Allele Specific Hotspot,Hotspots,FBXW7
+FBXW7.S546*,Allele Specific Hotspot,Hotspots,FBXW7
+FBXW7.S546L,Allele Specific Hotspot,Hotspots,FBXW7
+FBXW7.S582L,Allele Specific Hotspot,Hotspots,FBXW7
+FBXW7.S582P,Allele Specific Hotspot,Hotspots,FBXW7
+FBXW7.T385I,Allele Specific Hotspot,Hotspots,FBXW7
+FBXW7.T532I,Allele Specific Hotspot,Hotspots,FBXW7
+FBXW7.T532P,Allele Specific Hotspot,Hotspots,FBXW7
+FBXW7.X195_splice,Allele Specific Hotspot,Hotspots,FBXW7
+FBXW7.Y545C,Allele Specific Hotspot,Hotspots,FBXW7
+FGFR1.K687E,Allele Specific Hotspot,Hotspots,FGFR1
+FGFR1.K687N,Allele Specific Hotspot,Hotspots,FGFR1
+FGFR1.N577D,Allele Specific Hotspot,Hotspots,FGFR1
+FGFR1.N577K,Allele Specific Hotspot,Hotspots,FGFR1
+FGFR2.C382R,Allele Specific Hotspot,Hotspots,FGFR2
+FGFR2.C382Y,Allele Specific Hotspot,Hotspots,FGFR2
+FGFR2.F276C,Allele Specific Hotspot,Hotspots,FGFR2
+FGFR2.F276I,Allele Specific Hotspot,Hotspots,FGFR2
+FGFR2.N549H,Allele Specific Hotspot,Hotspots,FGFR2
+FGFR2.N549K,Allele Specific Hotspot,Hotspots,FGFR2
+FGFR2.N549S,Allele Specific Hotspot,Hotspots,FGFR2
+FGFR2.N549T,Allele Specific Hotspot,Hotspots,FGFR2
+FGFR2.P253L,Allele Specific Hotspot,Hotspots,FGFR2
+FGFR2.P253R,Allele Specific Hotspot,Hotspots,FGFR2
+FGFR2.R203C,Allele Specific Hotspot,Hotspots,FGFR2
+FGFR2.R203H,Allele Specific Hotspot,Hotspots,FGFR2
+FGFR2.S252L,Allele Specific Hotspot,Hotspots,FGFR2
+FGFR2.S252W,Allele Specific Hotspot,Hotspots,FGFR2
+FGFR2.Y375C,Allele Specific Hotspot,Hotspots,FGFR2
+FGFR3.D280N,Allele Specific Hotspot,Hotspots,FGFR3
+FGFR3.G370C,Allele Specific Hotspot,Hotspots,FGFR3
+FGFR3.G380R,Allele Specific Hotspot,Hotspots,FGFR3
+FGFR3.K650E,Allele Specific Hotspot,Hotspots,FGFR3
+FGFR3.K650M,Allele Specific Hotspot,Hotspots,FGFR3
+FGFR3.K650N,Allele Specific Hotspot,Hotspots,FGFR3
+FGFR3.K650T,Allele Specific Hotspot,Hotspots,FGFR3
+FGFR3.P250S,Allele Specific Hotspot,Hotspots,FGFR3
+FGFR3.R248C,Allele Specific Hotspot,Hotspots,FGFR3
+FGFR3.S249C,Allele Specific Hotspot,Hotspots,FGFR3
+FGFR3.S371C,Allele Specific Hotspot,Hotspots,FGFR3
+FGFR3.Y373C,Allele Specific Hotspot,Hotspots,FGFR3
+FGFR4.N535K,Allele Specific Hotspot,Hotspots,FGFR4
+FGFR4.V550L,Allele Specific Hotspot,Hotspots,FGFR4
+FGFR4.V550M,Allele Specific Hotspot,Hotspots,FGFR4
+FOXA1.A323_P326del,Allele Specific Hotspot,Hotspots,FOXA1
+FOXA1.C227R,Allele Specific Hotspot,Hotspots,FOXA1
+FOXA1.C258_R261del,Allele Specific Hotspot,Hotspots,FOXA1
+FOXA1.D226G,Allele Specific Hotspot,Hotspots,FOXA1
+FOXA1.D226N,Allele Specific Hotspot,Hotspots,FOXA1
+FOXA1.D249_F254del,Allele Specific Hotspot,Hotspots,FOXA1
+FOXA1.D249_N252del,Allele Specific Hotspot,Hotspots,FOXA1
+FOXA1.E255_N256del,Allele Specific Hotspot,Hotspots,FOXA1
+FOXA1.F254_E255del,Allele Specific Hotspot,Hotspots,FOXA1
+FOXA1.F254_G257delinsC,Allele Specific Hotspot,Hotspots,FOXA1
+FOXA1.F254_L260del,Allele Specific Hotspot,Hotspots,FOXA1
+FOXA1.F254_N256delinsY,Allele Specific Hotspot,Hotspots,FOXA1
+FOXA1.F266C,Allele Specific Hotspot,Hotspots,FOXA1
+FOXA1.F266I,Allele Specific Hotspot,Hotspots,FOXA1
+FOXA1.F266L,Allele Specific Hotspot,Hotspots,FOXA1
+FOXA1.F266S,Allele Specific Hotspot,Hotspots,FOXA1
+FOXA1.F266V,Allele Specific Hotspot,Hotspots,FOXA1
+FOXA1.G251_F254del,Allele Specific Hotspot,Hotspots,FOXA1
+FOXA1.G251_G257del,Allele Specific Hotspot,Hotspots,FOXA1
+FOXA1.H247L,Allele Specific Hotspot,Hotspots,FOXA1
+FOXA1.H247Q,Allele Specific Hotspot,Hotspots,FOXA1
+FOXA1.H247R,Allele Specific Hotspot,Hotspots,FOXA1
+FOXA1.H247Y,Allele Specific Hotspot,Hotspots,FOXA1
+FOXA1.I176M,Allele Specific Hotspot,Hotspots,FOXA1
+FOXA1.I176V,Allele Specific Hotspot,Hotspots,FOXA1
+FOXA1.K264_K267del,Allele Specific Hotspot,Hotspots,FOXA1
+FOXA1.K264dup,Allele Specific Hotspot,Hotspots,FOXA1
+FOXA1.K267dup,Allele Specific Hotspot,Hotspots,FOXA1
+FOXA1.M253K,Allele Specific Hotspot,Hotspots,FOXA1
+FOXA1.M253R,Allele Specific Hotspot,Hotspots,FOXA1
+FOXA1.M253T,Allele Specific Hotspot,Hotspots,FOXA1
+FOXA1.M253_N256del,Allele Specific Hotspot,Hotspots,FOXA1
+FOXA1.M253_Y259del,Allele Specific Hotspot,Hotspots,FOXA1
+FOXA1.N252_C258del,Allele Specific Hotspot,Hotspots,FOXA1
+FOXA1.N252_G257del,Allele Specific Hotspot,Hotspots,FOXA1
+FOXA1.N252_S408del,Allele Specific Hotspot,Hotspots,FOXA1
+FOXA1.N397_F400del,Allele Specific Hotspot,Hotspots,FOXA1
+FOXA1.Q263_C268del,Allele Specific Hotspot,Hotspots,FOXA1
+FOXA1.Q263_D296delinsH,Allele Specific Hotspot,Hotspots,FOXA1
+FOXA1.Q263_G281del,Allele Specific Hotspot,Hotspots,FOXA1
+FOXA1.R219C,Allele Specific Hotspot,Hotspots,FOXA1
+FOXA1.R219S,Allele Specific Hotspot,Hotspots,FOXA1
+FOXA1.R261C,Allele Specific Hotspot,Hotspots,FOXA1
+FOXA1.R261G,Allele Specific Hotspot,Hotspots,FOXA1
+FOXA1.R261H,Allele Specific Hotspot,Hotspots,FOXA1
+FOXA1.R261S,Allele Specific Hotspot,Hotspots,FOXA1
+FOXA1.R265_K270del,Allele Specific Hotspot,Hotspots,FOXA1
+FOXA1.S242C,Allele Specific Hotspot,Hotspots,FOXA1
+FOXA1.S242F,Allele Specific Hotspot,Hotspots,FOXA1
+FOXA1.S242Y,Allele Specific Hotspot,Hotspots,FOXA1
+FOXA1.S250F,Allele Specific Hotspot,Hotspots,FOXA1
+FOXA1.S250Y,Allele Specific Hotspot,Hotspots,FOXA1
+FOXA1.S250_F254del,Allele Specific Hotspot,Hotspots,FOXA1
+FOXA1.S250_Y259del,Allele Specific Hotspot,Hotspots,FOXA1
+FOXA1.S282_G283dup,Allele Specific Hotspot,Hotspots,FOXA1
+FOXA1.S409del,Allele Specific Hotspot,Hotspots,FOXA1
+FOXA1.V229I,Allele Specific Hotspot,Hotspots,FOXA1
+FOXA1.Y259C,Allele Specific Hotspot,Hotspots,FOXA1
+FOXA1.Y259S,Allele Specific Hotspot,Hotspots,FOXA1
+FOXL2.C134W,Allele Specific Hotspot,Hotspots,FOXL2
+FOXL2.E118K,Allele Specific Hotspot,Hotspots,FOXL2
+FOXL2.E118Q,Allele Specific Hotspot,Hotspots,FOXL2
+FOXO1.S205N,Allele Specific Hotspot,Hotspots,FOXO1
+FOXO1.S205Y,Allele Specific Hotspot,Hotspots,FOXO1
+FOXO1.S22P,Allele Specific Hotspot,Hotspots,FOXO1
+FOXO1.S22W,Allele Specific Hotspot,Hotspots,FOXO1
+FOXO1.T24I,Allele Specific Hotspot,Hotspots,FOXO1
+FOXO1.T24M,Allele Specific Hotspot,Hotspots,FOXO1
+FUBP1.R430C,Allele Specific Hotspot,Hotspots,FUBP1
+FUBP1.R430H,Allele Specific Hotspot,Hotspots,FUBP1
+GATA3.M293K,Allele Specific Hotspot,Hotspots,GATA3
+GATA3.M293R,Allele Specific Hotspot,Hotspots,GATA3
+GATA3.R364G,Allele Specific Hotspot,Hotspots,GATA3
+GATA3.R364S,Allele Specific Hotspot,Hotspots,GATA3
+GATA3.R364T,Allele Specific Hotspot,Hotspots,GATA3
+GATA3.R366*,Allele Specific Hotspot,Hotspots,GATA3
+GATA3.R366Q,Allele Specific Hotspot,Hotspots,GATA3
+GNA11.Q209H,Allele Specific Hotspot,Hotspots,GNA11
+GNA11.Q209L,Allele Specific Hotspot,Hotspots,GNA11
+GNA11.Q209P,Allele Specific Hotspot,Hotspots,GNA11
+GNA11.R183C,Allele Specific Hotspot,Hotspots,GNA11
+GNA11.R183H,Allele Specific Hotspot,Hotspots,GNA11
+GNAQ.G48L,Allele Specific Hotspot,Hotspots,GNAQ
+GNAQ.Q209H,Allele Specific Hotspot,Hotspots,GNAQ
+GNAQ.Q209L,Allele Specific Hotspot,Hotspots,GNAQ
+GNAQ.Q209P,Allele Specific Hotspot,Hotspots,GNAQ
+GNAQ.R183*,Allele Specific Hotspot,Hotspots,GNAQ
+GNAQ.R183Q,Allele Specific Hotspot,Hotspots,GNAQ
+GNAQ.T96S,Allele Specific Hotspot,Hotspots,GNAQ
+GNAS.Q227H,Allele Specific Hotspot,Hotspots,GNAS
+GNAS.Q227K,Allele Specific Hotspot,Hotspots,GNAS
+GNAS.Q227L,Allele Specific Hotspot,Hotspots,GNAS
+GNAS.R160C,Allele Specific Hotspot,Hotspots,GNAS
+GNAS.R160H,Allele Specific Hotspot,Hotspots,GNAS
+GNAS.R160P,Allele Specific Hotspot,Hotspots,GNAS
+GNAS.R201C,Allele Specific Hotspot,Hotspots,GNAS
+GNAS.R201H,Allele Specific Hotspot,Hotspots,GNAS
+GNAS.R201L,Allele Specific Hotspot,Hotspots,GNAS
+GNAS.R201S,Allele Specific Hotspot,Hotspots,GNAS
+HRAS.A59T,Allele Specific Hotspot,Hotspots,HRAS
+HRAS.G12A,Allele Specific Hotspot,Hotspots,HRAS
+HRAS.G12C,Allele Specific Hotspot,Hotspots,HRAS
+HRAS.G12D,Allele Specific Hotspot,Hotspots,HRAS
+HRAS.G12N,Allele Specific Hotspot,Hotspots,HRAS
+HRAS.G12S,Allele Specific Hotspot,Hotspots,HRAS
+HRAS.G12V,Allele Specific Hotspot,Hotspots,HRAS
+HRAS.G13C,Allele Specific Hotspot,Hotspots,HRAS
+HRAS.G13D,Allele Specific Hotspot,Hotspots,HRAS
+HRAS.G13N,Allele Specific Hotspot,Hotspots,HRAS
+HRAS.G13R,Allele Specific Hotspot,Hotspots,HRAS
+HRAS.G13S,Allele Specific Hotspot,Hotspots,HRAS
+HRAS.G13V,Allele Specific Hotspot,Hotspots,HRAS
+HRAS.K117N,Allele Specific Hotspot,Hotspots,HRAS
+HRAS.Q61H,Allele Specific Hotspot,Hotspots,HRAS
+HRAS.Q61K,Allele Specific Hotspot,Hotspots,HRAS
+HRAS.Q61L,Allele Specific Hotspot,Hotspots,HRAS
+HRAS.Q61R,Allele Specific Hotspot,Hotspots,HRAS
+HRAS.T58I,Allele Specific Hotspot,Hotspots,HRAS
+IDH1.R132C,Allele Specific Hotspot,Hotspots,IDH1
+IDH1.R132G,Allele Specific Hotspot,Hotspots,IDH1
+IDH1.R132H,Allele Specific Hotspot,Hotspots,IDH1
+IDH1.R132I,Allele Specific Hotspot,Hotspots,IDH1
+IDH1.R132L,Allele Specific Hotspot,Hotspots,IDH1
+IDH1.R132S,Allele Specific Hotspot,Hotspots,IDH1
+IDH2.R140L,Allele Specific Hotspot,Hotspots,IDH2
+IDH2.R140Q,Allele Specific Hotspot,Hotspots,IDH2
+IDH2.R140W,Allele Specific Hotspot,Hotspots,IDH2
+IDH2.R172G,Allele Specific Hotspot,Hotspots,IDH2
+IDH2.R172K,Allele Specific Hotspot,Hotspots,IDH2
+IDH2.R172M,Allele Specific Hotspot,Hotspots,IDH2
+IDH2.R172S,Allele Specific Hotspot,Hotspots,IDH2
+IDH2.R172T,Allele Specific Hotspot,Hotspots,IDH2
+IDH2.R172W,Allele Specific Hotspot,Hotspots,IDH2
+IKZF1.E304K,Allele Specific Hotspot,Hotspots,IKZF1
+INPPL1.R70H,Allele Specific Hotspot,Hotspots,INPPL1
+JAK1.L910P,Allele Specific Hotspot,Hotspots,JAK1
+JAK1.L910S,Allele Specific Hotspot,Hotspots,JAK1
+KDM6A.G526E,Allele Specific Hotspot,Hotspots,KDM6A
+KDM6A.G526V,Allele Specific Hotspot,Hotspots,KDM6A
+KDM6A.Q1003*,Allele Specific Hotspot,Hotspots,KDM6A
+KDM6A.Q1003P,Allele Specific Hotspot,Hotspots,KDM6A
+KDM6A.Q555*,Allele Specific Hotspot,Hotspots,KDM6A
+KDM6A.X1246_splice,Allele Specific Hotspot,Hotspots,KDM6A
+KDM6A.X1293_splice,Allele Specific Hotspot,Hotspots,KDM6A
+KDM6A.X129_splice,Allele Specific Hotspot,Hotspots,KDM6A
+KDM6A.X1336_splice,Allele Specific Hotspot,Hotspots,KDM6A
+KDM6A.X76_splice,Allele Specific Hotspot,Hotspots,KDM6A
+KEAP1.A159S,Allele Specific Hotspot,Hotspots,KEAP1
+KEAP1.D165N,Allele Specific Hotspot,Hotspots,KEAP1
+KEAP1.G333C,Allele Specific Hotspot,Hotspots,KEAP1
+KEAP1.G333F,Allele Specific Hotspot,Hotspots,KEAP1
+KEAP1.G333S,Allele Specific Hotspot,Hotspots,KEAP1
+KEAP1.G364C,Allele Specific Hotspot,Hotspots,KEAP1
+KEAP1.G379V,Allele Specific Hotspot,Hotspots,KEAP1
+KEAP1.G417E,Allele Specific Hotspot,Hotspots,KEAP1
+KEAP1.G417R,Allele Specific Hotspot,Hotspots,KEAP1
+KEAP1.G417V,Allele Specific Hotspot,Hotspots,KEAP1
+KEAP1.G417W,Allele Specific Hotspot,Hotspots,KEAP1
+KEAP1.G429S,Allele Specific Hotspot,Hotspots,KEAP1
+KEAP1.G429V,Allele Specific Hotspot,Hotspots,KEAP1
+KEAP1.G430V,Allele Specific Hotspot,Hotspots,KEAP1
+KEAP1.G476V,Allele Specific Hotspot,Hotspots,KEAP1
+KEAP1.G477S,Allele Specific Hotspot,Hotspots,KEAP1
+KEAP1.G480V,Allele Specific Hotspot,Hotspots,KEAP1
+KEAP1.G480W,Allele Specific Hotspot,Hotspots,KEAP1
+KEAP1.G509V,Allele Specific Hotspot,Hotspots,KEAP1
+KEAP1.G509W,Allele Specific Hotspot,Hotspots,KEAP1
+KEAP1.M110I,Allele Specific Hotspot,Hotspots,KEAP1
+KEAP1.M110V,Allele Specific Hotspot,Hotspots,KEAP1
+KEAP1.M550I,Allele Specific Hotspot,Hotspots,KEAP1
+KEAP1.R169C,Allele Specific Hotspot,Hotspots,KEAP1
+KEAP1.R260*,Allele Specific Hotspot,Hotspots,KEAP1
+KEAP1.R260L,Allele Specific Hotspot,Hotspots,KEAP1
+KEAP1.R260Q,Allele Specific Hotspot,Hotspots,KEAP1
+KEAP1.R272C,Allele Specific Hotspot,Hotspots,KEAP1
+KEAP1.R272H,Allele Specific Hotspot,Hotspots,KEAP1
+KEAP1.R272L,Allele Specific Hotspot,Hotspots,KEAP1
+KEAP1.R272P,Allele Specific Hotspot,Hotspots,KEAP1
+KEAP1.R320L,Allele Specific Hotspot,Hotspots,KEAP1
+KEAP1.R320P,Allele Specific Hotspot,Hotspots,KEAP1
+KEAP1.R320Q,Allele Specific Hotspot,Hotspots,KEAP1
+KEAP1.R320W,Allele Specific Hotspot,Hotspots,KEAP1
+KEAP1.R415C,Allele Specific Hotspot,Hotspots,KEAP1
+KEAP1.R415H,Allele Specific Hotspot,Hotspots,KEAP1
+KEAP1.R459Q,Allele Specific Hotspot,Hotspots,KEAP1
+KEAP1.R460G,Allele Specific Hotspot,Hotspots,KEAP1
+KEAP1.R470C,Allele Specific Hotspot,Hotspots,KEAP1
+KEAP1.R470H,Allele Specific Hotspot,Hotspots,KEAP1
+KEAP1.R470S,Allele Specific Hotspot,Hotspots,KEAP1
+KEAP1.R601L,Allele Specific Hotspot,Hotspots,KEAP1
+KEAP1.R601W,Allele Specific Hotspot,Hotspots,KEAP1
+KEAP1.V155F,Allele Specific Hotspot,Hotspots,KEAP1
+KEAP1.V167F,Allele Specific Hotspot,Hotspots,KEAP1
+KEAP1.V475L,Allele Specific Hotspot,Hotspots,KEAP1
+KEAP1.Y525C,Allele Specific Hotspot,Hotspots,KEAP1
+KIT.A502_Y503dup,Allele Specific Hotspot,Hotspots,KIT
+KIT.D579del,Allele Specific Hotspot,Hotspots,KIT
+KIT.D816A,Allele Specific Hotspot,Hotspots,KIT
+KIT.D816H,Allele Specific Hotspot,Hotspots,KIT
+KIT.D816V,Allele Specific Hotspot,Hotspots,KIT
+KIT.D816Y,Allele Specific Hotspot,Hotspots,KIT
+KIT.D820A,Allele Specific Hotspot,Hotspots,KIT
+KIT.D820E,Allele Specific Hotspot,Hotspots,KIT
+KIT.D820G,Allele Specific Hotspot,Hotspots,KIT
+KIT.D820V,Allele Specific Hotspot,Hotspots,KIT
+KIT.D820Y,Allele Specific Hotspot,Hotspots,KIT
+KIT.K550_P551del,Allele Specific Hotspot,Hotspots,KIT
+KIT.K558_V560del,Allele Specific Hotspot,Hotspots,KIT
+KIT.K558_V560delinsN,Allele Specific Hotspot,Hotspots,KIT
+KIT.K642E,Allele Specific Hotspot,Hotspots,KIT
+KIT.K642Q,Allele Specific Hotspot,Hotspots,KIT
+KIT.L576P,Allele Specific Hotspot,Hotspots,KIT
+KIT.L576_H580dup,Allele Specific Hotspot,Hotspots,KIT
+KIT.L576del,Allele Specific Hotspot,Hotspots,KIT
+KIT.M552_E554delinsI,Allele Specific Hotspot,Hotspots,KIT
+KIT.M552_V555del,Allele Specific Hotspot,Hotspots,KIT
+KIT.M552_V555delinsI,Allele Specific Hotspot,Hotspots,KIT
+KIT.M552_W557del,Allele Specific Hotspot,Hotspots,KIT
+KIT.M552_Y570del,Allele Specific Hotspot,Hotspots,KIT
+KIT.N566_P573del,Allele Specific Hotspot,Hotspots,KIT
+KIT.N822I,Allele Specific Hotspot,Hotspots,KIT
+KIT.N822K,Allele Specific Hotspot,Hotspots,KIT
+KIT.N822Y,Allele Specific Hotspot,Hotspots,KIT
+KIT.P551_M552delinsL,Allele Specific Hotspot,Hotspots,KIT
+KIT.P551_V555del,Allele Specific Hotspot,Hotspots,KIT
+KIT.P551_Y553delinsH,Allele Specific Hotspot,Hotspots,KIT
+KIT.P573Q,Allele Specific Hotspot,Hotspots,KIT
+KIT.Q556_D572del,Allele Specific Hotspot,Hotspots,KIT
+KIT.Q556_V560delinsH,Allele Specific Hotspot,Hotspots,KIT
+KIT.Q575del,Allele Specific Hotspot,Hotspots,KIT
+KIT.R888Q,Allele Specific Hotspot,Hotspots,KIT
+KIT.R888W,Allele Specific Hotspot,Hotspots,KIT
+KIT.T574_H580dup,Allele Specific Hotspot,Hotspots,KIT
+KIT.V559A,Allele Specific Hotspot,Hotspots,KIT
+KIT.V559D,Allele Specific Hotspot,Hotspots,KIT
+KIT.V559G,Allele Specific Hotspot,Hotspots,KIT
+KIT.V559_E561del,Allele Specific Hotspot,Hotspots,KIT
+KIT.V559_G565del,Allele Specific Hotspot,Hotspots,KIT
+KIT.V559_N566delinsD,Allele Specific Hotspot,Hotspots,KIT
+KIT.V559_P573del,Allele Specific Hotspot,Hotspots,KIT
+KIT.V560D,Allele Specific Hotspot,Hotspots,KIT
+KIT.V560G,Allele Specific Hotspot,Hotspots,KIT
+KIT.V560del,Allele Specific Hotspot,Hotspots,KIT
+KIT.V654A,Allele Specific Hotspot,Hotspots,KIT
+KIT.W557G,Allele Specific Hotspot,Hotspots,KIT
+KIT.W557R,Allele Specific Hotspot,Hotspots,KIT
+KIT.W557S,Allele Specific Hotspot,Hotspots,KIT
+KIT.W557_E561del,Allele Specific Hotspot,Hotspots,KIT
+KIT.W557_K558del,Allele Specific Hotspot,Hotspots,KIT
+KIT.W557_V559delinsF,Allele Specific Hotspot,Hotspots,KIT
+KIT.Y553_E554del,Allele Specific Hotspot,Hotspots,KIT
+KIT.Y570_L576del,Allele Specific Hotspot,Hotspots,KIT
+KIT.Y578_D579insEQQLPY,Allele Specific Hotspot,Hotspots,KIT
+KIT.Y823C,Allele Specific Hotspot,Hotspots,KIT
+KIT.Y823D,Allele Specific Hotspot,Hotspots,KIT
+KNSTRN.P28L,Allele Specific Hotspot,Hotspots,KNSTRN
+KNSTRN.P28S,Allele Specific Hotspot,Hotspots,KNSTRN
+KNSTRN.S24F,Allele Specific Hotspot,Hotspots,KNSTRN
+KNSTRN.V12G,Allele Specific Hotspot,Hotspots,KNSTRN
+KRAS.A146P,Allele Specific Hotspot,Hotspots,KRAS
+KRAS.A146T,Allele Specific Hotspot,Hotspots,KRAS
+KRAS.A146V,Allele Specific Hotspot,Hotspots,KRAS
+KRAS.A59E,Allele Specific Hotspot,Hotspots,KRAS
+KRAS.A59G,Allele Specific Hotspot,Hotspots,KRAS
+KRAS.A59T,Allele Specific Hotspot,Hotspots,KRAS
+KRAS.D33E,Allele Specific Hotspot,Hotspots,KRAS
+KRAS.E63K,Allele Specific Hotspot,Hotspots,KRAS
+KRAS.G12A,Allele Specific Hotspot,Hotspots,KRAS
+KRAS.G12C,Allele Specific Hotspot,Hotspots,KRAS
+KRAS.G12D,Allele Specific Hotspot,Hotspots,KRAS
+KRAS.G12F,Allele Specific Hotspot,Hotspots,KRAS
+KRAS.G12I,Allele Specific Hotspot,Hotspots,KRAS
+KRAS.G12L,Allele Specific Hotspot,Hotspots,KRAS
+KRAS.G12R,Allele Specific Hotspot,Hotspots,KRAS
+KRAS.G12S,Allele Specific Hotspot,Hotspots,KRAS
+KRAS.G12V,Allele Specific Hotspot,Hotspots,KRAS
+KRAS.G13A,Allele Specific Hotspot,Hotspots,KRAS
+KRAS.G13C,Allele Specific Hotspot,Hotspots,KRAS
+KRAS.G13D,Allele Specific Hotspot,Hotspots,KRAS
+KRAS.G13E,Allele Specific Hotspot,Hotspots,KRAS
+KRAS.G13R,Allele Specific Hotspot,Hotspots,KRAS
+KRAS.G13V,Allele Specific Hotspot,Hotspots,KRAS
+KRAS.G60D,Allele Specific Hotspot,Hotspots,KRAS
+KRAS.G60S,Allele Specific Hotspot,Hotspots,KRAS
+KRAS.G60V,Allele Specific Hotspot,Hotspots,KRAS
+KRAS.I36M,Allele Specific Hotspot,Hotspots,KRAS
+KRAS.K117N,Allele Specific Hotspot,Hotspots,KRAS
+KRAS.K117R,Allele Specific Hotspot,Hotspots,KRAS
+KRAS.K5E,Allele Specific Hotspot,Hotspots,KRAS
+KRAS.L19F,Allele Specific Hotspot,Hotspots,KRAS
+KRAS.Q22H,Allele Specific Hotspot,Hotspots,KRAS
+KRAS.Q22K,Allele Specific Hotspot,Hotspots,KRAS
+KRAS.Q61A,Allele Specific Hotspot,Hotspots,KRAS
+KRAS.Q61E,Allele Specific Hotspot,Hotspots,KRAS
+KRAS.Q61H,Allele Specific Hotspot,Hotspots,KRAS
+KRAS.Q61K,Allele Specific Hotspot,Hotspots,KRAS
+KRAS.Q61L,Allele Specific Hotspot,Hotspots,KRAS
+KRAS.Q61P,Allele Specific Hotspot,Hotspots,KRAS
+KRAS.Q61R,Allele Specific Hotspot,Hotspots,KRAS
+KRAS.R68M,Allele Specific Hotspot,Hotspots,KRAS
+KRAS.R68S,Allele Specific Hotspot,Hotspots,KRAS
+MAP2K1.A132V,Allele Specific Hotspot,Hotspots,MAP2K1
+MAP2K1.A52V,Allele Specific Hotspot,Hotspots,MAP2K1
+MAP2K1.C121S,Allele Specific Hotspot,Hotspots,MAP2K1
+MAP2K1.E102_I103del,Allele Specific Hotspot,Hotspots,MAP2K1
+MAP2K1.E203K,Allele Specific Hotspot,Hotspots,MAP2K1
+MAP2K1.E203V,Allele Specific Hotspot,Hotspots,MAP2K1
+MAP2K1.F53C,Allele Specific Hotspot,Hotspots,MAP2K1
+MAP2K1.F53I,Allele Specific Hotspot,Hotspots,MAP2K1
+MAP2K1.F53L,Allele Specific Hotspot,Hotspots,MAP2K1
+MAP2K1.F53V,Allele Specific Hotspot,Hotspots,MAP2K1
+MAP2K1.G128D,Allele Specific Hotspot,Hotspots,MAP2K1
+MAP2K1.G128V,Allele Specific Hotspot,Hotspots,MAP2K1
+MAP2K1.I103_K104del,Allele Specific Hotspot,Hotspots,MAP2K1
+MAP2K1.I99_K104del,Allele Specific Hotspot,Hotspots,MAP2K1
+MAP2K1.K57E,Allele Specific Hotspot,Hotspots,MAP2K1
+MAP2K1.K57N,Allele Specific Hotspot,Hotspots,MAP2K1
+MAP2K1.K57T,Allele Specific Hotspot,Hotspots,MAP2K1
+MAP2K1.N122D,Allele Specific Hotspot,Hotspots,MAP2K1
+MAP2K1.P105_A106del,Allele Specific Hotspot,Hotspots,MAP2K1
+MAP2K1.P105_I107delinsL,Allele Specific Hotspot,Hotspots,MAP2K1
+MAP2K1.P124L,Allele Specific Hotspot,Hotspots,MAP2K1
+MAP2K1.P124M,Allele Specific Hotspot,Hotspots,MAP2K1
+MAP2K1.P124Q,Allele Specific Hotspot,Hotspots,MAP2K1
+MAP2K1.P124R,Allele Specific Hotspot,Hotspots,MAP2K1
+MAP2K1.P124S,Allele Specific Hotspot,Hotspots,MAP2K1
+MAP2K1.Q56P,Allele Specific Hotspot,Hotspots,MAP2K1
+MAP2K1.R49H,Allele Specific Hotspot,Hotspots,MAP2K1
+MAP2K1.Y130C,Allele Specific Hotspot,Hotspots,MAP2K1
+MAP2K1.Y130H,Allele Specific Hotspot,Hotspots,MAP2K1
+MAP2K1.Y130N,Allele Specific Hotspot,Hotspots,MAP2K1
+MAPK1.D321N,Allele Specific Hotspot,Hotspots,MAPK1
+MAPK1.E322A,Allele Specific Hotspot,Hotspots,MAPK1
+MAPK1.E322K,Allele Specific Hotspot,Hotspots,MAPK1
+MAPK1.E81K,Allele Specific Hotspot,Hotspots,MAPK1
+MAPK1.R135K,Allele Specific Hotspot,Hotspots,MAPK1
+MAX.H28R,Allele Specific Hotspot,Hotspots,MAX
+MAX.R36W,Allele Specific Hotspot,Hotspots,MAX
+MAX.R60Q,Allele Specific Hotspot,Hotspots,MAX
+MAX.R60W,Allele Specific Hotspot,Hotspots,MAX
+MED12.G44A,Allele Specific Hotspot,Hotspots,MED12
+MED12.G44C,Allele Specific Hotspot,Hotspots,MED12
+MED12.G44D,Allele Specific Hotspot,Hotspots,MED12
+MED12.G44S,Allele Specific Hotspot,Hotspots,MED12
+MED12.G44V,Allele Specific Hotspot,Hotspots,MED12
+MED12.K42_N46del,Allele Specific Hotspot,Hotspots,MED12
+MED12.L1224F,Allele Specific Hotspot,Hotspots,MED12
+MED12.L1224V,Allele Specific Hotspot,Hotspots,MED12
+MED12.N46_S52del,Allele Specific Hotspot,Hotspots,MED12
+MED12.P49_E55del,Allele Specific Hotspot,Hotspots,MED12
+MED12.V41_S52del,Allele Specific Hotspot,Hotspots,MED12
+MET.D1010H,Allele Specific Hotspot,Hotspots,MET
+MET.D1010N,Allele Specific Hotspot,Hotspots,MET
+MET.D1010Y,Allele Specific Hotspot,Hotspots,MET
+MET.F1200I,Allele Specific Hotspot,Hotspots,MET
+MET.H1094R,Allele Specific Hotspot,Hotspots,MET
+MET.H1094Y,Allele Specific Hotspot,Hotspots,MET
+MET.M1250T,Allele Specific Hotspot,Hotspots,MET
+MET.V1070A,Allele Specific Hotspot,Hotspots,MET
+MET.X1010_splice,Allele Specific Hotspot,Hotspots,MET
+MET.Y1003C,Allele Specific Hotspot,Hotspots,MET
+MET.Y1003F,Allele Specific Hotspot,Hotspots,MET
+MET.Y1230C,Allele Specific Hotspot,Hotspots,MET
+MET.Y1230H,Allele Specific Hotspot,Hotspots,MET
+MET.Y1230S,Allele Specific Hotspot,Hotspots,MET
+MSH2.E580*,Allele Specific Hotspot,Hotspots,MSH2
+MTOR.A1459D,Allele Specific Hotspot,Hotspots,MTOR
+MTOR.A1459P,Allele Specific Hotspot,Hotspots,MTOR
+MTOR.A1459V,Allele Specific Hotspot,Hotspots,MTOR
+MTOR.A1459_D1468del,Allele Specific Hotspot,Hotspots,MTOR
+MTOR.A1971P,Allele Specific Hotspot,Hotspots,MTOR
+MTOR.A1971T,Allele Specific Hotspot,Hotspots,MTOR
+MTOR.C1483F,Allele Specific Hotspot,Hotspots,MTOR
+MTOR.C1483R,Allele Specific Hotspot,Hotspots,MTOR
+MTOR.C1483W,Allele Specific Hotspot,Hotspots,MTOR
+MTOR.C1483Y,Allele Specific Hotspot,Hotspots,MTOR
+MTOR.E1455_D1458dup,Allele Specific Hotspot,Hotspots,MTOR
+MTOR.E1799K,Allele Specific Hotspot,Hotspots,MTOR
+MTOR.F1888I,Allele Specific Hotspot,Hotspots,MTOR
+MTOR.F1888L,Allele Specific Hotspot,Hotspots,MTOR
+MTOR.F1888V,Allele Specific Hotspot,Hotspots,MTOR
+MTOR.I1973F,Allele Specific Hotspot,Hotspots,MTOR
+MTOR.I2500F,Allele Specific Hotspot,Hotspots,MTOR
+MTOR.I2500M,Allele Specific Hotspot,Hotspots,MTOR
+MTOR.I2500N,Allele Specific Hotspot,Hotspots,MTOR
+MTOR.K1465N,Allele Specific Hotspot,Hotspots,MTOR
+MTOR.L1460P,Allele Specific Hotspot,Hotspots,MTOR
+MTOR.L2427Q,Allele Specific Hotspot,Hotspots,MTOR
+MTOR.L2427R,Allele Specific Hotspot,Hotspots,MTOR
+MTOR.M1998I,Allele Specific Hotspot,Hotspots,MTOR
+MTOR.M2327I,Allele Specific Hotspot,Hotspots,MTOR
+MTOR.M2327V,Allele Specific Hotspot,Hotspots,MTOR
+MTOR.S2215F,Allele Specific Hotspot,Hotspots,MTOR
+MTOR.S2215T,Allele Specific Hotspot,Hotspots,MTOR
+MTOR.S2215Y,Allele Specific Hotspot,Hotspots,MTOR
+MTOR.T1977I,Allele Specific Hotspot,Hotspots,MTOR
+MTOR.T1977K,Allele Specific Hotspot,Hotspots,MTOR
+MTOR.T1977R,Allele Specific Hotspot,Hotspots,MTOR
+MTOR.V2006F,Allele Specific Hotspot,Hotspots,MTOR
+MTOR.V2006I,Allele Specific Hotspot,Hotspots,MTOR
+MTOR.V2006L,Allele Specific Hotspot,Hotspots,MTOR
+MTOR.W1456_L1460delinsC,Allele Specific Hotspot,Hotspots,MTOR
+MTOR.Y1450_W1456del,Allele Specific Hotspot,Hotspots,MTOR
+MYCN.P44F,Allele Specific Hotspot,Hotspots,MYCN
+MYCN.P44L,Allele Specific Hotspot,Hotspots,MYCN
+MYC.P74L,Allele Specific Hotspot,Hotspots,MYC
+MYC.P74Q,Allele Specific Hotspot,Hotspots,MYC
+MYC.P74R,Allele Specific Hotspot,Hotspots,MYC
+MYC.P74S,Allele Specific Hotspot,Hotspots,MYC
+MYC.P74T,Allele Specific Hotspot,Hotspots,MYC
+MYC.S161L,Allele Specific Hotspot,Hotspots,MYC
+MYC.S298del,Allele Specific Hotspot,Hotspots,MYC
+MYC.T73I,Allele Specific Hotspot,Hotspots,MYC
+MYD88.L265P,Allele Specific Hotspot,Hotspots,MYD88
+MYD88.M232T,Allele Specific Hotspot,Hotspots,MYD88
+MYD88.S243N,Allele Specific Hotspot,Hotspots,MYD88
+MYOD1.L122R,Allele Specific Hotspot,Hotspots,MYOD1
+NF1.R1241*,Allele Specific Hotspot,Hotspots,NF1
+NF1.R1870Q,Allele Specific Hotspot,Hotspots,NF1
+NF1.R2450Q,Allele Specific Hotspot,Hotspots,NF1
+NF1.R440*,Allele Specific Hotspot,Hotspots,NF1
+NF1.R440Q,Allele Specific Hotspot,Hotspots,NF1
+NF1.R461*,Allele Specific Hotspot,Hotspots,NF1
+NF1.R461Q,Allele Specific Hotspot,Hotspots,NF1
+NFE2L2.D21_I22delinsE,Allele Specific Hotspot,Hotspots,NFE2L2
+NFE2L2.D27del,Allele Specific Hotspot,Hotspots,NFE2L2
+NFE2L2.D29G,Allele Specific Hotspot,Hotspots,NFE2L2
+NFE2L2.D29H,Allele Specific Hotspot,Hotspots,NFE2L2
+NFE2L2.D29N,Allele Specific Hotspot,Hotspots,NFE2L2
+NFE2L2.D29Y,Allele Specific Hotspot,Hotspots,NFE2L2
+NFE2L2.D77G,Allele Specific Hotspot,Hotspots,NFE2L2
+NFE2L2.D77H,Allele Specific Hotspot,Hotspots,NFE2L2
+NFE2L2.D77V,Allele Specific Hotspot,Hotspots,NFE2L2
+NFE2L2.D77Y,Allele Specific Hotspot,Hotspots,NFE2L2
+NFE2L2.E35_R42del,Allele Specific Hotspot,Hotspots,NFE2L2
+NFE2L2.E79D,Allele Specific Hotspot,Hotspots,NFE2L2
+NFE2L2.E79G,Allele Specific Hotspot,Hotspots,NFE2L2
+NFE2L2.E79K,Allele Specific Hotspot,Hotspots,NFE2L2
+NFE2L2.E79Q,Allele Specific Hotspot,Hotspots,NFE2L2
+NFE2L2.E79V,Allele Specific Hotspot,Hotspots,NFE2L2
+NFE2L2.E79del,Allele Specific Hotspot,Hotspots,NFE2L2
+NFE2L2.E82A,Allele Specific Hotspot,Hotspots,NFE2L2
+NFE2L2.E82D,Allele Specific Hotspot,Hotspots,NFE2L2
+NFE2L2.E82G,Allele Specific Hotspot,Hotspots,NFE2L2
+NFE2L2.E82Q,Allele Specific Hotspot,Hotspots,NFE2L2
+NFE2L2.F37del,Allele Specific Hotspot,Hotspots,NFE2L2
+NFE2L2.G31A,Allele Specific Hotspot,Hotspots,NFE2L2
+NFE2L2.G31E,Allele Specific Hotspot,Hotspots,NFE2L2
+NFE2L2.G31R,Allele Specific Hotspot,Hotspots,NFE2L2
+NFE2L2.G31V,Allele Specific Hotspot,Hotspots,NFE2L2
+NFE2L2.G31del,Allele Specific Hotspot,Hotspots,NFE2L2
+NFE2L2.G81A,Allele Specific Hotspot,Hotspots,NFE2L2
+NFE2L2.G81C,Allele Specific Hotspot,Hotspots,NFE2L2
+NFE2L2.G81D,Allele Specific Hotspot,Hotspots,NFE2L2
+NFE2L2.G81R,Allele Specific Hotspot,Hotspots,NFE2L2
+NFE2L2.G81S,Allele Specific Hotspot,Hotspots,NFE2L2
+NFE2L2.G81V,Allele Specific Hotspot,Hotspots,NFE2L2
+NFE2L2.I22_D29del,Allele Specific Hotspot,Hotspots,NFE2L2
+NFE2L2.I28T,Allele Specific Hotspot,Hotspots,NFE2L2
+NFE2L2.I28dup,Allele Specific Hotspot,Hotspots,NFE2L2
+NFE2L2.L30F,Allele Specific Hotspot,Hotspots,NFE2L2
+NFE2L2.L30H,Allele Specific Hotspot,Hotspots,NFE2L2
+NFE2L2.L30P,Allele Specific Hotspot,Hotspots,NFE2L2
+NFE2L2.L30R,Allele Specific Hotspot,Hotspots,NFE2L2
+NFE2L2.L30_S33del,Allele Specific Hotspot,Hotspots,NFE2L2
+NFE2L2.L74_Q87del,Allele Specific Hotspot,Hotspots,NFE2L2
+NFE2L2.L76_E82del,Allele Specific Hotspot,Hotspots,NFE2L2
+NFE2L2.Q26H,Allele Specific Hotspot,Hotspots,NFE2L2
+NFE2L2.Q26K,Allele Specific Hotspot,Hotspots,NFE2L2
+NFE2L2.Q26P,Allele Specific Hotspot,Hotspots,NFE2L2
+NFE2L2.Q26R,Allele Specific Hotspot,Hotspots,NFE2L2
+NFE2L2.Q73_T80del,Allele Specific Hotspot,Hotspots,NFE2L2
+NFE2L2.R34*,Allele Specific Hotspot,Hotspots,NFE2L2
+NFE2L2.R34G,Allele Specific Hotspot,Hotspots,NFE2L2
+NFE2L2.R34L,Allele Specific Hotspot,Hotspots,NFE2L2
+NFE2L2.R34P,Allele Specific Hotspot,Hotspots,NFE2L2
+NFE2L2.R34Q,Allele Specific Hotspot,Hotspots,NFE2L2
+NFE2L2.R34_S40del,Allele Specific Hotspot,Hotspots,NFE2L2
+NFE2L2.S33_R34del,Allele Specific Hotspot,Hotspots,NFE2L2
+NFE2L2.T80A,Allele Specific Hotspot,Hotspots,NFE2L2
+NFE2L2.T80I,Allele Specific Hotspot,Hotspots,NFE2L2
+NFE2L2.T80K,Allele Specific Hotspot,Hotspots,NFE2L2
+NFE2L2.T80P,Allele Specific Hotspot,Hotspots,NFE2L2
+NFE2L2.T80R,Allele Specific Hotspot,Hotspots,NFE2L2
+NFE2L2.W24C,Allele Specific Hotspot,Hotspots,NFE2L2
+NFE2L2.W24R,Allele Specific Hotspot,Hotspots,NFE2L2
+NFE2L2.W24S,Allele Specific Hotspot,Hotspots,NFE2L2
+NOTCH1.A2023T,Allele Specific Hotspot,Hotspots,NOTCH1
+NOTCH1.A465T,Allele Specific Hotspot,Hotspots,NOTCH1
+NOTCH1.C359del,Allele Specific Hotspot,Hotspots,NOTCH1
+NOTCH1.C440F,Allele Specific Hotspot,Hotspots,NOTCH1
+NOTCH1.C440R,Allele Specific Hotspot,Hotspots,NOTCH1
+NOTCH1.C440W,Allele Specific Hotspot,Hotspots,NOTCH1
+NOTCH1.C456Y,Allele Specific Hotspot,Hotspots,NOTCH1
+NOTCH1.C467F,Allele Specific Hotspot,Hotspots,NOTCH1
+NOTCH1.D338del,Allele Specific Hotspot,Hotspots,NOTCH1
+NOTCH1.D469Y,Allele Specific Hotspot,Hotspots,NOTCH1
+NOTCH1.E455K,Allele Specific Hotspot,Hotspots,NOTCH1
+NOTCH1.F357del,Allele Specific Hotspot,Hotspots,NOTCH1
+NOTCH1.G310E,Allele Specific Hotspot,Hotspots,NOTCH1
+NOTCH1.G310R,Allele Specific Hotspot,Hotspots,NOTCH1
+NOTCH1.I471T,Allele Specific Hotspot,Hotspots,NOTCH1
+NOTCH1.P460L,Allele Specific Hotspot,Hotspots,NOTCH1
+NOTCH1.P460S,Allele Specific Hotspot,Hotspots,NOTCH1
+NOTCH1.R365C,Allele Specific Hotspot,Hotspots,NOTCH1
+NOTCH1.R365S,Allele Specific Hotspot,Hotspots,NOTCH1
+NOTCH1.S356del,Allele Specific Hotspot,Hotspots,NOTCH1
+NOTCH1.V2021I,Allele Specific Hotspot,Hotspots,NOTCH1
+NOTCH1.Y358del,Allele Specific Hotspot,Hotspots,NOTCH1
+NRAS.D33H,Allele Specific Hotspot,Hotspots,NRAS
+NRAS.G12A,Allele Specific Hotspot,Hotspots,NRAS
+NRAS.G12C,Allele Specific Hotspot,Hotspots,NRAS
+NRAS.G12D,Allele Specific Hotspot,Hotspots,NRAS
+NRAS.G12R,Allele Specific Hotspot,Hotspots,NRAS
+NRAS.G12S,Allele Specific Hotspot,Hotspots,NRAS
+NRAS.G12V,Allele Specific Hotspot,Hotspots,NRAS
+NRAS.G13C,Allele Specific Hotspot,Hotspots,NRAS
+NRAS.G13D,Allele Specific Hotspot,Hotspots,NRAS
+NRAS.G13F,Allele Specific Hotspot,Hotspots,NRAS
+NRAS.G13R,Allele Specific Hotspot,Hotspots,NRAS
+NRAS.G13S,Allele Specific Hotspot,Hotspots,NRAS
+NRAS.G13V,Allele Specific Hotspot,Hotspots,NRAS
+NRAS.G60E,Allele Specific Hotspot,Hotspots,NRAS
+NRAS.G60V,Allele Specific Hotspot,Hotspots,NRAS
+NRAS.Q61H,Allele Specific Hotspot,Hotspots,NRAS
+NRAS.Q61K,Allele Specific Hotspot,Hotspots,NRAS
+NRAS.Q61L,Allele Specific Hotspot,Hotspots,NRAS
+NRAS.Q61P,Allele Specific Hotspot,Hotspots,NRAS
+NRAS.Q61R,Allele Specific Hotspot,Hotspots,NRAS
+NUP93.E14K,Allele Specific Hotspot,Hotspots,NUP93
+NUP93.Q15*,Allele Specific Hotspot,Hotspots,NUP93
+NUP93.Q15K,Allele Specific Hotspot,Hotspots,NUP93
+PDGFRA.C235S,Allele Specific Hotspot,Hotspots,PDGFRA
+PDGFRA.C235Y,Allele Specific Hotspot,Hotspots,PDGFRA
+PDGFRA.D842H,Allele Specific Hotspot,Hotspots,PDGFRA
+PDGFRA.D842I,Allele Specific Hotspot,Hotspots,PDGFRA
+PDGFRA.D842V,Allele Specific Hotspot,Hotspots,PDGFRA
+PDGFRA.E229*,Allele Specific Hotspot,Hotspots,PDGFRA
+PDGFRA.E229K,Allele Specific Hotspot,Hotspots,PDGFRA
+PDGFRA.E229V,Allele Specific Hotspot,Hotspots,PDGFRA
+PDGFRA.N659K,Allele Specific Hotspot,Hotspots,PDGFRA
+PDGFRA.N659S,Allele Specific Hotspot,Hotspots,PDGFRA
+PDGFRA.N659Y,Allele Specific Hotspot,Hotspots,PDGFRA
+PIK3CA.C378F,Allele Specific Hotspot,Hotspots,PIK3CA
+PIK3CA.C378R,Allele Specific Hotspot,Hotspots,PIK3CA
+PIK3CA.C378Y,Allele Specific Hotspot,Hotspots,PIK3CA
+PIK3CA.C420R,Allele Specific Hotspot,Hotspots,PIK3CA
+PIK3CA.C604R,Allele Specific Hotspot,Hotspots,PIK3CA
+PIK3CA.C901F,Allele Specific Hotspot,Hotspots,PIK3CA
+PIK3CA.C90G,Allele Specific Hotspot,Hotspots,PIK3CA
+PIK3CA.C90R,Allele Specific Hotspot,Hotspots,PIK3CA
+PIK3CA.C90S,Allele Specific Hotspot,Hotspots,PIK3CA
+PIK3CA.C90Y,Allele Specific Hotspot,Hotspots,PIK3CA
+PIK3CA.D350G,Allele Specific Hotspot,Hotspots,PIK3CA
+PIK3CA.D350N,Allele Specific Hotspot,Hotspots,PIK3CA
+PIK3CA.D350V,Allele Specific Hotspot,Hotspots,PIK3CA
+PIK3CA.D939G,Allele Specific Hotspot,Hotspots,PIK3CA
+PIK3CA.E110_K111dup,Allele Specific Hotspot,Hotspots,PIK3CA
+PIK3CA.E110del,Allele Specific Hotspot,Hotspots,PIK3CA
+PIK3CA.E365K,Allele Specific Hotspot,Hotspots,PIK3CA
+PIK3CA.E39K,Allele Specific Hotspot,Hotspots,PIK3CA
+PIK3CA.E453D,Allele Specific Hotspot,Hotspots,PIK3CA
+PIK3CA.E453K,Allele Specific Hotspot,Hotspots,PIK3CA
+PIK3CA.E453Q,Allele Specific Hotspot,Hotspots,PIK3CA
+PIK3CA.E453_D454del,Allele Specific Hotspot,Hotspots,PIK3CA
+PIK3CA.E453_P466del,Allele Specific Hotspot,Hotspots,PIK3CA
+PIK3CA.E453_T462del,Allele Specific Hotspot,Hotspots,PIK3CA
+PIK3CA.E453del,Allele Specific Hotspot,Hotspots,PIK3CA
+PIK3CA.E542A,Allele Specific Hotspot,Hotspots,PIK3CA
+PIK3CA.E542G,Allele Specific Hotspot,Hotspots,PIK3CA
+PIK3CA.E542K,Allele Specific Hotspot,Hotspots,PIK3CA
+PIK3CA.E542Q,Allele Specific Hotspot,Hotspots,PIK3CA
+PIK3CA.E542V,Allele Specific Hotspot,Hotspots,PIK3CA
+PIK3CA.E545A,Allele Specific Hotspot,Hotspots,PIK3CA
+PIK3CA.E545D,Allele Specific Hotspot,Hotspots,PIK3CA
+PIK3CA.E545G,Allele Specific Hotspot,Hotspots,PIK3CA
+PIK3CA.E545K,Allele Specific Hotspot,Hotspots,PIK3CA
+PIK3CA.E545Q,Allele Specific Hotspot,Hotspots,PIK3CA
+PIK3CA.E547D,Allele Specific Hotspot,Hotspots,PIK3CA
+PIK3CA.E547K,Allele Specific Hotspot,Hotspots,PIK3CA
+PIK3CA.E726A,Allele Specific Hotspot,Hotspots,PIK3CA
+PIK3CA.E726K,Allele Specific Hotspot,Hotspots,PIK3CA
+PIK3CA.E81*,Allele Specific Hotspot,Hotspots,PIK3CA
+PIK3CA.E81K,Allele Specific Hotspot,Hotspots,PIK3CA
+PIK3CA.E970K,Allele Specific Hotspot,Hotspots,PIK3CA
+PIK3CA.G1007D,Allele Specific Hotspot,Hotspots,PIK3CA
+PIK3CA.G1007R,Allele Specific Hotspot,Hotspots,PIK3CA
+PIK3CA.G1049A,Allele Specific Hotspot,Hotspots,PIK3CA
+PIK3CA.G1049R,Allele Specific Hotspot,Hotspots,PIK3CA
+PIK3CA.G106C,Allele Specific Hotspot,Hotspots,PIK3CA
+PIK3CA.G106R,Allele Specific Hotspot,Hotspots,PIK3CA
+PIK3CA.G106S,Allele Specific Hotspot,Hotspots,PIK3CA
+PIK3CA.G106V,Allele Specific Hotspot,Hotspots,PIK3CA
+PIK3CA.G106_R108del,Allele Specific Hotspot,Hotspots,PIK3CA
+PIK3CA.G118D,Allele Specific Hotspot,Hotspots,PIK3CA
+PIK3CA.G364A,Allele Specific Hotspot,Hotspots,PIK3CA
+PIK3CA.G364R,Allele Specific Hotspot,Hotspots,PIK3CA
+PIK3CA.G451_D454del,Allele Specific Hotspot,Hotspots,PIK3CA
+PIK3CA.H1047L,Allele Specific Hotspot,Hotspots,PIK3CA
+PIK3CA.H1047Q,Allele Specific Hotspot,Hotspots,PIK3CA
+PIK3CA.H1047R,Allele Specific Hotspot,Hotspots,PIK3CA
+PIK3CA.H1047Y,Allele Specific Hotspot,Hotspots,PIK3CA
+PIK3CA.H1065L,Allele Specific Hotspot,Hotspots,PIK3CA
+PIK3CA.H1065Y,Allele Specific Hotspot,Hotspots,PIK3CA
+PIK3CA.H419_C420del,Allele Specific Hotspot,Hotspots,PIK3CA
+PIK3CA.H419_L422del,Allele Specific Hotspot,Hotspots,PIK3CA
+PIK3CA.H450_L455del,Allele Specific Hotspot,Hotspots,PIK3CA
+PIK3CA.I102_E103delinsK,Allele Specific Hotspot,Hotspots,PIK3CA
+PIK3CA.I102del,Allele Specific Hotspot,Hotspots,PIK3CA
+PIK3CA.I112_L113del,Allele Specific Hotspot,Hotspots,PIK3CA
+PIK3CA.K111E,Allele Specific Hotspot,Hotspots,PIK3CA
+PIK3CA.K111N,Allele Specific Hotspot,Hotspots,PIK3CA
+PIK3CA.K111Q,Allele Specific Hotspot,Hotspots,PIK3CA
+PIK3CA.K111_I112del,Allele Specific Hotspot,Hotspots,PIK3CA
+PIK3CA.K111del,Allele Specific Hotspot,Hotspots,PIK3CA
+PIK3CA.L113del,Allele Specific Hotspot,Hotspots,PIK3CA
+PIK3CA.L436_P449dup,Allele Specific Hotspot,Hotspots,PIK3CA
+PIK3CA.L452_G460del,Allele Specific Hotspot,Hotspots,PIK3CA
+PIK3CA.L452_P458del,Allele Specific Hotspot,Hotspots,PIK3CA
+PIK3CA.M1004I,Allele Specific Hotspot,Hotspots,PIK3CA
+PIK3CA.M1004V,Allele Specific Hotspot,Hotspots,PIK3CA
+PIK3CA.M1043I,Allele Specific Hotspot,Hotspots,PIK3CA
+PIK3CA.M1043L,Allele Specific Hotspot,Hotspots,PIK3CA
+PIK3CA.M1043T,Allele Specific Hotspot,Hotspots,PIK3CA
+PIK3CA.M1043V,Allele Specific Hotspot,Hotspots,PIK3CA
+PIK3CA.N1044K,Allele Specific Hotspot,Hotspots,PIK3CA
+PIK3CA.N1044Y,Allele Specific Hotspot,Hotspots,PIK3CA
+PIK3CA.N107I,Allele Specific Hotspot,Hotspots,PIK3CA
+PIK3CA.N107S,Allele Specific Hotspot,Hotspots,PIK3CA
+PIK3CA.N114del,Allele Specific Hotspot,Hotspots,PIK3CA
+PIK3CA.N345D,Allele Specific Hotspot,Hotspots,PIK3CA
+PIK3CA.N345H,Allele Specific Hotspot,Hotspots,PIK3CA
+PIK3CA.N345I,Allele Specific Hotspot,Hotspots,PIK3CA
+PIK3CA.N345K,Allele Specific Hotspot,Hotspots,PIK3CA
+PIK3CA.N345T,Allele Specific Hotspot,Hotspots,PIK3CA
+PIK3CA.N345Y,Allele Specific Hotspot,Hotspots,PIK3CA
+PIK3CA.P104L,Allele Specific Hotspot,Hotspots,PIK3CA
+PIK3CA.P104R,Allele Specific Hotspot,Hotspots,PIK3CA
+PIK3CA.P104_V105del,Allele Specific Hotspot,Hotspots,PIK3CA
+PIK3CA.P447_L455del,Allele Specific Hotspot,Hotspots,PIK3CA
+PIK3CA.P449_L452del,Allele Specific Hotspot,Hotspots,PIK3CA
+PIK3CA.P449_L456del,Allele Specific Hotspot,Hotspots,PIK3CA
+PIK3CA.P471A,Allele Specific Hotspot,Hotspots,PIK3CA
+PIK3CA.P471L,Allele Specific Hotspot,Hotspots,PIK3CA
+PIK3CA.P539R,Allele Specific Hotspot,Hotspots,PIK3CA
+PIK3CA.Q546E,Allele Specific Hotspot,Hotspots,PIK3CA
+PIK3CA.Q546H,Allele Specific Hotspot,Hotspots,PIK3CA
+PIK3CA.Q546K,Allele Specific Hotspot,Hotspots,PIK3CA
+PIK3CA.Q546L,Allele Specific Hotspot,Hotspots,PIK3CA
+PIK3CA.Q546P,Allele Specific Hotspot,Hotspots,PIK3CA
+PIK3CA.Q546R,Allele Specific Hotspot,Hotspots,PIK3CA
+PIK3CA.R108H,Allele Specific Hotspot,Hotspots,PIK3CA
+PIK3CA.R108L,Allele Specific Hotspot,Hotspots,PIK3CA
+PIK3CA.R108S,Allele Specific Hotspot,Hotspots,PIK3CA
+PIK3CA.R108del,Allele Specific Hotspot,Hotspots,PIK3CA
+PIK3CA.R115L,Allele Specific Hotspot,Hotspots,PIK3CA
+PIK3CA.R115P,Allele Specific Hotspot,Hotspots,PIK3CA
+PIK3CA.R115Q,Allele Specific Hotspot,Hotspots,PIK3CA
+PIK3CA.R357*,Allele Specific Hotspot,Hotspots,PIK3CA
+PIK3CA.R357L,Allele Specific Hotspot,Hotspots,PIK3CA
+PIK3CA.R357Q,Allele Specific Hotspot,Hotspots,PIK3CA
+PIK3CA.R38C,Allele Specific Hotspot,Hotspots,PIK3CA
+PIK3CA.R38H,Allele Specific Hotspot,Hotspots,PIK3CA
+PIK3CA.R38L,Allele Specific Hotspot,Hotspots,PIK3CA
+PIK3CA.R38S,Allele Specific Hotspot,Hotspots,PIK3CA
+PIK3CA.R88Q,Allele Specific Hotspot,Hotspots,PIK3CA
+PIK3CA.R93L,Allele Specific Hotspot,Hotspots,PIK3CA
+PIK3CA.R93Q,Allele Specific Hotspot,Hotspots,PIK3CA
+PIK3CA.R93W,Allele Specific Hotspot,Hotspots,PIK3CA
+PIK3CA.T1025A,Allele Specific Hotspot,Hotspots,PIK3CA
+PIK3CA.T1025S,Allele Specific Hotspot,Hotspots,PIK3CA
+PIK3CA.T1052K,Allele Specific Hotspot,Hotspots,PIK3CA
+PIK3CA.V344A,Allele Specific Hotspot,Hotspots,PIK3CA
+PIK3CA.V344G,Allele Specific Hotspot,Hotspots,PIK3CA
+PIK3CA.V344M,Allele Specific Hotspot,Hotspots,PIK3CA
+PIK3CA.W11_P18del,Allele Specific Hotspot,Hotspots,PIK3CA
+PIK3CA.Y1021C,Allele Specific Hotspot,Hotspots,PIK3CA
+PIK3CA.Y1021H,Allele Specific Hotspot,Hotspots,PIK3CA
+PIK3CB.D1067A,Allele Specific Hotspot,Hotspots,PIK3CB
+PIK3CB.D1067H,Allele Specific Hotspot,Hotspots,PIK3CB
+PIK3CB.D1067V,Allele Specific Hotspot,Hotspots,PIK3CB
+PIK3CB.D1067Y,Allele Specific Hotspot,Hotspots,PIK3CB
+PIK3CB.E1051G,Allele Specific Hotspot,Hotspots,PIK3CB
+PIK3CB.E1051K,Allele Specific Hotspot,Hotspots,PIK3CB
+PIK3CB.R321Q,Allele Specific Hotspot,Hotspots,PIK3CB
+PIK3R1.D440_E451del,Allele Specific Hotspot,Hotspots,PIK3R1
+PIK3R1.D440_K448del,Allele Specific Hotspot,Hotspots,PIK3R1
+PIK3R1.D440del,Allele Specific Hotspot,Hotspots,PIK3R1
+PIK3R1.D464_E468dup,Allele Specific Hotspot,Hotspots,PIK3R1
+PIK3R1.D464_Y467del,Allele Specific Hotspot,Hotspots,PIK3R1
+PIK3R1.D464_Y470dup,Allele Specific Hotspot,Hotspots,PIK3R1
+PIK3R1.D560G,Allele Specific Hotspot,Hotspots,PIK3R1
+PIK3R1.D560H,Allele Specific Hotspot,Hotspots,PIK3R1
+PIK3R1.D560N,Allele Specific Hotspot,Hotspots,PIK3R1
+PIK3R1.D560Y,Allele Specific Hotspot,Hotspots,PIK3R1
+PIK3R1.D569G,Allele Specific Hotspot,Hotspots,PIK3R1
+PIK3R1.D569_L581delinsE,Allele Specific Hotspot,Hotspots,PIK3R1
+PIK3R1.D569dup,Allele Specific Hotspot,Hotspots,PIK3R1
+PIK3R1.D578_M582delinsE,Allele Specific Hotspot,Hotspots,PIK3R1
+PIK3R1.E403_L404del,Allele Specific Hotspot,Hotspots,PIK3R1
+PIK3R1.E403_L404delinsV,Allele Specific Hotspot,Hotspots,PIK3R1
+PIK3R1.E439del,Allele Specific Hotspot,Hotspots,PIK3R1
+PIK3R1.E451_Y452del,Allele Specific Hotspot,Hotspots,PIK3R1
+PIK3R1.E451del,Allele Specific Hotspot,Hotspots,PIK3R1
+PIK3R1.E458_K459del,Allele Specific Hotspot,Hotspots,PIK3R1
+PIK3R1.E458_Y463dup,Allele Specific Hotspot,Hotspots,PIK3R1
+PIK3R1.E458del,Allele Specific Hotspot,Hotspots,PIK3R1
+PIK3R1.E462_R465del,Allele Specific Hotspot,Hotspots,PIK3R1
+PIK3R1.E462_Y463delinsD,Allele Specific Hotspot,Hotspots,PIK3R1
+PIK3R1.E468_E469insGEYDRLYE,Allele Specific Hotspot,Hotspots,PIK3R1
+PIK3R1.E558_K561del,Allele Specific Hotspot,Hotspots,PIK3R1
+PIK3R1.E558_R562del,Allele Specific Hotspot,Hotspots,PIK3R1
+PIK3R1.F456_K459del,Allele Specific Hotspot,Hotspots,PIK3R1
+PIK3R1.F456_Q457del,Allele Specific Hotspot,Hotspots,PIK3R1
+PIK3R1.G376R,Allele Specific Hotspot,Hotspots,PIK3R1
+PIK3R1.G446_L449delinsV,Allele Specific Hotspot,Hotspots,PIK3R1
+PIK3R1.H450_E451del,Allele Specific Hotspot,Hotspots,PIK3R1
+PIK3R1.H450_E451dup,Allele Specific Hotspot,Hotspots,PIK3R1
+PIK3R1.H450_E451insD,Allele Specific Hotspot,Hotspots,PIK3R1
+PIK3R1.H450_E451insVH,Allele Specific Hotspot,Hotspots,PIK3R1
+PIK3R1.H450_K459del,Allele Specific Hotspot,Hotspots,PIK3R1
+PIK3R1.H450_Q455dup,Allele Specific Hotspot,Hotspots,PIK3R1
+PIK3R1.H450_T454del,Allele Specific Hotspot,Hotspots,PIK3R1
+PIK3R1.H450del,Allele Specific Hotspot,Hotspots,PIK3R1
+PIK3R1.I405_L420del,Allele Specific Hotspot,Hotspots,PIK3R1
+PIK3R1.I405del,Allele Specific Hotspot,Hotspots,PIK3R1
+PIK3R1.I442_N453del,Allele Specific Hotspot,Hotspots,PIK3R1
+PIK3R1.I566_P568delinsT,Allele Specific Hotspot,Hotspots,PIK3R1
+PIK3R1.I571_K575del,Allele Specific Hotspot,Hotspots,PIK3R1
+PIK3R1.I571_L581del,Allele Specific Hotspot,Hotspots,PIK3R1
+PIK3R1.I571_R574del,Allele Specific Hotspot,Hotspots,PIK3R1
+PIK3R1.K379E,Allele Specific Hotspot,Hotspots,PIK3R1
+PIK3R1.K379N,Allele Specific Hotspot,Hotspots,PIK3R1
+PIK3R1.K448_N453del,Allele Specific Hotspot,Hotspots,PIK3R1
+PIK3R1.K448_Y452del,Allele Specific Hotspot,Hotspots,PIK3R1
+PIK3R1.K459del,Allele Specific Hotspot,Hotspots,PIK3R1
+PIK3R1.K567E,Allele Specific Hotspot,Hotspots,PIK3R1
+PIK3R1.K567_I571del,Allele Specific Hotspot,Hotspots,PIK3R1
+PIK3R1.K567_L570del,Allele Specific Hotspot,Hotspots,PIK3R1
+PIK3R1.K567del,Allele Specific Hotspot,Hotspots,PIK3R1
+PIK3R1.K575_L581delinsM,Allele Specific Hotspot,Hotspots,PIK3R1
+PIK3R1.K575_R577del,Allele Specific Hotspot,Hotspots,PIK3R1
+PIK3R1.K575_R577dup,Allele Specific Hotspot,Hotspots,PIK3R1
+PIK3R1.K575_T576del,Allele Specific Hotspot,Hotspots,PIK3R1
+PIK3R1.L380del,Allele Specific Hotspot,Hotspots,PIK3R1
+PIK3R1.L449_H450insQ,Allele Specific Hotspot,Hotspots,PIK3R1
+PIK3R1.L449_K459del,Allele Specific Hotspot,Hotspots,PIK3R1
+PIK3R1.L449del,Allele Specific Hotspot,Hotspots,PIK3R1
+PIK3R1.L466_E469del,Allele Specific Hotspot,Hotspots,PIK3R1
+PIK3R1.L466del,Allele Specific Hotspot,Hotspots,PIK3R1
+PIK3R1.L570P,Allele Specific Hotspot,Hotspots,PIK3R1
+PIK3R1.L570_D578del,Allele Specific Hotspot,Hotspots,PIK3R1
+PIK3R1.L573P,Allele Specific Hotspot,Hotspots,PIK3R1
+PIK3R1.L573_K575del,Allele Specific Hotspot,Hotspots,PIK3R1
+PIK3R1.L573del,Allele Specific Hotspot,Hotspots,PIK3R1
+PIK3R1.N378del,Allele Specific Hotspot,Hotspots,PIK3R1
+PIK3R1.N441_T454del,Allele Specific Hotspot,Hotspots,PIK3R1
+PIK3R1.N453_D464dup,Allele Specific Hotspot,Hotspots,PIK3R1
+PIK3R1.N453_Q455delinsK,Allele Specific Hotspot,Hotspots,PIK3R1
+PIK3R1.N453_Q457del,Allele Specific Hotspot,Hotspots,PIK3R1
+PIK3R1.N453_Y463del,Allele Specific Hotspot,Hotspots,PIK3R1
+PIK3R1.N453del,Allele Specific Hotspot,Hotspots,PIK3R1
+PIK3R1.N564D,Allele Specific Hotspot,Hotspots,PIK3R1
+PIK3R1.P568T,Allele Specific Hotspot,Hotspots,PIK3R1
+PIK3R1.P568_L573del,Allele Specific Hotspot,Hotspots,PIK3R1
+PIK3R1.Q455_F456insL,Allele Specific Hotspot,Hotspots,PIK3R1
+PIK3R1.Q455_K459del,Allele Specific Hotspot,Hotspots,PIK3R1
+PIK3R1.Q455_S460dup,Allele Specific Hotspot,Hotspots,PIK3R1
+PIK3R1.Q457_S460del,Allele Specific Hotspot,Hotspots,PIK3R1
+PIK3R1.R348*,Allele Specific Hotspot,Hotspots,PIK3R1
+PIK3R1.R461_E462delinsQ,Allele Specific Hotspot,Hotspots,PIK3R1
+PIK3R1.R465_Y467del,Allele Specific Hotspot,Hotspots,PIK3R1
+PIK3R1.R574I,Allele Specific Hotspot,Hotspots,PIK3R1
+PIK3R1.R574T,Allele Specific Hotspot,Hotspots,PIK3R1
+PIK3R1.R574del,Allele Specific Hotspot,Hotspots,PIK3R1
+PIK3R1.R577G,Allele Specific Hotspot,Hotspots,PIK3R1
+PIK3R1.R577_D578del,Allele Specific Hotspot,Hotspots,PIK3R1
+PIK3R1.R577_L581del,Allele Specific Hotspot,Hotspots,PIK3R1
+PIK3R1.R577del,Allele Specific Hotspot,Hotspots,PIK3R1
+PIK3R1.S565N,Allele Specific Hotspot,Hotspots,PIK3R1
+PIK3R1.S565R,Allele Specific Hotspot,Hotspots,PIK3R1
+PIK3R1.T397_V401del,Allele Specific Hotspot,Hotspots,PIK3R1
+PIK3R1.T576M,Allele Specific Hotspot,Hotspots,PIK3R1
+PIK3R1.T576del,Allele Specific Hotspot,Hotspots,PIK3R1
+PIK3R1.V401_H407del,Allele Specific Hotspot,Hotspots,PIK3R1
+PIK3R1.V402_L413del,Allele Specific Hotspot,Hotspots,PIK3R1
+PIK3R1.X434_splice,Allele Specific Hotspot,Hotspots,PIK3R1
+PIK3R1.X475_splice,Allele Specific Hotspot,Hotspots,PIK3R1
+PIK3R1.X582_splice,Allele Specific Hotspot,Hotspots,PIK3R1
+PIK3R1.Y452C,Allele Specific Hotspot,Hotspots,PIK3R1
+PIK3R1.Y452H,Allele Specific Hotspot,Hotspots,PIK3R1
+PIK3R1.Y452_N453insF,Allele Specific Hotspot,Hotspots,PIK3R1
+PIK3R1.Y452_Q457del,Allele Specific Hotspot,Hotspots,PIK3R1
+PIK3R1.Y452dup,Allele Specific Hotspot,Hotspots,PIK3R1
+PIK3R1.Y463_E468dup,Allele Specific Hotspot,Hotspots,PIK3R1
+PIK3R1.Y580C,Allele Specific Hotspot,Hotspots,PIK3R1
+PIK3R1.Y580D,Allele Specific Hotspot,Hotspots,PIK3R1
+PIK3R2.D557G,Allele Specific Hotspot,Hotspots,PIK3R2
+PIK3R2.D557H,Allele Specific Hotspot,Hotspots,PIK3R2
+PIK3R2.D557N,Allele Specific Hotspot,Hotspots,PIK3R2
+PIK3R2.D557Y,Allele Specific Hotspot,Hotspots,PIK3R2
+PIK3R2.G373R,Allele Specific Hotspot,Hotspots,PIK3R2
+PMS2.K651R,Allele Specific Hotspot,Hotspots,PMS2
+POLE.E18K,Allele Specific Hotspot,Hotspots,POLE
+POLE.P286H,Allele Specific Hotspot,Hotspots,POLE
+POLE.P286L,Allele Specific Hotspot,Hotspots,POLE
+POLE.P286R,Allele Specific Hotspot,Hotspots,POLE
+POLE.P286T,Allele Specific Hotspot,Hotspots,POLE
+POLE.V411L,Allele Specific Hotspot,Hotspots,POLE
+PPP2R1A.E297D,Allele Specific Hotspot,Hotspots,PPP2R1A
+PPP2R1A.E297K,Allele Specific Hotspot,Hotspots,PPP2R1A
+PPP2R1A.L173M,Allele Specific Hotspot,Hotspots,PPP2R1A
+PPP2R1A.P179L,Allele Specific Hotspot,Hotspots,PPP2R1A
+PPP2R1A.P179R,Allele Specific Hotspot,Hotspots,PPP2R1A
+PPP2R1A.R105Q,Allele Specific Hotspot,Hotspots,PPP2R1A
+PPP2R1A.R134W,Allele Specific Hotspot,Hotspots,PPP2R1A
+PPP2R1A.R144C,Allele Specific Hotspot,Hotspots,PPP2R1A
+PPP2R1A.R144H,Allele Specific Hotspot,Hotspots,PPP2R1A
+PPP2R1A.R182W,Allele Specific Hotspot,Hotspots,PPP2R1A
+PPP2R1A.R183Q,Allele Specific Hotspot,Hotspots,PPP2R1A
+PPP2R1A.R183W,Allele Specific Hotspot,Hotspots,PPP2R1A
+PPP2R1A.R221W,Allele Specific Hotspot,Hotspots,PPP2R1A
+PPP2R1A.R258C,Allele Specific Hotspot,Hotspots,PPP2R1A
+PPP2R1A.R258H,Allele Specific Hotspot,Hotspots,PPP2R1A
+PPP2R1A.R260C,Allele Specific Hotspot,Hotspots,PPP2R1A
+PPP2R1A.S143F,Allele Specific Hotspot,Hotspots,PPP2R1A
+PPP2R1A.S146L,Allele Specific Hotspot,Hotspots,PPP2R1A
+PPP2R1A.S219L,Allele Specific Hotspot,Hotspots,PPP2R1A
+PPP2R1A.S256F,Allele Specific Hotspot,Hotspots,PPP2R1A
+PPP2R1A.S256Y,Allele Specific Hotspot,Hotspots,PPP2R1A
+PPP2R1A.V220M,Allele Specific Hotspot,Hotspots,PPP2R1A
+PPP2R1A.W140C,Allele Specific Hotspot,Hotspots,PPP2R1A
+PPP2R1A.W257C,Allele Specific Hotspot,Hotspots,PPP2R1A
+PPP6C.R264C,Allele Specific Hotspot,Hotspots,PPP6C
+PPP6C.S270L,Allele Specific Hotspot,Hotspots,PPP6C
+PRKCI.R480C,Allele Specific Hotspot,Hotspots,PRKCI
+PRKCI.R480H,Allele Specific Hotspot,Hotspots,PRKCI
+PRKCI.R480S,Allele Specific Hotspot,Hotspots,PRKCI
+PTEN.A121T,Allele Specific Hotspot,Hotspots,PTEN
+PTEN.A126D,Allele Specific Hotspot,Hotspots,PTEN
+PTEN.A126G,Allele Specific Hotspot,Hotspots,PTEN
+PTEN.A126S,Allele Specific Hotspot,Hotspots,PTEN
+PTEN.A126V,Allele Specific Hotspot,Hotspots,PTEN
+PTEN.A34V,Allele Specific Hotspot,Hotspots,PTEN
+PTEN.C105R,Allele Specific Hotspot,Hotspots,PTEN
+PTEN.C105S,Allele Specific Hotspot,Hotspots,PTEN
+PTEN.C105W,Allele Specific Hotspot,Hotspots,PTEN
+PTEN.C105Y,Allele Specific Hotspot,Hotspots,PTEN
+PTEN.C124G,Allele Specific Hotspot,Hotspots,PTEN
+PTEN.C124R,Allele Specific Hotspot,Hotspots,PTEN
+PTEN.C124S,Allele Specific Hotspot,Hotspots,PTEN
+PTEN.C124Y,Allele Specific Hotspot,Hotspots,PTEN
+PTEN.C136*,Allele Specific Hotspot,Hotspots,PTEN
+PTEN.C136F,Allele Specific Hotspot,Hotspots,PTEN
+PTEN.C136R,Allele Specific Hotspot,Hotspots,PTEN
+PTEN.C136Y,Allele Specific Hotspot,Hotspots,PTEN
+PTEN.C71F,Allele Specific Hotspot,Hotspots,PTEN
+PTEN.C71Y,Allele Specific Hotspot,Hotspots,PTEN
+PTEN.D24E,Allele Specific Hotspot,Hotspots,PTEN
+PTEN.D24G,Allele Specific Hotspot,Hotspots,PTEN
+PTEN.D24H,Allele Specific Hotspot,Hotspots,PTEN
+PTEN.D24N,Allele Specific Hotspot,Hotspots,PTEN
+PTEN.D24V,Allele Specific Hotspot,Hotspots,PTEN
+PTEN.D92E,Allele Specific Hotspot,Hotspots,PTEN
+PTEN.D92G,Allele Specific Hotspot,Hotspots,PTEN
+PTEN.D92H,Allele Specific Hotspot,Hotspots,PTEN
+PTEN.D92N,Allele Specific Hotspot,Hotspots,PTEN
+PTEN.D92V,Allele Specific Hotspot,Hotspots,PTEN
+PTEN.D92Y,Allele Specific Hotspot,Hotspots,PTEN
+PTEN.G127*,Allele Specific Hotspot,Hotspots,PTEN
+PTEN.G127E,Allele Specific Hotspot,Hotspots,PTEN
+PTEN.G127R,Allele Specific Hotspot,Hotspots,PTEN
+PTEN.G127V,Allele Specific Hotspot,Hotspots,PTEN
+PTEN.G129*,Allele Specific Hotspot,Hotspots,PTEN
+PTEN.G129E,Allele Specific Hotspot,Hotspots,PTEN
+PTEN.G129R,Allele Specific Hotspot,Hotspots,PTEN
+PTEN.G129V,Allele Specific Hotspot,Hotspots,PTEN
+PTEN.G132A,Allele Specific Hotspot,Hotspots,PTEN
+PTEN.G132D,Allele Specific Hotspot,Hotspots,PTEN
+PTEN.G132S,Allele Specific Hotspot,Hotspots,PTEN
+PTEN.G132V,Allele Specific Hotspot,Hotspots,PTEN
+PTEN.G165*,Allele Specific Hotspot,Hotspots,PTEN
+PTEN.G165E,Allele Specific Hotspot,Hotspots,PTEN
+PTEN.G165R,Allele Specific Hotspot,Hotspots,PTEN
+PTEN.G251A,Allele Specific Hotspot,Hotspots,PTEN
+PTEN.G251D,Allele Specific Hotspot,Hotspots,PTEN
+PTEN.G251V,Allele Specific Hotspot,Hotspots,PTEN
+PTEN.G36E,Allele Specific Hotspot,Hotspots,PTEN
+PTEN.G36R,Allele Specific Hotspot,Hotspots,PTEN
+PTEN.H123D,Allele Specific Hotspot,Hotspots,PTEN
+PTEN.H123L,Allele Specific Hotspot,Hotspots,PTEN
+PTEN.H123Y,Allele Specific Hotspot,Hotspots,PTEN
+PTEN.H61N,Allele Specific Hotspot,Hotspots,PTEN
+PTEN.H61R,Allele Specific Hotspot,Hotspots,PTEN
+PTEN.H93L,Allele Specific Hotspot,Hotspots,PTEN
+PTEN.H93R,Allele Specific Hotspot,Hotspots,PTEN
+PTEN.H93Y,Allele Specific Hotspot,Hotspots,PTEN
+PTEN.I101T,Allele Specific Hotspot,Hotspots,PTEN
+PTEN.I135K,Allele Specific Hotspot,Hotspots,PTEN
+PTEN.I28F,Allele Specific Hotspot,Hotspots,PTEN
+PTEN.I28M,Allele Specific Hotspot,Hotspots,PTEN
+PTEN.I28S,Allele Specific Hotspot,Hotspots,PTEN
+PTEN.I32S,Allele Specific Hotspot,Hotspots,PTEN
+PTEN.I33S,Allele Specific Hotspot,Hotspots,PTEN
+PTEN.I67K,Allele Specific Hotspot,Hotspots,PTEN
+PTEN.I67T,Allele Specific Hotspot,Hotspots,PTEN
+PTEN.I67V,Allele Specific Hotspot,Hotspots,PTEN
+PTEN.K125N,Allele Specific Hotspot,Hotspots,PTEN
+PTEN.K125T,Allele Specific Hotspot,Hotspots,PTEN
+PTEN.K128N,Allele Specific Hotspot,Hotspots,PTEN
+PTEN.K128Q,Allele Specific Hotspot,Hotspots,PTEN
+PTEN.L140*,Allele Specific Hotspot,Hotspots,PTEN
+PTEN.L140F,Allele Specific Hotspot,Hotspots,PTEN
+PTEN.L146*,Allele Specific Hotspot,Hotspots,PTEN
+PTEN.L152P,Allele Specific Hotspot,Hotspots,PTEN
+PTEN.L247*,Allele Specific Hotspot,Hotspots,PTEN
+PTEN.L25F,Allele Specific Hotspot,Hotspots,PTEN
+PTEN.L25V,Allele Specific Hotspot,Hotspots,PTEN
+PTEN.L320*,Allele Specific Hotspot,Hotspots,PTEN
+PTEN.L320S,Allele Specific Hotspot,Hotspots,PTEN
+PTEN.L70H,Allele Specific Hotspot,Hotspots,PTEN
+PTEN.M134I,Allele Specific Hotspot,Hotspots,PTEN
+PTEN.M35I,Allele Specific Hotspot,Hotspots,PTEN
+PTEN.M35L,Allele Specific Hotspot,Hotspots,PTEN
+PTEN.M35V,Allele Specific Hotspot,Hotspots,PTEN
+PTEN.N48K,Allele Specific Hotspot,Hotspots,PTEN
+PTEN.P38F,Allele Specific Hotspot,Hotspots,PTEN
+PTEN.P38L,Allele Specific Hotspot,Hotspots,PTEN
+PTEN.P38S,Allele Specific Hotspot,Hotspots,PTEN
+PTEN.P95L,Allele Specific Hotspot,Hotspots,PTEN
+PTEN.P96T,Allele Specific Hotspot,Hotspots,PTEN
+PTEN.Q171*,Allele Specific Hotspot,Hotspots,PTEN
+PTEN.Q171K,Allele Specific Hotspot,Hotspots,PTEN
+PTEN.Q171R,Allele Specific Hotspot,Hotspots,PTEN
+PTEN.R130*,Allele Specific Hotspot,Hotspots,PTEN
+PTEN.R130G,Allele Specific Hotspot,Hotspots,PTEN
+PTEN.R130L,Allele Specific Hotspot,Hotspots,PTEN
+PTEN.R130P,Allele Specific Hotspot,Hotspots,PTEN
+PTEN.R130Q,Allele Specific Hotspot,Hotspots,PTEN
+PTEN.R130S,Allele Specific Hotspot,Hotspots,PTEN
+PTEN.R159K,Allele Specific Hotspot,Hotspots,PTEN
+PTEN.R159S,Allele Specific Hotspot,Hotspots,PTEN
+PTEN.R173C,Allele Specific Hotspot,Hotspots,PTEN
+PTEN.R173H,Allele Specific Hotspot,Hotspots,PTEN
+PTEN.R173P,Allele Specific Hotspot,Hotspots,PTEN
+PTEN.R233*,Allele Specific Hotspot,Hotspots,PTEN
+PTEN.R233Q,Allele Specific Hotspot,Hotspots,PTEN
+PTEN.R335*,Allele Specific Hotspot,Hotspots,PTEN
+PTEN.S170I,Allele Specific Hotspot,Hotspots,PTEN
+PTEN.S170N,Allele Specific Hotspot,Hotspots,PTEN
+PTEN.T131A,Allele Specific Hotspot,Hotspots,PTEN
+PTEN.T167S,Allele Specific Hotspot,Hotspots,PTEN
+PTEN.T277*,Allele Specific Hotspot,Hotspots,PTEN
+PTEN.T277A,Allele Specific Hotspot,Hotspots,PTEN
+PTEN.T277I,Allele Specific Hotspot,Hotspots,PTEN
+PTEN.T277N,Allele Specific Hotspot,Hotspots,PTEN
+PTEN.V175A,Allele Specific Hotspot,Hotspots,PTEN
+PTEN.V175E,Allele Specific Hotspot,Hotspots,PTEN
+PTEN.W111*,Allele Specific Hotspot,Hotspots,PTEN
+PTEN.W111R,Allele Specific Hotspot,Hotspots,PTEN
+PTEN.W111S,Allele Specific Hotspot,Hotspots,PTEN
+PTEN.W274*,Allele Specific Hotspot,Hotspots,PTEN
+PTEN.W274S,Allele Specific Hotspot,Hotspots,PTEN
+PTEN.X212_splice,Allele Specific Hotspot,Hotspots,PTEN
+PTEN.X267_splice,Allele Specific Hotspot,Hotspots,PTEN
+PTEN.X268_splice,Allele Specific Hotspot,Hotspots,PTEN
+PTEN.X342_splice,Allele Specific Hotspot,Hotspots,PTEN
+PTEN.X343_splice,Allele Specific Hotspot,Hotspots,PTEN
+PTEN.X70_splice,Allele Specific Hotspot,Hotspots,PTEN
+PTEN.X85_splice,Allele Specific Hotspot,Hotspots,PTEN
+PTEN.Y138C,Allele Specific Hotspot,Hotspots,PTEN
+PTEN.Y155C,Allele Specific Hotspot,Hotspots,PTEN
+PTEN.Y155H,Allele Specific Hotspot,Hotspots,PTEN
+PTEN.Y16*,Allele Specific Hotspot,Hotspots,PTEN
+PTEN.Y16D,Allele Specific Hotspot,Hotspots,PTEN
+PTEN.Y174*,Allele Specific Hotspot,Hotspots,PTEN
+PTEN.Y174D,Allele Specific Hotspot,Hotspots,PTEN
+PTEN.Y174H,Allele Specific Hotspot,Hotspots,PTEN
+PTEN.Y177*,Allele Specific Hotspot,Hotspots,PTEN
+PTEN.Y177C,Allele Specific Hotspot,Hotspots,PTEN
+PTEN.Y177D,Allele Specific Hotspot,Hotspots,PTEN
+PTEN.Y178*,Allele Specific Hotspot,Hotspots,PTEN
+PTEN.Y178C,Allele Specific Hotspot,Hotspots,PTEN
+PTEN.Y178H,Allele Specific Hotspot,Hotspots,PTEN
+PTEN.Y27*,Allele Specific Hotspot,Hotspots,PTEN
+PTEN.Y27C,Allele Specific Hotspot,Hotspots,PTEN
+PTEN.Y27D,Allele Specific Hotspot,Hotspots,PTEN
+PTEN.Y27H,Allele Specific Hotspot,Hotspots,PTEN
+PTEN.Y27N,Allele Specific Hotspot,Hotspots,PTEN
+PTEN.Y336*,Allele Specific Hotspot,Hotspots,PTEN
+PTEN.Y346*,Allele Specific Hotspot,Hotspots,PTEN
+PTEN.Y346C,Allele Specific Hotspot,Hotspots,PTEN
+PTEN.Y346D,Allele Specific Hotspot,Hotspots,PTEN
+PTEN.Y346H,Allele Specific Hotspot,Hotspots,PTEN
+PTEN.Y65*,Allele Specific Hotspot,Hotspots,PTEN
+PTEN.Y68*,Allele Specific Hotspot,Hotspots,PTEN
+PTEN.Y68C,Allele Specific Hotspot,Hotspots,PTEN
+PTEN.Y68H,Allele Specific Hotspot,Hotspots,PTEN
+PTEN.Y68N,Allele Specific Hotspot,Hotspots,PTEN
+PTPN11.A461G,Allele Specific Hotspot,Hotspots,PTPN11
+PTPN11.A461T,Allele Specific Hotspot,Hotspots,PTPN11
+PTPN11.A72D,Allele Specific Hotspot,Hotspots,PTPN11
+PTPN11.A72G,Allele Specific Hotspot,Hotspots,PTPN11
+PTPN11.A72S,Allele Specific Hotspot,Hotspots,PTPN11
+PTPN11.A72T,Allele Specific Hotspot,Hotspots,PTPN11
+PTPN11.A72V,Allele Specific Hotspot,Hotspots,PTPN11
+PTPN11.D61N,Allele Specific Hotspot,Hotspots,PTPN11
+PTPN11.D61Y,Allele Specific Hotspot,Hotspots,PTPN11
+PTPN11.E69D,Allele Specific Hotspot,Hotspots,PTPN11
+PTPN11.E69K,Allele Specific Hotspot,Hotspots,PTPN11
+PTPN11.E76A,Allele Specific Hotspot,Hotspots,PTPN11
+PTPN11.E76G,Allele Specific Hotspot,Hotspots,PTPN11
+PTPN11.E76K,Allele Specific Hotspot,Hotspots,PTPN11
+PTPN11.E76Q,Allele Specific Hotspot,Hotspots,PTPN11
+PTPN11.F285S,Allele Specific Hotspot,Hotspots,PTPN11
+PTPN11.F285V,Allele Specific Hotspot,Hotspots,PTPN11
+PTPN11.F71L,Allele Specific Hotspot,Hotspots,PTPN11
+PTPN11.G503V,Allele Specific Hotspot,Hotspots,PTPN11
+PTPN11.G60V,Allele Specific Hotspot,Hotspots,PTPN11
+PTPN11.L262F,Allele Specific Hotspot,Hotspots,PTPN11
+PTPN11.N308D,Allele Specific Hotspot,Hotspots,PTPN11
+PTPN11.N308S,Allele Specific Hotspot,Hotspots,PTPN11
+PTPN11.P33L,Allele Specific Hotspot,Hotspots,PTPN11
+PTPN11.P33S,Allele Specific Hotspot,Hotspots,PTPN11
+PTPN11.Q506P,Allele Specific Hotspot,Hotspots,PTPN11
+PTPN11.Q510E,Allele Specific Hotspot,Hotspots,PTPN11
+PTPN11.Q510H,Allele Specific Hotspot,Hotspots,PTPN11
+PTPN11.Q510L,Allele Specific Hotspot,Hotspots,PTPN11
+PTPN11.R512Q,Allele Specific Hotspot,Hotspots,PTPN11
+PTPN11.S502L,Allele Specific Hotspot,Hotspots,PTPN11
+PTPN11.S502P,Allele Specific Hotspot,Hotspots,PTPN11
+PTPN11.T468M,Allele Specific Hotspot,Hotspots,PTPN11
+PTPN11.T507K,Allele Specific Hotspot,Hotspots,PTPN11
+RAC1.A178V,Allele Specific Hotspot,Hotspots,RAC1
+RAC1.C18F,Allele Specific Hotspot,Hotspots,RAC1
+RAC1.C18S,Allele Specific Hotspot,Hotspots,RAC1
+RAC1.C18Y,Allele Specific Hotspot,Hotspots,RAC1
+RAC1.G12R,Allele Specific Hotspot,Hotspots,RAC1
+RAC1.G12V,Allele Specific Hotspot,Hotspots,RAC1
+RAC1.K135R,Allele Specific Hotspot,Hotspots,RAC1
+RAC1.N111I,Allele Specific Hotspot,Hotspots,RAC1
+RAC1.N111K,Allele Specific Hotspot,Hotspots,RAC1
+RAC1.N111S,Allele Specific Hotspot,Hotspots,RAC1
+RAC1.P29F,Allele Specific Hotspot,Hotspots,RAC1
+RAC1.P29L,Allele Specific Hotspot,Hotspots,RAC1
+RAC1.P29S,Allele Specific Hotspot,Hotspots,RAC1
+RAC1.P29T,Allele Specific Hotspot,Hotspots,RAC1
+RAC1.P34R,Allele Specific Hotspot,Hotspots,RAC1
+RAC1.P34S,Allele Specific Hotspot,Hotspots,RAC1
+RAC1.Q61K,Allele Specific Hotspot,Hotspots,RAC1
+RAC1.Q61R,Allele Specific Hotspot,Hotspots,RAC1
+RAF1.S257L,Allele Specific Hotspot,Hotspots,RAF1
+RAF1.S259C,Allele Specific Hotspot,Hotspots,RAF1
+RAF1.S259F,Allele Specific Hotspot,Hotspots,RAF1
+RAF1.S259P,Allele Specific Hotspot,Hotspots,RAF1
+RB1.F755I,Allele Specific Hotspot,Hotspots,RB1
+RB1.G449E,Allele Specific Hotspot,Hotspots,RB1
+RB1.G449R,Allele Specific Hotspot,Hotspots,RB1
+RB1.G449V,Allele Specific Hotspot,Hotspots,RB1
+RB1.L491P,Allele Specific Hotspot,Hotspots,RB1
+RB1.Q444H,Allele Specific Hotspot,Hotspots,RB1
+RB1.Q444L,Allele Specific Hotspot,Hotspots,RB1
+RB1.Q702K,Allele Specific Hotspot,Hotspots,RB1
+RB1.R251*,Allele Specific Hotspot,Hotspots,RB1
+RB1.R251Q,Allele Specific Hotspot,Hotspots,RB1
+RB1.R320*,Allele Specific Hotspot,Hotspots,RB1
+RB1.R445*,Allele Specific Hotspot,Hotspots,RB1
+RB1.R451C,Allele Specific Hotspot,Hotspots,RB1
+RB1.R451H,Allele Specific Hotspot,Hotspots,RB1
+RB1.R455*,Allele Specific Hotspot,Hotspots,RB1
+RB1.R467*,Allele Specific Hotspot,Hotspots,RB1
+RB1.R552*,Allele Specific Hotspot,Hotspots,RB1
+RB1.R579*,Allele Specific Hotspot,Hotspots,RB1
+RB1.R787*,Allele Specific Hotspot,Hotspots,RB1
+RB1.R787Q,Allele Specific Hotspot,Hotspots,RB1
+RB1.S758L,Allele Specific Hotspot,Hotspots,RB1
+RB1.X127_splice,Allele Specific Hotspot,Hotspots,RB1
+RB1.X203_splice,Allele Specific Hotspot,Hotspots,RB1
+RB1.X405_splice,Allele Specific Hotspot,Hotspots,RB1
+RB1.X406_splice,Allele Specific Hotspot,Hotspots,RB1
+RB1.X445_splice,Allele Specific Hotspot,Hotspots,RB1
+RB1.X463_splice,Allele Specific Hotspot,Hotspots,RB1
+RB1.X46_splice,Allele Specific Hotspot,Hotspots,RB1
+RB1.X474_splice,Allele Specific Hotspot,Hotspots,RB1
+RB1.X500_splice,Allele Specific Hotspot,Hotspots,RB1
+RB1.X605_splice,Allele Specific Hotspot,Hotspots,RB1
+RB1.X654_splice,Allele Specific Hotspot,Hotspots,RB1
+RB1.X702_splice,Allele Specific Hotspot,Hotspots,RB1
+RB1.X776_splice,Allele Specific Hotspot,Hotspots,RB1
+RB1.X830_splice,Allele Specific Hotspot,Hotspots,RB1
+RB1.X89_splice,Allele Specific Hotspot,Hotspots,RB1
+RB1.Y606*,Allele Specific Hotspot,Hotspots,RB1
+RB1.Y606C,Allele Specific Hotspot,Hotspots,RB1
+RET.M918T,Allele Specific Hotspot,Hotspots,RET
+RHOA.A161T,Allele Specific Hotspot,Hotspots,RHOA
+RHOA.A161V,Allele Specific Hotspot,Hotspots,RHOA
+RHOA.A61D,Allele Specific Hotspot,Hotspots,RHOA
+RHOA.A61V,Allele Specific Hotspot,Hotspots,RHOA
+RHOA.D59G,Allele Specific Hotspot,Hotspots,RHOA
+RHOA.D59N,Allele Specific Hotspot,Hotspots,RHOA
+RHOA.E40D,Allele Specific Hotspot,Hotspots,RHOA
+RHOA.E40K,Allele Specific Hotspot,Hotspots,RHOA
+RHOA.E40Q,Allele Specific Hotspot,Hotspots,RHOA
+RHOA.E40V,Allele Specific Hotspot,Hotspots,RHOA
+RHOA.E47K,Allele Specific Hotspot,Hotspots,RHOA
+RHOA.F39C,Allele Specific Hotspot,Hotspots,RHOA
+RHOA.G17A,Allele Specific Hotspot,Hotspots,RHOA
+RHOA.G17E,Allele Specific Hotspot,Hotspots,RHOA
+RHOA.G17V,Allele Specific Hotspot,Hotspots,RHOA
+RHOA.G62E,Allele Specific Hotspot,Hotspots,RHOA
+RHOA.G62R,Allele Specific Hotspot,Hotspots,RHOA
+RHOA.G62V,Allele Specific Hotspot,Hotspots,RHOA
+RHOA.L22P,Allele Specific Hotspot,Hotspots,RHOA
+RHOA.L22R,Allele Specific Hotspot,Hotspots,RHOA
+RHOA.L57V,Allele Specific Hotspot,Hotspots,RHOA
+RHOA.L69M,Allele Specific Hotspot,Hotspots,RHOA
+RHOA.L69P,Allele Specific Hotspot,Hotspots,RHOA
+RHOA.L69R,Allele Specific Hotspot,Hotspots,RHOA
+RHOA.N41K,Allele Specific Hotspot,Hotspots,RHOA
+RHOA.Q63K,Allele Specific Hotspot,Hotspots,RHOA
+RHOA.R5L,Allele Specific Hotspot,Hotspots,RHOA
+RHOA.R5Q,Allele Specific Hotspot,Hotspots,RHOA
+RHOA.R5W,Allele Specific Hotspot,Hotspots,RHOA
+RHOA.R70S,Allele Specific Hotspot,Hotspots,RHOA
+RHOA.T37A,Allele Specific Hotspot,Hotspots,RHOA
+RHOA.T37I,Allele Specific Hotspot,Hotspots,RHOA
+RHOA.T37S,Allele Specific Hotspot,Hotspots,RHOA
+RHOA.Y34C,Allele Specific Hotspot,Hotspots,RHOA
+RHOA.Y34F,Allele Specific Hotspot,Hotspots,RHOA
+RHOA.Y42C,Allele Specific Hotspot,Hotspots,RHOA
+RHOA.Y42F,Allele Specific Hotspot,Hotspots,RHOA
+RHOA.Y42S,Allele Specific Hotspot,Hotspots,RHOA
+RHOA.Y66N,Allele Specific Hotspot,Hotspots,RHOA
+RIT1.A77S,Allele Specific Hotspot,Hotspots,RIT1
+RIT1.A77T,Allele Specific Hotspot,Hotspots,RIT1
+RIT1.F82C,Allele Specific Hotspot,Hotspots,RIT1
+RIT1.F82L,Allele Specific Hotspot,Hotspots,RIT1
+RIT1.M90I,Allele Specific Hotspot,Hotspots,RIT1
+RRAS2.Q72H,Allele Specific Hotspot,Hotspots,RRAS2
+RRAS2.Q72L,Allele Specific Hotspot,Hotspots,RRAS2
+RXRA.R421C,Allele Specific Hotspot,Hotspots,RXRA
+RXRA.R421H,Allele Specific Hotspot,Hotspots,RXRA
+RXRA.R426H,Allele Specific Hotspot,Hotspots,RXRA
+RXRA.S427F,Allele Specific Hotspot,Hotspots,RXRA
+RXRA.S427Y,Allele Specific Hotspot,Hotspots,RXRA
+SETD2.C1516Y,Allele Specific Hotspot,Hotspots,SETD2
+SETD2.H1603R,Allele Specific Hotspot,Hotspots,SETD2
+SETD2.H1603Y,Allele Specific Hotspot,Hotspots,SETD2
+SETD2.H1629Y,Allele Specific Hotspot,Hotspots,SETD2
+SETD2.R1523C,Allele Specific Hotspot,Hotspots,SETD2
+SETD2.R1523H,Allele Specific Hotspot,Hotspots,SETD2
+SETD2.R1625C,Allele Specific Hotspot,Hotspots,SETD2
+SETD2.R1625H,Allele Specific Hotspot,Hotspots,SETD2
+SETD2.R1625L,Allele Specific Hotspot,Hotspots,SETD2
+SETD2.R1625S,Allele Specific Hotspot,Hotspots,SETD2
+SETD2.S1624C,Allele Specific Hotspot,Hotspots,SETD2
+SETD2.W1640C,Allele Specific Hotspot,Hotspots,SETD2
+SETD2.X1572_splice,Allele Specific Hotspot,Hotspots,SETD2
+SETD2.Y1666C,Allele Specific Hotspot,Hotspots,SETD2
+SETD2.Y1666H,Allele Specific Hotspot,Hotspots,SETD2
+SF3B1.D894G,Allele Specific Hotspot,Hotspots,SF3B1
+SF3B1.D894N,Allele Specific Hotspot,Hotspots,SF3B1
+SF3B1.D894Y,Allele Specific Hotspot,Hotspots,SF3B1
+SF3B1.E902G,Allele Specific Hotspot,Hotspots,SF3B1
+SF3B1.E902K,Allele Specific Hotspot,Hotspots,SF3B1
+SF3B1.E902Q,Allele Specific Hotspot,Hotspots,SF3B1
+SF3B1.G740E,Allele Specific Hotspot,Hotspots,SF3B1
+SF3B1.G740V,Allele Specific Hotspot,Hotspots,SF3B1
+SF3B1.G742D,Allele Specific Hotspot,Hotspots,SF3B1
+SF3B1.K666E,Allele Specific Hotspot,Hotspots,SF3B1
+SF3B1.K666M,Allele Specific Hotspot,Hotspots,SF3B1
+SF3B1.K666N,Allele Specific Hotspot,Hotspots,SF3B1
+SF3B1.K666Q,Allele Specific Hotspot,Hotspots,SF3B1
+SF3B1.K666T,Allele Specific Hotspot,Hotspots,SF3B1
+SF3B1.K700E,Allele Specific Hotspot,Hotspots,SF3B1
+SF3B1.K741*,Allele Specific Hotspot,Hotspots,SF3B1
+SF3B1.K741E,Allele Specific Hotspot,Hotspots,SF3B1
+SF3B1.K741N,Allele Specific Hotspot,Hotspots,SF3B1
+SF3B1.K741T,Allele Specific Hotspot,Hotspots,SF3B1
+SF3B1.N626D,Allele Specific Hotspot,Hotspots,SF3B1
+SF3B1.N626H,Allele Specific Hotspot,Hotspots,SF3B1
+SF3B1.R625C,Allele Specific Hotspot,Hotspots,SF3B1
+SF3B1.R625G,Allele Specific Hotspot,Hotspots,SF3B1
+SF3B1.R625H,Allele Specific Hotspot,Hotspots,SF3B1
+SF3B1.R625L,Allele Specific Hotspot,Hotspots,SF3B1
+SF3B1.V701F,Allele Specific Hotspot,Hotspots,SF3B1
+SF3B1.Y623C,Allele Specific Hotspot,Hotspots,SF3B1
+SF3B1.Y623H,Allele Specific Hotspot,Hotspots,SF3B1
+SMAD3.E239K,Allele Specific Hotspot,Hotspots,SMAD3
+SMAD3.P393T,Allele Specific Hotspot,Hotspots,SMAD3
+SMAD3.R243C,Allele Specific Hotspot,Hotspots,SMAD3
+SMAD3.R268C,Allele Specific Hotspot,Hotspots,SMAD3
+SMAD3.R268H,Allele Specific Hotspot,Hotspots,SMAD3
+SMAD3.R287Q,Allele Specific Hotspot,Hotspots,SMAD3
+SMAD3.R287W,Allele Specific Hotspot,Hotspots,SMAD3
+SMAD3.V244I,Allele Specific Hotspot,Hotspots,SMAD3
+SMAD4.A118V,Allele Specific Hotspot,Hotspots,SMAD4
+SMAD4.A39G,Allele Specific Hotspot,Hotspots,SMAD4
+SMAD4.C115Y,Allele Specific Hotspot,Hotspots,SMAD4
+SMAD4.C127S,Allele Specific Hotspot,Hotspots,SMAD4
+SMAD4.C363F,Allele Specific Hotspot,Hotspots,SMAD4
+SMAD4.C363R,Allele Specific Hotspot,Hotspots,SMAD4
+SMAD4.C363S,Allele Specific Hotspot,Hotspots,SMAD4
+SMAD4.C363Y,Allele Specific Hotspot,Hotspots,SMAD4
+SMAD4.C363del,Allele Specific Hotspot,Hotspots,SMAD4
+SMAD4.D351A,Allele Specific Hotspot,Hotspots,SMAD4
+SMAD4.D351G,Allele Specific Hotspot,Hotspots,SMAD4
+SMAD4.D351H,Allele Specific Hotspot,Hotspots,SMAD4
+SMAD4.D351N,Allele Specific Hotspot,Hotspots,SMAD4
+SMAD4.D351V,Allele Specific Hotspot,Hotspots,SMAD4
+SMAD4.D351Y,Allele Specific Hotspot,Hotspots,SMAD4
+SMAD4.D355G,Allele Specific Hotspot,Hotspots,SMAD4
+SMAD4.D355V,Allele Specific Hotspot,Hotspots,SMAD4
+SMAD4.D355Y,Allele Specific Hotspot,Hotspots,SMAD4
+SMAD4.D493A,Allele Specific Hotspot,Hotspots,SMAD4
+SMAD4.D493G,Allele Specific Hotspot,Hotspots,SMAD4
+SMAD4.D493H,Allele Specific Hotspot,Hotspots,SMAD4
+SMAD4.D493N,Allele Specific Hotspot,Hotspots,SMAD4
+SMAD4.D537A,Allele Specific Hotspot,Hotspots,SMAD4
+SMAD4.D537E,Allele Specific Hotspot,Hotspots,SMAD4
+SMAD4.D537G,Allele Specific Hotspot,Hotspots,SMAD4
+SMAD4.D537H,Allele Specific Hotspot,Hotspots,SMAD4
+SMAD4.D537V,Allele Specific Hotspot,Hotspots,SMAD4
+SMAD4.D537Y,Allele Specific Hotspot,Hotspots,SMAD4
+SMAD4.D537_E538dup,Allele Specific Hotspot,Hotspots,SMAD4
+SMAD4.E134K,Allele Specific Hotspot,Hotspots,SMAD4
+SMAD4.E330*,Allele Specific Hotspot,Hotspots,SMAD4
+SMAD4.E330G,Allele Specific Hotspot,Hotspots,SMAD4
+SMAD4.E330K,Allele Specific Hotspot,Hotspots,SMAD4
+SMAD4.E330Q,Allele Specific Hotspot,Hotspots,SMAD4
+SMAD4.E526*,Allele Specific Hotspot,Hotspots,SMAD4
+SMAD4.E526A,Allele Specific Hotspot,Hotspots,SMAD4
+SMAD4.E526D,Allele Specific Hotspot,Hotspots,SMAD4
+SMAD4.E526K,Allele Specific Hotspot,Hotspots,SMAD4
+SMAD4.E526Q,Allele Specific Hotspot,Hotspots,SMAD4
+SMAD4.E526V,Allele Specific Hotspot,Hotspots,SMAD4
+SMAD4.G352*,Allele Specific Hotspot,Hotspots,SMAD4
+SMAD4.G352A,Allele Specific Hotspot,Hotspots,SMAD4
+SMAD4.G352E,Allele Specific Hotspot,Hotspots,SMAD4
+SMAD4.G352L,Allele Specific Hotspot,Hotspots,SMAD4
+SMAD4.G352R,Allele Specific Hotspot,Hotspots,SMAD4
+SMAD4.G352V,Allele Specific Hotspot,Hotspots,SMAD4
+SMAD4.G365D,Allele Specific Hotspot,Hotspots,SMAD4
+SMAD4.G365R,Allele Specific Hotspot,Hotspots,SMAD4
+SMAD4.G365_E377del,Allele Specific Hotspot,Hotspots,SMAD4
+SMAD4.G384D,Allele Specific Hotspot,Hotspots,SMAD4
+SMAD4.G386A,Allele Specific Hotspot,Hotspots,SMAD4
+SMAD4.G386C,Allele Specific Hotspot,Hotspots,SMAD4
+SMAD4.G386D,Allele Specific Hotspot,Hotspots,SMAD4
+SMAD4.G386R,Allele Specific Hotspot,Hotspots,SMAD4
+SMAD4.G386S,Allele Specific Hotspot,Hotspots,SMAD4
+SMAD4.G386V,Allele Specific Hotspot,Hotspots,SMAD4
+SMAD4.G419R,Allele Specific Hotspot,Hotspots,SMAD4
+SMAD4.G419V,Allele Specific Hotspot,Hotspots,SMAD4
+SMAD4.G419W,Allele Specific Hotspot,Hotspots,SMAD4
+SMAD4.G510*,Allele Specific Hotspot,Hotspots,SMAD4
+SMAD4.G510A,Allele Specific Hotspot,Hotspots,SMAD4
+SMAD4.G510E,Allele Specific Hotspot,Hotspots,SMAD4
+SMAD4.G510R,Allele Specific Hotspot,Hotspots,SMAD4
+SMAD4.H132Y,Allele Specific Hotspot,Hotspots,SMAD4
+SMAD4.H92Y,Allele Specific Hotspot,Hotspots,SMAD4
+SMAD4.I383R,Allele Specific Hotspot,Hotspots,SMAD4
+SMAD4.L109R,Allele Specific Hotspot,Hotspots,SMAD4
+SMAD4.L536P,Allele Specific Hotspot,Hotspots,SMAD4
+SMAD4.L536R,Allele Specific Hotspot,Hotspots,SMAD4
+SMAD4.L536_E538delinsQ,Allele Specific Hotspot,Hotspots,SMAD4
+SMAD4.L540del,Allele Specific Hotspot,Hotspots,SMAD4
+SMAD4.L57V,Allele Specific Hotspot,Hotspots,SMAD4
+SMAD4.P130L,Allele Specific Hotspot,Hotspots,SMAD4
+SMAD4.P356H,Allele Specific Hotspot,Hotspots,SMAD4
+SMAD4.P356L,Allele Specific Hotspot,Hotspots,SMAD4
+SMAD4.P356R,Allele Specific Hotspot,Hotspots,SMAD4
+SMAD4.P356S,Allele Specific Hotspot,Hotspots,SMAD4
+SMAD4.P91S,Allele Specific Hotspot,Hotspots,SMAD4
+SMAD4.Q366K,Allele Specific Hotspot,Hotspots,SMAD4
+SMAD4.Q534*,Allele Specific Hotspot,Hotspots,SMAD4
+SMAD4.Q534P,Allele Specific Hotspot,Hotspots,SMAD4
+SMAD4.R100W,Allele Specific Hotspot,Hotspots,SMAD4
+SMAD4.R361C,Allele Specific Hotspot,Hotspots,SMAD4
+SMAD4.R361G,Allele Specific Hotspot,Hotspots,SMAD4
+SMAD4.R361H,Allele Specific Hotspot,Hotspots,SMAD4
+SMAD4.R361L,Allele Specific Hotspot,Hotspots,SMAD4
+SMAD4.R361P,Allele Specific Hotspot,Hotspots,SMAD4
+SMAD4.R361S,Allele Specific Hotspot,Hotspots,SMAD4
+SMAD4.R361_G365del,Allele Specific Hotspot,Hotspots,SMAD4
+SMAD4.R361_L364del,Allele Specific Hotspot,Hotspots,SMAD4
+SMAD4.R380K,Allele Specific Hotspot,Hotspots,SMAD4
+SMAD4.R445*,Allele Specific Hotspot,Hotspots,SMAD4
+SMAD4.R445Q,Allele Specific Hotspot,Hotspots,SMAD4
+SMAD4.R97C,Allele Specific Hotspot,Hotspots,SMAD4
+SMAD4.R97H,Allele Specific Hotspot,Hotspots,SMAD4
+SMAD4.S178*,Allele Specific Hotspot,Hotspots,SMAD4
+SMAD4.S357_G365del,Allele Specific Hotspot,Hotspots,SMAD4
+SMAD4.V539_A546del,Allele Specific Hotspot,Hotspots,SMAD4
+SMAD4.W524C,Allele Specific Hotspot,Hotspots,SMAD4
+SMAD4.W524L,Allele Specific Hotspot,Hotspots,SMAD4
+SMAD4.W524R,Allele Specific Hotspot,Hotspots,SMAD4
+SMAD4.W99C,Allele Specific Hotspot,Hotspots,SMAD4
+SMAD4.Y131C,Allele Specific Hotspot,Hotspots,SMAD4
+SMAD4.Y133N,Allele Specific Hotspot,Hotspots,SMAD4
+SMAD4.Y353C,Allele Specific Hotspot,Hotspots,SMAD4
+SMAD4.Y353D,Allele Specific Hotspot,Hotspots,SMAD4
+SMAD4.Y353N,Allele Specific Hotspot,Hotspots,SMAD4
+SMAD4.Y95*,Allele Specific Hotspot,Hotspots,SMAD4
+SMAD4.Y95C,Allele Specific Hotspot,Hotspots,SMAD4
+SMAD4.Y95H,Allele Specific Hotspot,Hotspots,SMAD4
+SMARCA4.E821D,Allele Specific Hotspot,Hotspots,SMARCA4
+SMARCA4.E821K,Allele Specific Hotspot,Hotspots,SMARCA4
+SMARCA4.G1232C,Allele Specific Hotspot,Hotspots,SMARCA4
+SMARCA4.G1232D,Allele Specific Hotspot,Hotspots,SMARCA4
+SMARCA4.G1232S,Allele Specific Hotspot,Hotspots,SMARCA4
+SMARCA4.G1232V,Allele Specific Hotspot,Hotspots,SMARCA4
+SMARCA4.K546del,Allele Specific Hotspot,Hotspots,SMARCA4
+SMARCA4.M781I,Allele Specific Hotspot,Hotspots,SMARCA4
+SMARCA4.M781L,Allele Specific Hotspot,Hotspots,SMARCA4
+SMARCA4.M781V,Allele Specific Hotspot,Hotspots,SMARCA4
+SMARCA4.R1135Q,Allele Specific Hotspot,Hotspots,SMARCA4
+SMARCA4.R1135W,Allele Specific Hotspot,Hotspots,SMARCA4
+SMARCA4.R1157Q,Allele Specific Hotspot,Hotspots,SMARCA4
+SMARCA4.R1157W,Allele Specific Hotspot,Hotspots,SMARCA4
+SMARCA4.R1189*,Allele Specific Hotspot,Hotspots,SMARCA4
+SMARCA4.R1189G,Allele Specific Hotspot,Hotspots,SMARCA4
+SMARCA4.R1189L,Allele Specific Hotspot,Hotspots,SMARCA4
+SMARCA4.R1189Q,Allele Specific Hotspot,Hotspots,SMARCA4
+SMARCA4.R1192C,Allele Specific Hotspot,Hotspots,SMARCA4
+SMARCA4.R1192H,Allele Specific Hotspot,Hotspots,SMARCA4
+SMARCA4.R1243G,Allele Specific Hotspot,Hotspots,SMARCA4
+SMARCA4.R1243L,Allele Specific Hotspot,Hotspots,SMARCA4
+SMARCA4.R1243P,Allele Specific Hotspot,Hotspots,SMARCA4
+SMARCA4.R1243W,Allele Specific Hotspot,Hotspots,SMARCA4
+SMARCA4.R973Q,Allele Specific Hotspot,Hotspots,SMARCA4
+SMARCA4.R973W,Allele Specific Hotspot,Hotspots,SMARCA4
+SMARCA4.T910A,Allele Specific Hotspot,Hotspots,SMARCA4
+SMARCA4.T910M,Allele Specific Hotspot,Hotspots,SMARCA4
+SMARCA4.T910R,Allele Specific Hotspot,Hotspots,SMARCA4
+SMARCB1.K364del,Allele Specific Hotspot,Hotspots,SMARCB1
+SMARCB1.R374Q,Allele Specific Hotspot,Hotspots,SMARCB1
+SMARCB1.R374W,Allele Specific Hotspot,Hotspots,SMARCB1
+SMARCB1.R377C,Allele Specific Hotspot,Hotspots,SMARCB1
+SMARCB1.R377H,Allele Specific Hotspot,Hotspots,SMARCB1
+SMARCB1.R377L,Allele Specific Hotspot,Hotspots,SMARCB1
+SOS1.A90T,Allele Specific Hotspot,Hotspots,SOS1
+SOS1.A90V,Allele Specific Hotspot,Hotspots,SOS1
+SOS1.N233Y,Allele Specific Hotspot,Hotspots,SOS1
+SPOP.D130H,Allele Specific Hotspot,Hotspots,SPOP
+SPOP.D130N,Allele Specific Hotspot,Hotspots,SPOP
+SPOP.F102C,Allele Specific Hotspot,Hotspots,SPOP
+SPOP.F102I,Allele Specific Hotspot,Hotspots,SPOP
+SPOP.F102L,Allele Specific Hotspot,Hotspots,SPOP
+SPOP.F102S,Allele Specific Hotspot,Hotspots,SPOP
+SPOP.F102V,Allele Specific Hotspot,Hotspots,SPOP
+SPOP.F104I,Allele Specific Hotspot,Hotspots,SPOP
+SPOP.F104S,Allele Specific Hotspot,Hotspots,SPOP
+SPOP.F125C,Allele Specific Hotspot,Hotspots,SPOP
+SPOP.F125I,Allele Specific Hotspot,Hotspots,SPOP
+SPOP.F125L,Allele Specific Hotspot,Hotspots,SPOP
+SPOP.F125V,Allele Specific Hotspot,Hotspots,SPOP
+SPOP.F133C,Allele Specific Hotspot,Hotspots,SPOP
+SPOP.F133I,Allele Specific Hotspot,Hotspots,SPOP
+SPOP.F133L,Allele Specific Hotspot,Hotspots,SPOP
+SPOP.F133S,Allele Specific Hotspot,Hotspots,SPOP
+SPOP.F133V,Allele Specific Hotspot,Hotspots,SPOP
+SPOP.K129E,Allele Specific Hotspot,Hotspots,SPOP
+SPOP.K134N,Allele Specific Hotspot,Hotspots,SPOP
+SPOP.M117V,Allele Specific Hotspot,Hotspots,SPOP
+SPOP.R121Q,Allele Specific Hotspot,Hotspots,SPOP
+SPOP.S119N,Allele Specific Hotspot,Hotspots,SPOP
+SPOP.S119R,Allele Specific Hotspot,Hotspots,SPOP
+SPOP.W131C,Allele Specific Hotspot,Hotspots,SPOP
+SPOP.W131G,Allele Specific Hotspot,Hotspots,SPOP
+SPOP.W131L,Allele Specific Hotspot,Hotspots,SPOP
+SPOP.W131S,Allele Specific Hotspot,Hotspots,SPOP
+SPOP.Y87C,Allele Specific Hotspot,Hotspots,SPOP
+SPOP.Y87D,Allele Specific Hotspot,Hotspots,SPOP
+SPOP.Y87N,Allele Specific Hotspot,Hotspots,SPOP
+SPOP.Y87S,Allele Specific Hotspot,Hotspots,SPOP
+STAT3.D661V,Allele Specific Hotspot,Hotspots,STAT3
+STAT3.D661Y,Allele Specific Hotspot,Hotspots,STAT3
+STAT3.E616del,Allele Specific Hotspot,Hotspots,STAT3
+STAT3.F384L,Allele Specific Hotspot,Hotspots,STAT3
+STAT3.F384V,Allele Specific Hotspot,Hotspots,STAT3
+STAT3.H410R,Allele Specific Hotspot,Hotspots,STAT3
+STAT3.S614R,Allele Specific Hotspot,Hotspots,STAT3
+STK11.D194G,Allele Specific Hotspot,Hotspots,STK11
+STK11.D194H,Allele Specific Hotspot,Hotspots,STK11
+STK11.D194N,Allele Specific Hotspot,Hotspots,STK11
+STK11.D194V,Allele Specific Hotspot,Hotspots,STK11
+STK11.D194Y,Allele Specific Hotspot,Hotspots,STK11
+STK11.E165*,Allele Specific Hotspot,Hotspots,STK11
+STK11.E165K,Allele Specific Hotspot,Hotspots,STK11
+STK11.E165Q,Allele Specific Hotspot,Hotspots,STK11
+STK11.E223*,Allele Specific Hotspot,Hotspots,STK11
+STK11.E223K,Allele Specific Hotspot,Hotspots,STK11
+STK11.E223V,Allele Specific Hotspot,Hotspots,STK11
+STK11.G196R,Allele Specific Hotspot,Hotspots,STK11
+STK11.G196V,Allele Specific Hotspot,Hotspots,STK11
+STK11.G242R,Allele Specific Hotspot,Hotspots,STK11
+STK11.G242V,Allele Specific Hotspot,Hotspots,STK11
+STK11.G242W,Allele Specific Hotspot,Hotspots,STK11
+STK11.G251C,Allele Specific Hotspot,Hotspots,STK11
+STK11.G251R,Allele Specific Hotspot,Hotspots,STK11
+STK11.G251V,Allele Specific Hotspot,Hotspots,STK11
+STK11.H174D,Allele Specific Hotspot,Hotspots,STK11
+STK11.H174L,Allele Specific Hotspot,Hotspots,STK11
+STK11.H174R,Allele Specific Hotspot,Hotspots,STK11
+STK11.H174Y,Allele Specific Hotspot,Hotspots,STK11
+STK11.K84*,Allele Specific Hotspot,Hotspots,STK11
+STK11.N181I,Allele Specific Hotspot,Hotspots,STK11
+STK11.N181S,Allele Specific Hotspot,Hotspots,STK11
+STK11.N181T,Allele Specific Hotspot,Hotspots,STK11
+STK11.N181Y,Allele Specific Hotspot,Hotspots,STK11
+STK11.P179L,Allele Specific Hotspot,Hotspots,STK11
+STK11.P179Q,Allele Specific Hotspot,Hotspots,STK11
+STK11.P179R,Allele Specific Hotspot,Hotspots,STK11
+STK11.P221L,Allele Specific Hotspot,Hotspots,STK11
+STK11.P221S,Allele Specific Hotspot,Hotspots,STK11
+STK11.Q220*,Allele Specific Hotspot,Hotspots,STK11
+STK11.Q220P,Allele Specific Hotspot,Hotspots,STK11
+STK11.S216F,Allele Specific Hotspot,Hotspots,STK11
+STK11.W239*,Allele Specific Hotspot,Hotspots,STK11
+STK11.W239C,Allele Specific Hotspot,Hotspots,STK11
+STK11.W239S,Allele Specific Hotspot,Hotspots,STK11
+STK11.W308*,Allele Specific Hotspot,Hotspots,STK11
+STK11.W308C,Allele Specific Hotspot,Hotspots,STK11
+STK11.W308L,Allele Specific Hotspot,Hotspots,STK11
+STK11.X125_splice,Allele Specific Hotspot,Hotspots,STK11
+STK11.X155_splice,Allele Specific Hotspot,Hotspots,STK11
+STK11.X200_splice,Allele Specific Hotspot,Hotspots,STK11
+STK11.X245_splice,Allele Specific Hotspot,Hotspots,STK11
+STK11.X288_splice,Allele Specific Hotspot,Hotspots,STK11
+STK11.X307_splice,Allele Specific Hotspot,Hotspots,STK11
+STK11.X97_splice,Allele Specific Hotspot,Hotspots,STK11
+STK19.D89N,Allele Specific Hotspot,Hotspots,STK19
+TCF7L2.R471C,Allele Specific Hotspot,Hotspots,TCF7L2
+TCF7L2.R471H,Allele Specific Hotspot,Hotspots,TCF7L2
+TCF7L2.R471S,Allele Specific Hotspot,Hotspots,TCF7L2
+TGFBR1.R487Q,Allele Specific Hotspot,Hotspots,TGFBR1
+TGFBR1.R487W,Allele Specific Hotspot,Hotspots,TGFBR1
+TGFBR1.S241L,Allele Specific Hotspot,Hotspots,TGFBR1
+TGFBR1.T375I,Allele Specific Hotspot,Hotspots,TGFBR1
+TGFBR1.T375K,Allele Specific Hotspot,Hotspots,TGFBR1
+TGFBR1.T375R,Allele Specific Hotspot,Hotspots,TGFBR1
+TGFBR2.D471N,Allele Specific Hotspot,Hotspots,TGFBR2
+TGFBR2.D471Y,Allele Specific Hotspot,Hotspots,TGFBR2
+TGFBR2.E544K,Allele Specific Hotspot,Hotspots,TGFBR2
+TGFBR2.R553G,Allele Specific Hotspot,Hotspots,TGFBR2
+TGFBR2.R553H,Allele Specific Hotspot,Hotspots,TGFBR2
+TGFBR2.R553L,Allele Specific Hotspot,Hotspots,TGFBR2
+TP53.A138P,Allele Specific Hotspot,Hotspots,TP53
+TP53.A138T,Allele Specific Hotspot,Hotspots,TP53
+TP53.A138V,Allele Specific Hotspot,Hotspots,TP53
+TP53.A138_P142del,Allele Specific Hotspot,Hotspots,TP53
+TP53.A159D,Allele Specific Hotspot,Hotspots,TP53
+TP53.A159P,Allele Specific Hotspot,Hotspots,TP53
+TP53.A159V,Allele Specific Hotspot,Hotspots,TP53
+TP53.A159del,Allele Specific Hotspot,Hotspots,TP53
+TP53.A161D,Allele Specific Hotspot,Hotspots,TP53
+TP53.A161S,Allele Specific Hotspot,Hotspots,TP53
+TP53.A161T,Allele Specific Hotspot,Hotspots,TP53
+TP53.A276D,Allele Specific Hotspot,Hotspots,TP53
+TP53.A276G,Allele Specific Hotspot,Hotspots,TP53
+TP53.A276P,Allele Specific Hotspot,Hotspots,TP53
+TP53.A276_C277dup,Allele Specific Hotspot,Hotspots,TP53
+TP53.A276_E285del,Allele Specific Hotspot,Hotspots,TP53
+TP53.C135*,Allele Specific Hotspot,Hotspots,TP53
+TP53.C135F,Allele Specific Hotspot,Hotspots,TP53
+TP53.C135G,Allele Specific Hotspot,Hotspots,TP53
+TP53.C135R,Allele Specific Hotspot,Hotspots,TP53
+TP53.C135S,Allele Specific Hotspot,Hotspots,TP53
+TP53.C135W,Allele Specific Hotspot,Hotspots,TP53
+TP53.C135Y,Allele Specific Hotspot,Hotspots,TP53
+TP53.C135_L137delinsW,Allele Specific Hotspot,Hotspots,TP53
+TP53.C141*,Allele Specific Hotspot,Hotspots,TP53
+TP53.C141F,Allele Specific Hotspot,Hotspots,TP53
+TP53.C141G,Allele Specific Hotspot,Hotspots,TP53
+TP53.C141R,Allele Specific Hotspot,Hotspots,TP53
+TP53.C141S,Allele Specific Hotspot,Hotspots,TP53
+TP53.C141W,Allele Specific Hotspot,Hotspots,TP53
+TP53.C141Y,Allele Specific Hotspot,Hotspots,TP53
+TP53.C141_P142del,Allele Specific Hotspot,Hotspots,TP53
+TP53.C176*,Allele Specific Hotspot,Hotspots,TP53
+TP53.C176F,Allele Specific Hotspot,Hotspots,TP53
+TP53.C176G,Allele Specific Hotspot,Hotspots,TP53
+TP53.C176R,Allele Specific Hotspot,Hotspots,TP53
+TP53.C176S,Allele Specific Hotspot,Hotspots,TP53
+TP53.C176W,Allele Specific Hotspot,Hotspots,TP53
+TP53.C176Y,Allele Specific Hotspot,Hotspots,TP53
+TP53.C176_H179del,Allele Specific Hotspot,Hotspots,TP53
+TP53.C176dup,Allele Specific Hotspot,Hotspots,TP53
+TP53.C229_H233del,Allele Specific Hotspot,Hotspots,TP53
+TP53.C229_T230del,Allele Specific Hotspot,Hotspots,TP53
+TP53.C238F,Allele Specific Hotspot,Hotspots,TP53
+TP53.C238G,Allele Specific Hotspot,Hotspots,TP53
+TP53.C238R,Allele Specific Hotspot,Hotspots,TP53
+TP53.C238S,Allele Specific Hotspot,Hotspots,TP53
+TP53.C238W,Allele Specific Hotspot,Hotspots,TP53
+TP53.C238Y,Allele Specific Hotspot,Hotspots,TP53
+TP53.C238_N239delinsY,Allele Specific Hotspot,Hotspots,TP53
+TP53.C238_S240del,Allele Specific Hotspot,Hotspots,TP53
+TP53.C242*,Allele Specific Hotspot,Hotspots,TP53
+TP53.C242F,Allele Specific Hotspot,Hotspots,TP53
+TP53.C242G,Allele Specific Hotspot,Hotspots,TP53
+TP53.C242R,Allele Specific Hotspot,Hotspots,TP53
+TP53.C242S,Allele Specific Hotspot,Hotspots,TP53
+TP53.C242W,Allele Specific Hotspot,Hotspots,TP53
+TP53.C242Y,Allele Specific Hotspot,Hotspots,TP53
+TP53.C275*,Allele Specific Hotspot,Hotspots,TP53
+TP53.C275F,Allele Specific Hotspot,Hotspots,TP53
+TP53.C275G,Allele Specific Hotspot,Hotspots,TP53
+TP53.C275R,Allele Specific Hotspot,Hotspots,TP53
+TP53.C275S,Allele Specific Hotspot,Hotspots,TP53
+TP53.C275W,Allele Specific Hotspot,Hotspots,TP53
+TP53.C275Y,Allele Specific Hotspot,Hotspots,TP53
+TP53.C275_R282delinsW,Allele Specific Hotspot,Hotspots,TP53
+TP53.C277*,Allele Specific Hotspot,Hotspots,TP53
+TP53.C277F,Allele Specific Hotspot,Hotspots,TP53
+TP53.C277G,Allele Specific Hotspot,Hotspots,TP53
+TP53.C277Y,Allele Specific Hotspot,Hotspots,TP53
+TP53.D148_T150del,Allele Specific Hotspot,Hotspots,TP53
+TP53.D208E,Allele Specific Hotspot,Hotspots,TP53
+TP53.D208G,Allele Specific Hotspot,Hotspots,TP53
+TP53.D208N,Allele Specific Hotspot,Hotspots,TP53
+TP53.D208V,Allele Specific Hotspot,Hotspots,TP53
+TP53.D259H,Allele Specific Hotspot,Hotspots,TP53
+TP53.D259N,Allele Specific Hotspot,Hotspots,TP53
+TP53.D259V,Allele Specific Hotspot,Hotspots,TP53
+TP53.D259Y,Allele Specific Hotspot,Hotspots,TP53
+TP53.D281A,Allele Specific Hotspot,Hotspots,TP53
+TP53.D281E,Allele Specific Hotspot,Hotspots,TP53
+TP53.D281G,Allele Specific Hotspot,Hotspots,TP53
+TP53.D281H,Allele Specific Hotspot,Hotspots,TP53
+TP53.D281N,Allele Specific Hotspot,Hotspots,TP53
+TP53.D281P,Allele Specific Hotspot,Hotspots,TP53
+TP53.D281V,Allele Specific Hotspot,Hotspots,TP53
+TP53.D281Y,Allele Specific Hotspot,Hotspots,TP53
+TP53.D281_R282insP,Allele Specific Hotspot,Hotspots,TP53
+TP53.E180D,Allele Specific Hotspot,Hotspots,TP53
+TP53.E180K,Allele Specific Hotspot,Hotspots,TP53
+TP53.E180_D184del,Allele Specific Hotspot,Hotspots,TP53
+TP53.E198*,Allele Specific Hotspot,Hotspots,TP53
+TP53.E204_L206del,Allele Specific Hotspot,Hotspots,TP53
+TP53.E258*,Allele Specific Hotspot,Hotspots,TP53
+TP53.E258A,Allele Specific Hotspot,Hotspots,TP53
+TP53.E258D,Allele Specific Hotspot,Hotspots,TP53
+TP53.E258G,Allele Specific Hotspot,Hotspots,TP53
+TP53.E258K,Allele Specific Hotspot,Hotspots,TP53
+TP53.E258Q,Allele Specific Hotspot,Hotspots,TP53
+TP53.E258V,Allele Specific Hotspot,Hotspots,TP53
+TP53.E271*,Allele Specific Hotspot,Hotspots,TP53
+TP53.E271K,Allele Specific Hotspot,Hotspots,TP53
+TP53.E271Q,Allele Specific Hotspot,Hotspots,TP53
+TP53.E271V,Allele Specific Hotspot,Hotspots,TP53
+TP53.E285*,Allele Specific Hotspot,Hotspots,TP53
+TP53.E285K,Allele Specific Hotspot,Hotspots,TP53
+TP53.E285Q,Allele Specific Hotspot,Hotspots,TP53
+TP53.E285V,Allele Specific Hotspot,Hotspots,TP53
+TP53.E285_K292del,Allele Specific Hotspot,Hotspots,TP53
+TP53.E286*,Allele Specific Hotspot,Hotspots,TP53
+TP53.E286A,Allele Specific Hotspot,Hotspots,TP53
+TP53.E286G,Allele Specific Hotspot,Hotspots,TP53
+TP53.E286K,Allele Specific Hotspot,Hotspots,TP53
+TP53.E286Q,Allele Specific Hotspot,Hotspots,TP53
+TP53.E286V,Allele Specific Hotspot,Hotspots,TP53
+TP53.E286_E287del,Allele Specific Hotspot,Hotspots,TP53
+TP53.E294*,Allele Specific Hotspot,Hotspots,TP53
+TP53.E298*,Allele Specific Hotspot,Hotspots,TP53
+TP53.E298Q,Allele Specific Hotspot,Hotspots,TP53
+TP53.F109C,Allele Specific Hotspot,Hotspots,TP53
+TP53.F109I,Allele Specific Hotspot,Hotspots,TP53
+TP53.F109S,Allele Specific Hotspot,Hotspots,TP53
+TP53.F109V,Allele Specific Hotspot,Hotspots,TP53
+TP53.F113C,Allele Specific Hotspot,Hotspots,TP53
+TP53.F113L,Allele Specific Hotspot,Hotspots,TP53
+TP53.F113P,Allele Specific Hotspot,Hotspots,TP53
+TP53.F113S,Allele Specific Hotspot,Hotspots,TP53
+TP53.F113V,Allele Specific Hotspot,Hotspots,TP53
+TP53.F134C,Allele Specific Hotspot,Hotspots,TP53
+TP53.F134I,Allele Specific Hotspot,Hotspots,TP53
+TP53.F134L,Allele Specific Hotspot,Hotspots,TP53
+TP53.F134S,Allele Specific Hotspot,Hotspots,TP53
+TP53.F134V,Allele Specific Hotspot,Hotspots,TP53
+TP53.F270C,Allele Specific Hotspot,Hotspots,TP53
+TP53.F270I,Allele Specific Hotspot,Hotspots,TP53
+TP53.F270L,Allele Specific Hotspot,Hotspots,TP53
+TP53.F270S,Allele Specific Hotspot,Hotspots,TP53
+TP53.F270V,Allele Specific Hotspot,Hotspots,TP53
+TP53.F338L,Allele Specific Hotspot,Hotspots,TP53
+TP53.F341L,Allele Specific Hotspot,Hotspots,TP53
+TP53.F341S,Allele Specific Hotspot,Hotspots,TP53
+TP53.G105C,Allele Specific Hotspot,Hotspots,TP53
+TP53.G105D,Allele Specific Hotspot,Hotspots,TP53
+TP53.G105R,Allele Specific Hotspot,Hotspots,TP53
+TP53.G105S,Allele Specific Hotspot,Hotspots,TP53
+TP53.G105V,Allele Specific Hotspot,Hotspots,TP53
+TP53.G154D,Allele Specific Hotspot,Hotspots,TP53
+TP53.G154V,Allele Specific Hotspot,Hotspots,TP53
+TP53.G154_T155del,Allele Specific Hotspot,Hotspots,TP53
+TP53.G199_E204del,Allele Specific Hotspot,Hotspots,TP53
+TP53.G244A,Allele Specific Hotspot,Hotspots,TP53
+TP53.G244C,Allele Specific Hotspot,Hotspots,TP53
+TP53.G244D,Allele Specific Hotspot,Hotspots,TP53
+TP53.G244F,Allele Specific Hotspot,Hotspots,TP53
+TP53.G244R,Allele Specific Hotspot,Hotspots,TP53
+TP53.G244S,Allele Specific Hotspot,Hotspots,TP53
+TP53.G244V,Allele Specific Hotspot,Hotspots,TP53
+TP53.G245A,Allele Specific Hotspot,Hotspots,TP53
+TP53.G245C,Allele Specific Hotspot,Hotspots,TP53
+TP53.G245D,Allele Specific Hotspot,Hotspots,TP53
+TP53.G245N,Allele Specific Hotspot,Hotspots,TP53
+TP53.G245R,Allele Specific Hotspot,Hotspots,TP53
+TP53.G245S,Allele Specific Hotspot,Hotspots,TP53
+TP53.G245V,Allele Specific Hotspot,Hotspots,TP53
+TP53.G245_P250delinsA,Allele Specific Hotspot,Hotspots,TP53
+TP53.G262V,Allele Specific Hotspot,Hotspots,TP53
+TP53.G262del,Allele Specific Hotspot,Hotspots,TP53
+TP53.G266*,Allele Specific Hotspot,Hotspots,TP53
+TP53.G266E,Allele Specific Hotspot,Hotspots,TP53
+TP53.G266K,Allele Specific Hotspot,Hotspots,TP53
+TP53.G266R,Allele Specific Hotspot,Hotspots,TP53
+TP53.G266T,Allele Specific Hotspot,Hotspots,TP53
+TP53.G266V,Allele Specific Hotspot,Hotspots,TP53
+TP53.G279E,Allele Specific Hotspot,Hotspots,TP53
+TP53.G279R,Allele Specific Hotspot,Hotspots,TP53
+TP53.G334V,Allele Specific Hotspot,Hotspots,TP53
+TP53.G334W,Allele Specific Hotspot,Hotspots,TP53
+TP53.H168L,Allele Specific Hotspot,Hotspots,TP53
+TP53.H168P,Allele Specific Hotspot,Hotspots,TP53
+TP53.H168R,Allele Specific Hotspot,Hotspots,TP53
+TP53.H178D,Allele Specific Hotspot,Hotspots,TP53
+TP53.H178N,Allele Specific Hotspot,Hotspots,TP53
+TP53.H178P,Allele Specific Hotspot,Hotspots,TP53
+TP53.H178_S183del,Allele Specific Hotspot,Hotspots,TP53
+TP53.H179D,Allele Specific Hotspot,Hotspots,TP53
+TP53.H179L,Allele Specific Hotspot,Hotspots,TP53
+TP53.H179N,Allele Specific Hotspot,Hotspots,TP53
+TP53.H179P,Allele Specific Hotspot,Hotspots,TP53
+TP53.H179Q,Allele Specific Hotspot,Hotspots,TP53
+TP53.H179R,Allele Specific Hotspot,Hotspots,TP53
+TP53.H179Y,Allele Specific Hotspot,Hotspots,TP53
+TP53.H179_D184del,Allele Specific Hotspot,Hotspots,TP53
+TP53.H179del,Allele Specific Hotspot,Hotspots,TP53
+TP53.H193D,Allele Specific Hotspot,Hotspots,TP53
+TP53.H193L,Allele Specific Hotspot,Hotspots,TP53
+TP53.H193N,Allele Specific Hotspot,Hotspots,TP53
+TP53.H193P,Allele Specific Hotspot,Hotspots,TP53
+TP53.H193Q,Allele Specific Hotspot,Hotspots,TP53
+TP53.H193R,Allele Specific Hotspot,Hotspots,TP53
+TP53.H193Y,Allele Specific Hotspot,Hotspots,TP53
+TP53.H214L,Allele Specific Hotspot,Hotspots,TP53
+TP53.H214P,Allele Specific Hotspot,Hotspots,TP53
+TP53.H214R,Allele Specific Hotspot,Hotspots,TP53
+TP53.I195F,Allele Specific Hotspot,Hotspots,TP53
+TP53.I195K,Allele Specific Hotspot,Hotspots,TP53
+TP53.I195N,Allele Specific Hotspot,Hotspots,TP53
+TP53.I195S,Allele Specific Hotspot,Hotspots,TP53
+TP53.I195T,Allele Specific Hotspot,Hotspots,TP53
+TP53.I232F,Allele Specific Hotspot,Hotspots,TP53
+TP53.I232N,Allele Specific Hotspot,Hotspots,TP53
+TP53.I232S,Allele Specific Hotspot,Hotspots,TP53
+TP53.I232T,Allele Specific Hotspot,Hotspots,TP53
+TP53.I251F,Allele Specific Hotspot,Hotspots,TP53
+TP53.I251M,Allele Specific Hotspot,Hotspots,TP53
+TP53.I251N,Allele Specific Hotspot,Hotspots,TP53
+TP53.I251S,Allele Specific Hotspot,Hotspots,TP53
+TP53.I254F,Allele Specific Hotspot,Hotspots,TP53
+TP53.I254L,Allele Specific Hotspot,Hotspots,TP53
+TP53.I254M,Allele Specific Hotspot,Hotspots,TP53
+TP53.I254N,Allele Specific Hotspot,Hotspots,TP53
+TP53.I254S,Allele Specific Hotspot,Hotspots,TP53
+TP53.I254_T256del,Allele Specific Hotspot,Hotspots,TP53
+TP53.I255F,Allele Specific Hotspot,Hotspots,TP53
+TP53.I255N,Allele Specific Hotspot,Hotspots,TP53
+TP53.I255S,Allele Specific Hotspot,Hotspots,TP53
+TP53.I255T,Allele Specific Hotspot,Hotspots,TP53
+TP53.I255del,Allele Specific Hotspot,Hotspots,TP53
+TP53.I255dup,Allele Specific Hotspot,Hotspots,TP53
+TP53.K120*,Allele Specific Hotspot,Hotspots,TP53
+TP53.K120E,Allele Specific Hotspot,Hotspots,TP53
+TP53.K120M,Allele Specific Hotspot,Hotspots,TP53
+TP53.K120N,Allele Specific Hotspot,Hotspots,TP53
+TP53.K132*,Allele Specific Hotspot,Hotspots,TP53
+TP53.K132E,Allele Specific Hotspot,Hotspots,TP53
+TP53.K132M,Allele Specific Hotspot,Hotspots,TP53
+TP53.K132N,Allele Specific Hotspot,Hotspots,TP53
+TP53.K132Q,Allele Specific Hotspot,Hotspots,TP53
+TP53.K132R,Allele Specific Hotspot,Hotspots,TP53
+TP53.K132T,Allele Specific Hotspot,Hotspots,TP53
+TP53.K139E,Allele Specific Hotspot,Hotspots,TP53
+TP53.K139N,Allele Specific Hotspot,Hotspots,TP53
+TP53.K139_P142delinsT,Allele Specific Hotspot,Hotspots,TP53
+TP53.K164*,Allele Specific Hotspot,Hotspots,TP53
+TP53.K164E,Allele Specific Hotspot,Hotspots,TP53
+TP53.L111M,Allele Specific Hotspot,Hotspots,TP53
+TP53.L111P,Allele Specific Hotspot,Hotspots,TP53
+TP53.L111Q,Allele Specific Hotspot,Hotspots,TP53
+TP53.L111R,Allele Specific Hotspot,Hotspots,TP53
+TP53.L130F,Allele Specific Hotspot,Hotspots,TP53
+TP53.L130H,Allele Specific Hotspot,Hotspots,TP53
+TP53.L130P,Allele Specific Hotspot,Hotspots,TP53
+TP53.L130R,Allele Specific Hotspot,Hotspots,TP53
+TP53.L130V,Allele Specific Hotspot,Hotspots,TP53
+TP53.L130_A138dup,Allele Specific Hotspot,Hotspots,TP53
+TP53.L130del,Allele Specific Hotspot,Hotspots,TP53
+TP53.L137Q,Allele Specific Hotspot,Hotspots,TP53
+TP53.L194F,Allele Specific Hotspot,Hotspots,TP53
+TP53.L194H,Allele Specific Hotspot,Hotspots,TP53
+TP53.L194P,Allele Specific Hotspot,Hotspots,TP53
+TP53.L194R,Allele Specific Hotspot,Hotspots,TP53
+TP53.L252_I254del,Allele Specific Hotspot,Hotspots,TP53
+TP53.L252del,Allele Specific Hotspot,Hotspots,TP53
+TP53.L252dup,Allele Specific Hotspot,Hotspots,TP53
+TP53.L257P,Allele Specific Hotspot,Hotspots,TP53
+TP53.L257Q,Allele Specific Hotspot,Hotspots,TP53
+TP53.L257R,Allele Specific Hotspot,Hotspots,TP53
+TP53.L257V,Allele Specific Hotspot,Hotspots,TP53
+TP53.L264_N268del,Allele Specific Hotspot,Hotspots,TP53
+TP53.L265P,Allele Specific Hotspot,Hotspots,TP53
+TP53.L265R,Allele Specific Hotspot,Hotspots,TP53
+TP53.L265del,Allele Specific Hotspot,Hotspots,TP53
+TP53.L330P,Allele Specific Hotspot,Hotspots,TP53
+TP53.L330R,Allele Specific Hotspot,Hotspots,TP53
+TP53.M133I,Allele Specific Hotspot,Hotspots,TP53
+TP53.M133K,Allele Specific Hotspot,Hotspots,TP53
+TP53.M133R,Allele Specific Hotspot,Hotspots,TP53
+TP53.M133T,Allele Specific Hotspot,Hotspots,TP53
+TP53.M237I,Allele Specific Hotspot,Hotspots,TP53
+TP53.M237K,Allele Specific Hotspot,Hotspots,TP53
+TP53.M237V,Allele Specific Hotspot,Hotspots,TP53
+TP53.M237_N239del,Allele Specific Hotspot,Hotspots,TP53
+TP53.M243I,Allele Specific Hotspot,Hotspots,TP53
+TP53.M243_I255del,Allele Specific Hotspot,Hotspots,TP53
+TP53.M246I,Allele Specific Hotspot,Hotspots,TP53
+TP53.M246K,Allele Specific Hotspot,Hotspots,TP53
+TP53.M246L,Allele Specific Hotspot,Hotspots,TP53
+TP53.M246R,Allele Specific Hotspot,Hotspots,TP53
+TP53.M246T,Allele Specific Hotspot,Hotspots,TP53
+TP53.M246V,Allele Specific Hotspot,Hotspots,TP53
+TP53.N131I,Allele Specific Hotspot,Hotspots,TP53
+TP53.N131K,Allele Specific Hotspot,Hotspots,TP53
+TP53.N131S,Allele Specific Hotspot,Hotspots,TP53
+TP53.N131del,Allele Specific Hotspot,Hotspots,TP53
+TP53.N235_Y236dup,Allele Specific Hotspot,Hotspots,TP53
+TP53.N235del,Allele Specific Hotspot,Hotspots,TP53
+TP53.N239D,Allele Specific Hotspot,Hotspots,TP53
+TP53.N239H,Allele Specific Hotspot,Hotspots,TP53
+TP53.N239K,Allele Specific Hotspot,Hotspots,TP53
+TP53.N239S,Allele Specific Hotspot,Hotspots,TP53
+TP53.N239T,Allele Specific Hotspot,Hotspots,TP53
+TP53.N239_S240del,Allele Specific Hotspot,Hotspots,TP53
+TP53.N239dup,Allele Specific Hotspot,Hotspots,TP53
+TP53.N247I,Allele Specific Hotspot,Hotspots,TP53
+TP53.N263_N268del,Allele Specific Hotspot,Hotspots,TP53
+TP53.P128del,Allele Specific Hotspot,Hotspots,TP53
+TP53.P142dup,Allele Specific Hotspot,Hotspots,TP53
+TP53.P151A,Allele Specific Hotspot,Hotspots,TP53
+TP53.P151F,Allele Specific Hotspot,Hotspots,TP53
+TP53.P151H,Allele Specific Hotspot,Hotspots,TP53
+TP53.P151R,Allele Specific Hotspot,Hotspots,TP53
+TP53.P151S,Allele Specific Hotspot,Hotspots,TP53
+TP53.P151T,Allele Specific Hotspot,Hotspots,TP53
+TP53.P152K,Allele Specific Hotspot,Hotspots,TP53
+TP53.P152L,Allele Specific Hotspot,Hotspots,TP53
+TP53.P152Q,Allele Specific Hotspot,Hotspots,TP53
+TP53.P152R,Allele Specific Hotspot,Hotspots,TP53
+TP53.P152S,Allele Specific Hotspot,Hotspots,TP53
+TP53.P152T,Allele Specific Hotspot,Hotspots,TP53
+TP53.P153_G154del,Allele Specific Hotspot,Hotspots,TP53
+TP53.P153del,Allele Specific Hotspot,Hotspots,TP53
+TP53.P177L,Allele Specific Hotspot,Hotspots,TP53
+TP53.P177R,Allele Specific Hotspot,Hotspots,TP53
+TP53.P177T,Allele Specific Hotspot,Hotspots,TP53
+TP53.P177_C182del,Allele Specific Hotspot,Hotspots,TP53
+TP53.P177_H178del,Allele Specific Hotspot,Hotspots,TP53
+TP53.P190L,Allele Specific Hotspot,Hotspots,TP53
+TP53.P190R,Allele Specific Hotspot,Hotspots,TP53
+TP53.P190S,Allele Specific Hotspot,Hotspots,TP53
+TP53.P190T,Allele Specific Hotspot,Hotspots,TP53
+TP53.P191_L201del,Allele Specific Hotspot,Hotspots,TP53
+TP53.P191del,Allele Specific Hotspot,Hotspots,TP53
+TP53.P250L,Allele Specific Hotspot,Hotspots,TP53
+TP53.P250_L252del,Allele Specific Hotspot,Hotspots,TP53
+TP53.P278A,Allele Specific Hotspot,Hotspots,TP53
+TP53.P278F,Allele Specific Hotspot,Hotspots,TP53
+TP53.P278H,Allele Specific Hotspot,Hotspots,TP53
+TP53.P278L,Allele Specific Hotspot,Hotspots,TP53
+TP53.P278R,Allele Specific Hotspot,Hotspots,TP53
+TP53.P278S,Allele Specific Hotspot,Hotspots,TP53
+TP53.P278T,Allele Specific Hotspot,Hotspots,TP53
+TP53.Q104*,Allele Specific Hotspot,Hotspots,TP53
+TP53.Q104H,Allele Specific Hotspot,Hotspots,TP53
+TP53.Q136*,Allele Specific Hotspot,Hotspots,TP53
+TP53.Q136E,Allele Specific Hotspot,Hotspots,TP53
+TP53.Q136H,Allele Specific Hotspot,Hotspots,TP53
+TP53.Q136P,Allele Specific Hotspot,Hotspots,TP53
+TP53.Q136_C141del,Allele Specific Hotspot,Hotspots,TP53
+TP53.Q144*,Allele Specific Hotspot,Hotspots,TP53
+TP53.Q144H,Allele Specific Hotspot,Hotspots,TP53
+TP53.Q144L,Allele Specific Hotspot,Hotspots,TP53
+TP53.Q144P,Allele Specific Hotspot,Hotspots,TP53
+TP53.Q165*,Allele Specific Hotspot,Hotspots,TP53
+TP53.Q165H,Allele Specific Hotspot,Hotspots,TP53
+TP53.Q167*,Allele Specific Hotspot,Hotspots,TP53
+TP53.Q192*,Allele Specific Hotspot,Hotspots,TP53
+TP53.Q192L,Allele Specific Hotspot,Hotspots,TP53
+TP53.Q192del,Allele Specific Hotspot,Hotspots,TP53
+TP53.Q317*,Allele Specific Hotspot,Hotspots,TP53
+TP53.Q331*,Allele Specific Hotspot,Hotspots,TP53
+TP53.Q331H,Allele Specific Hotspot,Hotspots,TP53
+TP53.R110C,Allele Specific Hotspot,Hotspots,TP53
+TP53.R110H,Allele Specific Hotspot,Hotspots,TP53
+TP53.R110L,Allele Specific Hotspot,Hotspots,TP53
+TP53.R110P,Allele Specific Hotspot,Hotspots,TP53
+TP53.R158C,Allele Specific Hotspot,Hotspots,TP53
+TP53.R158F,Allele Specific Hotspot,Hotspots,TP53
+TP53.R158G,Allele Specific Hotspot,Hotspots,TP53
+TP53.R158H,Allele Specific Hotspot,Hotspots,TP53
+TP53.R158L,Allele Specific Hotspot,Hotspots,TP53
+TP53.R158P,Allele Specific Hotspot,Hotspots,TP53
+TP53.R158S,Allele Specific Hotspot,Hotspots,TP53
+TP53.R158_A159del,Allele Specific Hotspot,Hotspots,TP53
+TP53.R158_A159dup,Allele Specific Hotspot,Hotspots,TP53
+TP53.R174S,Allele Specific Hotspot,Hotspots,TP53
+TP53.R174W,Allele Specific Hotspot,Hotspots,TP53
+TP53.R175C,Allele Specific Hotspot,Hotspots,TP53
+TP53.R175G,Allele Specific Hotspot,Hotspots,TP53
+TP53.R175H,Allele Specific Hotspot,Hotspots,TP53
+TP53.R175L,Allele Specific Hotspot,Hotspots,TP53
+TP53.R181C,Allele Specific Hotspot,Hotspots,TP53
+TP53.R181H,Allele Specific Hotspot,Hotspots,TP53
+TP53.R181P,Allele Specific Hotspot,Hotspots,TP53
+TP53.R196*,Allele Specific Hotspot,Hotspots,TP53
+TP53.R196L,Allele Specific Hotspot,Hotspots,TP53
+TP53.R196P,Allele Specific Hotspot,Hotspots,TP53
+TP53.R196Q,Allele Specific Hotspot,Hotspots,TP53
+TP53.R202_L206del,Allele Specific Hotspot,Hotspots,TP53
+TP53.R213*,Allele Specific Hotspot,Hotspots,TP53
+TP53.R213G,Allele Specific Hotspot,Hotspots,TP53
+TP53.R213L,Allele Specific Hotspot,Hotspots,TP53
+TP53.R213P,Allele Specific Hotspot,Hotspots,TP53
+TP53.R213Q,Allele Specific Hotspot,Hotspots,TP53
+TP53.R248G,Allele Specific Hotspot,Hotspots,TP53
+TP53.R248L,Allele Specific Hotspot,Hotspots,TP53
+TP53.R248P,Allele Specific Hotspot,Hotspots,TP53
+TP53.R248Q,Allele Specific Hotspot,Hotspots,TP53
+TP53.R248W,Allele Specific Hotspot,Hotspots,TP53
+TP53.R249G,Allele Specific Hotspot,Hotspots,TP53
+TP53.R249I,Allele Specific Hotspot,Hotspots,TP53
+TP53.R249K,Allele Specific Hotspot,Hotspots,TP53
+TP53.R249M,Allele Specific Hotspot,Hotspots,TP53
+TP53.R249S,Allele Specific Hotspot,Hotspots,TP53
+TP53.R249T,Allele Specific Hotspot,Hotspots,TP53
+TP53.R249W,Allele Specific Hotspot,Hotspots,TP53
+TP53.R267G,Allele Specific Hotspot,Hotspots,TP53
+TP53.R267L,Allele Specific Hotspot,Hotspots,TP53
+TP53.R267P,Allele Specific Hotspot,Hotspots,TP53
+TP53.R267Q,Allele Specific Hotspot,Hotspots,TP53
+TP53.R267W,Allele Specific Hotspot,Hotspots,TP53
+TP53.R273C,Allele Specific Hotspot,Hotspots,TP53
+TP53.R273G,Allele Specific Hotspot,Hotspots,TP53
+TP53.R273H,Allele Specific Hotspot,Hotspots,TP53
+TP53.R273L,Allele Specific Hotspot,Hotspots,TP53
+TP53.R273P,Allele Specific Hotspot,Hotspots,TP53
+TP53.R273S,Allele Specific Hotspot,Hotspots,TP53
+TP53.R280*,Allele Specific Hotspot,Hotspots,TP53
+TP53.R280G,Allele Specific Hotspot,Hotspots,TP53
+TP53.R280I,Allele Specific Hotspot,Hotspots,TP53
+TP53.R280K,Allele Specific Hotspot,Hotspots,TP53
+TP53.R280S,Allele Specific Hotspot,Hotspots,TP53
+TP53.R280T,Allele Specific Hotspot,Hotspots,TP53
+TP53.R282G,Allele Specific Hotspot,Hotspots,TP53
+TP53.R282L,Allele Specific Hotspot,Hotspots,TP53
+TP53.R282P,Allele Specific Hotspot,Hotspots,TP53
+TP53.R282Q,Allele Specific Hotspot,Hotspots,TP53
+TP53.R282W,Allele Specific Hotspot,Hotspots,TP53
+TP53.R283H,Allele Specific Hotspot,Hotspots,TP53
+TP53.R283P,Allele Specific Hotspot,Hotspots,TP53
+TP53.R306*,Allele Specific Hotspot,Hotspots,TP53
+TP53.R306Q,Allele Specific Hotspot,Hotspots,TP53
+TP53.R333P,Allele Specific Hotspot,Hotspots,TP53
+TP53.R337C,Allele Specific Hotspot,Hotspots,TP53
+TP53.R337G,Allele Specific Hotspot,Hotspots,TP53
+TP53.R337H,Allele Specific Hotspot,Hotspots,TP53
+TP53.R337L,Allele Specific Hotspot,Hotspots,TP53
+TP53.R337P,Allele Specific Hotspot,Hotspots,TP53
+TP53.R337S,Allele Specific Hotspot,Hotspots,TP53
+TP53.R342*,Allele Specific Hotspot,Hotspots,TP53
+TP53.R342L,Allele Specific Hotspot,Hotspots,TP53
+TP53.R342P,Allele Specific Hotspot,Hotspots,TP53
+TP53.S127C,Allele Specific Hotspot,Hotspots,TP53
+TP53.S127F,Allele Specific Hotspot,Hotspots,TP53
+TP53.S127P,Allele Specific Hotspot,Hotspots,TP53
+TP53.S127T,Allele Specific Hotspot,Hotspots,TP53
+TP53.S127Y,Allele Specific Hotspot,Hotspots,TP53
+TP53.S183_G187delinsC,Allele Specific Hotspot,Hotspots,TP53
+TP53.S215C,Allele Specific Hotspot,Hotspots,TP53
+TP53.S215G,Allele Specific Hotspot,Hotspots,TP53
+TP53.S215I,Allele Specific Hotspot,Hotspots,TP53
+TP53.S215N,Allele Specific Hotspot,Hotspots,TP53
+TP53.S215R,Allele Specific Hotspot,Hotspots,TP53
+TP53.S215T,Allele Specific Hotspot,Hotspots,TP53
+TP53.S240G,Allele Specific Hotspot,Hotspots,TP53
+TP53.S240R,Allele Specific Hotspot,Hotspots,TP53
+TP53.S240_C242del,Allele Specific Hotspot,Hotspots,TP53
+TP53.S240_S241del,Allele Specific Hotspot,Hotspots,TP53
+TP53.S241A,Allele Specific Hotspot,Hotspots,TP53
+TP53.S241C,Allele Specific Hotspot,Hotspots,TP53
+TP53.S241F,Allele Specific Hotspot,Hotspots,TP53
+TP53.S241P,Allele Specific Hotspot,Hotspots,TP53
+TP53.S241T,Allele Specific Hotspot,Hotspots,TP53
+TP53.S241Y,Allele Specific Hotspot,Hotspots,TP53
+TP53.S241dup,Allele Specific Hotspot,Hotspots,TP53
+TP53.S269_E271del,Allele Specific Hotspot,Hotspots,TP53
+TP53.T125A,Allele Specific Hotspot,Hotspots,TP53
+TP53.T125K,Allele Specific Hotspot,Hotspots,TP53
+TP53.T125M,Allele Specific Hotspot,Hotspots,TP53
+TP53.T125P,Allele Specific Hotspot,Hotspots,TP53
+TP53.T125R,Allele Specific Hotspot,Hotspots,TP53
+TP53.T150_R158del,Allele Specific Hotspot,Hotspots,TP53
+TP53.T155I,Allele Specific Hotspot,Hotspots,TP53
+TP53.T155N,Allele Specific Hotspot,Hotspots,TP53
+TP53.T155P,Allele Specific Hotspot,Hotspots,TP53
+TP53.T155_A161del,Allele Specific Hotspot,Hotspots,TP53
+TP53.T155_R156del,Allele Specific Hotspot,Hotspots,TP53
+TP53.T155_R158del,Allele Specific Hotspot,Hotspots,TP53
+TP53.T231_I232del,Allele Specific Hotspot,Hotspots,TP53
+TP53.T231_I232insTDCTT,Allele Specific Hotspot,Hotspots,TP53
+TP53.T253_L257del,Allele Specific Hotspot,Hotspots,TP53
+TP53.T253dup,Allele Specific Hotspot,Hotspots,TP53
+TP53.T256_S260del,Allele Specific Hotspot,Hotspots,TP53
+TP53.T256del,Allele Specific Hotspot,Hotspots,TP53
+TP53.T284P,Allele Specific Hotspot,Hotspots,TP53
+TP53.V143A,Allele Specific Hotspot,Hotspots,TP53
+TP53.V143E,Allele Specific Hotspot,Hotspots,TP53
+TP53.V143G,Allele Specific Hotspot,Hotspots,TP53
+TP53.V143M,Allele Specific Hotspot,Hotspots,TP53
+TP53.V143_P153del,Allele Specific Hotspot,Hotspots,TP53
+TP53.V157A,Allele Specific Hotspot,Hotspots,TP53
+TP53.V157D,Allele Specific Hotspot,Hotspots,TP53
+TP53.V157F,Allele Specific Hotspot,Hotspots,TP53
+TP53.V157G,Allele Specific Hotspot,Hotspots,TP53
+TP53.V157L,Allele Specific Hotspot,Hotspots,TP53
+TP53.V157_R158del,Allele Specific Hotspot,Hotspots,TP53
+TP53.V157_R158dup,Allele Specific Hotspot,Hotspots,TP53
+TP53.V172D,Allele Specific Hotspot,Hotspots,TP53
+TP53.V172F,Allele Specific Hotspot,Hotspots,TP53
+TP53.V172G,Allele Specific Hotspot,Hotspots,TP53
+TP53.V173A,Allele Specific Hotspot,Hotspots,TP53
+TP53.V173E,Allele Specific Hotspot,Hotspots,TP53
+TP53.V173G,Allele Specific Hotspot,Hotspots,TP53
+TP53.V173L,Allele Specific Hotspot,Hotspots,TP53
+TP53.V173M,Allele Specific Hotspot,Hotspots,TP53
+TP53.V173dup,Allele Specific Hotspot,Hotspots,TP53
+TP53.V197E,Allele Specific Hotspot,Hotspots,TP53
+TP53.V197G,Allele Specific Hotspot,Hotspots,TP53
+TP53.V197L,Allele Specific Hotspot,Hotspots,TP53
+TP53.V197M,Allele Specific Hotspot,Hotspots,TP53
+TP53.V216E,Allele Specific Hotspot,Hotspots,TP53
+TP53.V216G,Allele Specific Hotspot,Hotspots,TP53
+TP53.V216L,Allele Specific Hotspot,Hotspots,TP53
+TP53.V216M,Allele Specific Hotspot,Hotspots,TP53
+TP53.V218E,Allele Specific Hotspot,Hotspots,TP53
+TP53.V218G,Allele Specific Hotspot,Hotspots,TP53
+TP53.V218L,Allele Specific Hotspot,Hotspots,TP53
+TP53.V218M,Allele Specific Hotspot,Hotspots,TP53
+TP53.V272A,Allele Specific Hotspot,Hotspots,TP53
+TP53.V272E,Allele Specific Hotspot,Hotspots,TP53
+TP53.V272G,Allele Specific Hotspot,Hotspots,TP53
+TP53.V272K,Allele Specific Hotspot,Hotspots,TP53
+TP53.V272L,Allele Specific Hotspot,Hotspots,TP53
+TP53.V272M,Allele Specific Hotspot,Hotspots,TP53
+TP53.V272_R273insL,Allele Specific Hotspot,Hotspots,TP53
+TP53.V274A,Allele Specific Hotspot,Hotspots,TP53
+TP53.V274D,Allele Specific Hotspot,Hotspots,TP53
+TP53.V274F,Allele Specific Hotspot,Hotspots,TP53
+TP53.V274G,Allele Specific Hotspot,Hotspots,TP53
+TP53.V274L,Allele Specific Hotspot,Hotspots,TP53
+TP53.V274_C275dup,Allele Specific Hotspot,Hotspots,TP53
+TP53.W146*,Allele Specific Hotspot,Hotspots,TP53
+TP53.W146C,Allele Specific Hotspot,Hotspots,TP53
+TP53.W146G,Allele Specific Hotspot,Hotspots,TP53
+TP53.W53*,Allele Specific Hotspot,Hotspots,TP53
+TP53.W91*,Allele Specific Hotspot,Hotspots,TP53
+TP53.X125_splice,Allele Specific Hotspot,Hotspots,TP53
+TP53.X126_splice,Allele Specific Hotspot,Hotspots,TP53
+TP53.X187_splice,Allele Specific Hotspot,Hotspots,TP53
+TP53.X224_splice,Allele Specific Hotspot,Hotspots,TP53
+TP53.X225_splice,Allele Specific Hotspot,Hotspots,TP53
+TP53.X261_splice,Allele Specific Hotspot,Hotspots,TP53
+TP53.X307_splice,Allele Specific Hotspot,Hotspots,TP53
+TP53.X32_splice,Allele Specific Hotspot,Hotspots,TP53
+TP53.X331_splice,Allele Specific Hotspot,Hotspots,TP53
+TP53.X332_splice,Allele Specific Hotspot,Hotspots,TP53
+TP53.X33_splice,Allele Specific Hotspot,Hotspots,TP53
+TP53.Y107*,Allele Specific Hotspot,Hotspots,TP53
+TP53.Y107D,Allele Specific Hotspot,Hotspots,TP53
+TP53.Y126*,Allele Specific Hotspot,Hotspots,TP53
+TP53.Y126C,Allele Specific Hotspot,Hotspots,TP53
+TP53.Y126D,Allele Specific Hotspot,Hotspots,TP53
+TP53.Y126H,Allele Specific Hotspot,Hotspots,TP53
+TP53.Y126N,Allele Specific Hotspot,Hotspots,TP53
+TP53.Y126S,Allele Specific Hotspot,Hotspots,TP53
+TP53.Y163*,Allele Specific Hotspot,Hotspots,TP53
+TP53.Y163C,Allele Specific Hotspot,Hotspots,TP53
+TP53.Y163D,Allele Specific Hotspot,Hotspots,TP53
+TP53.Y163H,Allele Specific Hotspot,Hotspots,TP53
+TP53.Y163N,Allele Specific Hotspot,Hotspots,TP53
+TP53.Y205*,Allele Specific Hotspot,Hotspots,TP53
+TP53.Y205C,Allele Specific Hotspot,Hotspots,TP53
+TP53.Y205D,Allele Specific Hotspot,Hotspots,TP53
+TP53.Y205F,Allele Specific Hotspot,Hotspots,TP53
+TP53.Y205H,Allele Specific Hotspot,Hotspots,TP53
+TP53.Y205N,Allele Specific Hotspot,Hotspots,TP53
+TP53.Y205S,Allele Specific Hotspot,Hotspots,TP53
+TP53.Y220*,Allele Specific Hotspot,Hotspots,TP53
+TP53.Y220C,Allele Specific Hotspot,Hotspots,TP53
+TP53.Y220D,Allele Specific Hotspot,Hotspots,TP53
+TP53.Y220H,Allele Specific Hotspot,Hotspots,TP53
+TP53.Y220N,Allele Specific Hotspot,Hotspots,TP53
+TP53.Y220S,Allele Specific Hotspot,Hotspots,TP53
+TP53.Y234*,Allele Specific Hotspot,Hotspots,TP53
+TP53.Y234C,Allele Specific Hotspot,Hotspots,TP53
+TP53.Y234D,Allele Specific Hotspot,Hotspots,TP53
+TP53.Y234H,Allele Specific Hotspot,Hotspots,TP53
+TP53.Y234N,Allele Specific Hotspot,Hotspots,TP53
+TP53.Y234S,Allele Specific Hotspot,Hotspots,TP53
+TP53.Y234_M237del,Allele Specific Hotspot,Hotspots,TP53
+TP53.Y234del,Allele Specific Hotspot,Hotspots,TP53
+TP53.Y236*,Allele Specific Hotspot,Hotspots,TP53
+TP53.Y236C,Allele Specific Hotspot,Hotspots,TP53
+TP53.Y236D,Allele Specific Hotspot,Hotspots,TP53
+TP53.Y236H,Allele Specific Hotspot,Hotspots,TP53
+TP53.Y236N,Allele Specific Hotspot,Hotspots,TP53
+TP53.Y236S,Allele Specific Hotspot,Hotspots,TP53
+TP53.Y236_M237delinsL,Allele Specific Hotspot,Hotspots,TP53
+TP63.E609K,Allele Specific Hotspot,Hotspots,TP63
+TP63.R379C,Allele Specific Hotspot,Hotspots,TP63
+TP63.R379H,Allele Specific Hotspot,Hotspots,TP63
+TP63.R379S,Allele Specific Hotspot,Hotspots,TP63
+TP63.S365*,Allele Specific Hotspot,Hotspots,TP63
+TP63.S365L,Allele Specific Hotspot,Hotspots,TP63
+TP63.X194_splice,Allele Specific Hotspot,Hotspots,TP63
+TSC1.X797_splice,Allele Specific Hotspot,Hotspots,TSC1
+U2AF1.G222_G223del,Allele Specific Hotspot,Hotspots,U2AF1
+U2AF1.G223del,Allele Specific Hotspot,Hotspots,U2AF1
+U2AF1.I24T,Allele Specific Hotspot,Hotspots,U2AF1
+U2AF1.Q157R,Allele Specific Hotspot,Hotspots,U2AF1
+U2AF1.S34F,Allele Specific Hotspot,Hotspots,U2AF1
+U2AF1.S34Y,Allele Specific Hotspot,Hotspots,U2AF1
+VHL.C162*,Allele Specific Hotspot,Hotspots,VHL
+VHL.C162R,Allele Specific Hotspot,Hotspots,VHL
+VHL.C162W,Allele Specific Hotspot,Hotspots,VHL
+VHL.C162Y,Allele Specific Hotspot,Hotspots,VHL
+VHL.D121G,Allele Specific Hotspot,Hotspots,VHL
+VHL.D121Y,Allele Specific Hotspot,Hotspots,VHL
+VHL.E70_R79dup,Allele Specific Hotspot,Hotspots,VHL
+VHL.F136V,Allele Specific Hotspot,Hotspots,VHL
+VHL.F76del,Allele Specific Hotspot,Hotspots,VHL
+VHL.G114A,Allele Specific Hotspot,Hotspots,VHL
+VHL.G114C,Allele Specific Hotspot,Hotspots,VHL
+VHL.G114R,Allele Specific Hotspot,Hotspots,VHL
+VHL.H115N,Allele Specific Hotspot,Hotspots,VHL
+VHL.H115Q,Allele Specific Hotspot,Hotspots,VHL
+VHL.H115Y,Allele Specific Hotspot,Hotspots,VHL
+VHL.I151F,Allele Specific Hotspot,Hotspots,VHL
+VHL.I151N,Allele Specific Hotspot,Hotspots,VHL
+VHL.I151S,Allele Specific Hotspot,Hotspots,VHL
+VHL.I151T,Allele Specific Hotspot,Hotspots,VHL
+VHL.I75_C77del,Allele Specific Hotspot,Hotspots,VHL
+VHL.L101P,Allele Specific Hotspot,Hotspots,VHL
+VHL.L128H,Allele Specific Hotspot,Hotspots,VHL
+VHL.L129P,Allele Specific Hotspot,Hotspots,VHL
+VHL.L135*,Allele Specific Hotspot,Hotspots,VHL
+VHL.L153P,Allele Specific Hotspot,Hotspots,VHL
+VHL.L158P,Allele Specific Hotspot,Hotspots,VHL
+VHL.L158Q,Allele Specific Hotspot,Hotspots,VHL
+VHL.L158V,Allele Specific Hotspot,Hotspots,VHL
+VHL.L169P,Allele Specific Hotspot,Hotspots,VHL
+VHL.L89H,Allele Specific Hotspot,Hotspots,VHL
+VHL.L89P,Allele Specific Hotspot,Hotspots,VHL
+VHL.N131Y,Allele Specific Hotspot,Hotspots,VHL
+VHL.N78D,Allele Specific Hotspot,Hotspots,VHL
+VHL.N78K,Allele Specific Hotspot,Hotspots,VHL
+VHL.N78S,Allele Specific Hotspot,Hotspots,VHL
+VHL.N78Y,Allele Specific Hotspot,Hotspots,VHL
+VHL.P86L,Allele Specific Hotspot,Hotspots,VHL
+VHL.P86R,Allele Specific Hotspot,Hotspots,VHL
+VHL.P86S,Allele Specific Hotspot,Hotspots,VHL
+VHL.R120G,Allele Specific Hotspot,Hotspots,VHL
+VHL.R161*,Allele Specific Hotspot,Hotspots,VHL
+VHL.R161L,Allele Specific Hotspot,Hotspots,VHL
+VHL.R161Q,Allele Specific Hotspot,Hotspots,VHL
+VHL.R79G,Allele Specific Hotspot,Hotspots,VHL
+VHL.R79P,Allele Specific Hotspot,Hotspots,VHL
+VHL.R79_S80del,Allele Specific Hotspot,Hotspots,VHL
+VHL.R82P,Allele Specific Hotspot,Hotspots,VHL
+VHL.S111N,Allele Specific Hotspot,Hotspots,VHL
+VHL.S111P,Allele Specific Hotspot,Hotspots,VHL
+VHL.S111R,Allele Specific Hotspot,Hotspots,VHL
+VHL.S65*,Allele Specific Hotspot,Hotspots,VHL
+VHL.S65L,Allele Specific Hotspot,Hotspots,VHL
+VHL.S65P,Allele Specific Hotspot,Hotspots,VHL
+VHL.S65T,Allele Specific Hotspot,Hotspots,VHL
+VHL.S65W,Allele Specific Hotspot,Hotspots,VHL
+VHL.S68*,Allele Specific Hotspot,Hotspots,VHL
+VHL.S68P,Allele Specific Hotspot,Hotspots,VHL
+VHL.S80I,Allele Specific Hotspot,Hotspots,VHL
+VHL.S80N,Allele Specific Hotspot,Hotspots,VHL
+VHL.S80R,Allele Specific Hotspot,Hotspots,VHL
+VHL.T133P,Allele Specific Hotspot,Hotspots,VHL
+VHL.V130F,Allele Specific Hotspot,Hotspots,VHL
+VHL.V74D,Allele Specific Hotspot,Hotspots,VHL
+VHL.V74G,Allele Specific Hotspot,Hotspots,VHL
+VHL.W117*,Allele Specific Hotspot,Hotspots,VHL
+VHL.W117C,Allele Specific Hotspot,Hotspots,VHL
+VHL.W117L,Allele Specific Hotspot,Hotspots,VHL
+VHL.W88*,Allele Specific Hotspot,Hotspots,VHL
+VHL.W88L,Allele Specific Hotspot,Hotspots,VHL
+VHL.W88R,Allele Specific Hotspot,Hotspots,VHL
+VHL.X114_splice,Allele Specific Hotspot,Hotspots,VHL
+VHL.X155_splice,Allele Specific Hotspot,Hotspots,VHL
+VHL.Y112*,Allele Specific Hotspot,Hotspots,VHL
+VHL.Y112C,Allele Specific Hotspot,Hotspots,VHL
+XPO1.E571K,Allele Specific Hotspot,Hotspots,XPO1
+XPO1.R749*,Allele Specific Hotspot,Hotspots,XPO1
+XPO1.R749Q,Allele Specific Hotspot,Hotspots,XPO1
+STK19_Amp,Focal Copy Number,CNA,STK19
+STK11_Amp,Focal Copy Number,CNA,STK11
+B2M_Amp,Focal Copy Number,CNA,B2M
+H3-3A_Amp,Focal Copy Number,CNA,H3-3A
+PIK3CA_Amp,Focal Copy Number,CNA,PIK3CA
+PIK3CB_Amp,Focal Copy Number,CNA,PIK3CB
+NUP93_Amp,Focal Copy Number,CNA,NUP93
+GATA3_Amp,Focal Copy Number,CNA,GATA3
+CCND1_Amp,Focal Copy Number,CNA,CCND1
+MAX_Amp,Focal Copy Number,CNA,MAX
+PTEN_Amp,Focal Copy Number,CNA,PTEN
+CTCF_Amp,Focal Copy Number,CNA,CTCF
+RIT1_Amp,Focal Copy Number,CNA,RIT1
+XPO1_Amp,Focal Copy Number,CNA,XPO1
+ARID2_Amp,Focal Copy Number,CNA,ARID2
+NF1_Amp,Focal Copy Number,CNA,NF1
+JAK1_Amp,Focal Copy Number,CNA,JAK1
+SMAD4_Amp,Focal Copy Number,CNA,SMAD4
+RET_Amp,Focal Copy Number,CNA,RET
+SMAD3_Amp,Focal Copy Number,CNA,SMAD3
+TSC2_Amp,Focal Copy Number,CNA,TSC2
+TSC1_Amp,Focal Copy Number,CNA,TSC1
+RXRA_Amp,Focal Copy Number,CNA,RXRA
+ERCC2_Amp,Focal Copy Number,CNA,ERCC2
+ALK_Amp,Focal Copy Number,CNA,ALK
+FOXO1_Amp,Focal Copy Number,CNA,FOXO1
+ERBB2_Amp,Focal Copy Number,CNA,ERBB2
+ERBB3_Amp,Focal Copy Number,CNA,ERBB3
+EGFR_Amp,Focal Copy Number,CNA,EGFR
+CTNNB1_Amp,Focal Copy Number,CNA,CTNNB1
+MYOD1_Amp,Focal Copy Number,CNA,MYOD1
+CREBBP_Amp,Focal Copy Number,CNA,CREBBP
+ARAF_Amp,Focal Copy Number,CNA,ARAF
+ROS1_Amp,Focal Copy Number,CNA,ROS1
+NFE2L2_Amp,Focal Copy Number,CNA,NFE2L2
+CBFB_Amp,Focal Copy Number,CNA,CBFB
+CDH1_Amp,Focal Copy Number,CNA,CDH1
+CDKN2A_Amp,Focal Copy Number,CNA,CDKN2A
+ARID1A_Amp,Focal Copy Number,CNA,ARID1A
+APC_Amp,Focal Copy Number,CNA,APC
+PAK5_Amp,Focal Copy Number,CNA,PAK5
+FUBP1_Amp,Focal Copy Number,CNA,FUBP1
+MYCN_Amp,Focal Copy Number,CNA,MYCN
+U2AF1_Amp,Focal Copy Number,CNA,U2AF1
+PDGFRA_Amp,Focal Copy Number,CNA,PDGFRA
+ATM_Amp,Focal Copy Number,CNA,ATM
+FLT3_Amp,Focal Copy Number,CNA,FLT3
+FBXW7_Amp,Focal Copy Number,CNA,FBXW7
+TGFBR2_Amp,Focal Copy Number,CNA,TGFBR2
+TGFBR1_Amp,Focal Copy Number,CNA,TGFBR1
+FOXL2_Amp,Focal Copy Number,CNA,FOXL2
+EP300_Amp,Focal Copy Number,CNA,EP300
+KNSTRN_Amp,Focal Copy Number,CNA,KNSTRN
+KEAP1_Amp,Focal Copy Number,CNA,KEAP1
+CDK4_Amp,Focal Copy Number,CNA,CDK4
+MSH2_Amp,Focal Copy Number,CNA,MSH2
+MSH3_Amp,Focal Copy Number,CNA,MSH3
+SF3B1_Amp,Focal Copy Number,CNA,SF3B1
+MSH6_Amp,Focal Copy Number,CNA,MSH6
+EZH2_Amp,Focal Copy Number,CNA,EZH2
+SMARCA4_Amp,Focal Copy Number,CNA,SMARCA4
+INPPL1_Amp,Focal Copy Number,CNA,INPPL1
+RB1_Amp,Focal Copy Number,CNA,RB1
+MED12_Amp,Focal Copy Number,CNA,MED12
+PRKCI_Amp,Focal Copy Number,CNA,PRKCI
+RAC1_Amp,Focal Copy Number,CNA,RAC1
+CARD11_Amp,Focal Copy Number,CNA,CARD11
+H3C2_Amp,Focal Copy Number,CNA,H3C2
+NOTCH1_Amp,Focal Copy Number,CNA,NOTCH1
+FGFR4_Amp,Focal Copy Number,CNA,FGFR4
+MTOR_Amp,Focal Copy Number,CNA,MTOR
+PTCH1_Amp,Focal Copy Number,CNA,PTCH1
+MET_Amp,Focal Copy Number,CNA,MET
+FGFR2_Amp,Focal Copy Number,CNA,FGFR2
+BRCA1_Amp,Focal Copy Number,CNA,BRCA1
+BRCA2_Amp,Focal Copy Number,CNA,BRCA2
+IDH2_Amp,Focal Copy Number,CNA,IDH2
+IDH1_Amp,Focal Copy Number,CNA,IDH1
+SETD2_Amp,Focal Copy Number,CNA,SETD2
+FGFR3_Amp,Focal Copy Number,CNA,FGFR3
+FGFR1_Amp,Focal Copy Number,CNA,FGFR1
+PTPN11_Amp,Focal Copy Number,CNA,PTPN11
+TCF7L2_Amp,Focal Copy Number,CNA,TCF7L2
+KIT_Amp,Focal Copy Number,CNA,KIT
+FOXA1_Amp,Focal Copy Number,CNA,FOXA1
+HRAS_Amp,Focal Copy Number,CNA,HRAS
+RRAS2_Amp,Focal Copy Number,CNA,RRAS2
+PPP6C_Amp,Focal Copy Number,CNA,PPP6C
+TP53_Amp,Focal Copy Number,CNA,TP53
+GNAQ_Amp,Focal Copy Number,CNA,GNAQ
+ESR1_Amp,Focal Copy Number,CNA,ESR1
+NTRK2_Amp,Focal Copy Number,CNA,NTRK2
+STAT3_Amp,Focal Copy Number,CNA,STAT3
+VHL_Amp,Focal Copy Number,CNA,VHL
+GNAS_Amp,Focal Copy Number,CNA,GNAS
+PPP2R1A_Amp,Focal Copy Number,CNA,PPP2R1A
+MAP2K1_Amp,Focal Copy Number,CNA,MAP2K1
+TERT_Amp,Focal Copy Number,CNA,TERT
+SMARCB1_Amp,Focal Copy Number,CNA,SMARCB1
+SPOP_Amp,Focal Copy Number,CNA,SPOP
+BCL2_Amp,Focal Copy Number,CNA,BCL2
+AKT1_Amp,Focal Copy Number,CNA,AKT1
+EIF1AX_Amp,Focal Copy Number,CNA,EIF1AX
+NTRK1_Amp,Focal Copy Number,CNA,NTRK1
+NTRK3_Amp,Focal Copy Number,CNA,NTRK3
+MYC_Amp,Focal Copy Number,CNA,MYC
+PMS2_Amp,Focal Copy Number,CNA,PMS2
+RAF1_Amp,Focal Copy Number,CNA,RAF1
+KRAS_Amp,Focal Copy Number,CNA,KRAS
+POLE_Amp,Focal Copy Number,CNA,POLE
+PIK3R2_Amp,Focal Copy Number,CNA,PIK3R2
+PIK3R1_Amp,Focal Copy Number,CNA,PIK3R1
+MYD88_Amp,Focal Copy Number,CNA,MYD88
+RHOA_Amp,Focal Copy Number,CNA,RHOA
+IKZF1_Amp,Focal Copy Number,CNA,IKZF1
+TP63_Amp,Focal Copy Number,CNA,TP63
+MAPK1_Amp,Focal Copy Number,CNA,MAPK1
+KDM6A_Amp,Focal Copy Number,CNA,KDM6A
+BCOR_Amp,Focal Copy Number,CNA,BCOR
+DICER1_Amp,Focal Copy Number,CNA,DICER1
+SOS1_Amp,Focal Copy Number,CNA,SOS1
+CIC_Amp,Focal Copy Number,CNA,CIC
+NRAS_Amp,Focal Copy Number,CNA,NRAS
+MLH1_Amp,Focal Copy Number,CNA,MLH1
+DNMT3A_Amp,Focal Copy Number,CNA,DNMT3A
+GNA11_Amp,Focal Copy Number,CNA,GNA11
+AR_Amp,Focal Copy Number,CNA,AR
+DIS3_Amp,Focal Copy Number,CNA,DIS3
+BRAF_Amp,Focal Copy Number,CNA,BRAF
+STK19_HomDel,Focal Copy Number,CNA,STK19
+STK11_HomDel,Focal Copy Number,CNA,STK11
+B2M_HomDel,Focal Copy Number,CNA,B2M
+H3-3A_HomDel,Focal Copy Number,CNA,H3-3A
+PIK3CA_HomDel,Focal Copy Number,CNA,PIK3CA
+PIK3CB_HomDel,Focal Copy Number,CNA,PIK3CB
+NUP93_HomDel,Focal Copy Number,CNA,NUP93
+GATA3_HomDel,Focal Copy Number,CNA,GATA3
+CCND1_HomDel,Focal Copy Number,CNA,CCND1
+MAX_HomDel,Focal Copy Number,CNA,MAX
+PTEN_HomDel,Focal Copy Number,CNA,PTEN
+CTCF_HomDel,Focal Copy Number,CNA,CTCF
+RIT1_HomDel,Focal Copy Number,CNA,RIT1
+XPO1_HomDel,Focal Copy Number,CNA,XPO1
+ARID2_HomDel,Focal Copy Number,CNA,ARID2
+NF1_HomDel,Focal Copy Number,CNA,NF1
+JAK1_HomDel,Focal Copy Number,CNA,JAK1
+SMAD4_HomDel,Focal Copy Number,CNA,SMAD4
+RET_HomDel,Focal Copy Number,CNA,RET
+SMAD3_HomDel,Focal Copy Number,CNA,SMAD3
+TSC2_HomDel,Focal Copy Number,CNA,TSC2
+TSC1_HomDel,Focal Copy Number,CNA,TSC1
+RXRA_HomDel,Focal Copy Number,CNA,RXRA
+ERCC2_HomDel,Focal Copy Number,CNA,ERCC2
+ALK_HomDel,Focal Copy Number,CNA,ALK
+FOXO1_HomDel,Focal Copy Number,CNA,FOXO1
+ERBB2_HomDel,Focal Copy Number,CNA,ERBB2
+ERBB3_HomDel,Focal Copy Number,CNA,ERBB3
+EGFR_HomDel,Focal Copy Number,CNA,EGFR
+CTNNB1_HomDel,Focal Copy Number,CNA,CTNNB1
+MYOD1_HomDel,Focal Copy Number,CNA,MYOD1
+CREBBP_HomDel,Focal Copy Number,CNA,CREBBP
+ARAF_HomDel,Focal Copy Number,CNA,ARAF
+ROS1_HomDel,Focal Copy Number,CNA,ROS1
+NFE2L2_HomDel,Focal Copy Number,CNA,NFE2L2
+CBFB_HomDel,Focal Copy Number,CNA,CBFB
+CDH1_HomDel,Focal Copy Number,CNA,CDH1
+CDKN2A_HomDel,Focal Copy Number,CNA,CDKN2A
+ARID1A_HomDel,Focal Copy Number,CNA,ARID1A
+APC_HomDel,Focal Copy Number,CNA,APC
+PAK5_HomDel,Focal Copy Number,CNA,PAK5
+FUBP1_HomDel,Focal Copy Number,CNA,FUBP1
+MYCN_HomDel,Focal Copy Number,CNA,MYCN
+U2AF1_HomDel,Focal Copy Number,CNA,U2AF1
+PDGFRA_HomDel,Focal Copy Number,CNA,PDGFRA
+ATM_HomDel,Focal Copy Number,CNA,ATM
+FLT3_HomDel,Focal Copy Number,CNA,FLT3
+FBXW7_HomDel,Focal Copy Number,CNA,FBXW7
+TGFBR2_HomDel,Focal Copy Number,CNA,TGFBR2
+TGFBR1_HomDel,Focal Copy Number,CNA,TGFBR1
+FOXL2_HomDel,Focal Copy Number,CNA,FOXL2
+EP300_HomDel,Focal Copy Number,CNA,EP300
+KNSTRN_HomDel,Focal Copy Number,CNA,KNSTRN
+KEAP1_HomDel,Focal Copy Number,CNA,KEAP1
+CDK4_HomDel,Focal Copy Number,CNA,CDK4
+MSH2_HomDel,Focal Copy Number,CNA,MSH2
+MSH3_HomDel,Focal Copy Number,CNA,MSH3
+SF3B1_HomDel,Focal Copy Number,CNA,SF3B1
+MSH6_HomDel,Focal Copy Number,CNA,MSH6
+EZH2_HomDel,Focal Copy Number,CNA,EZH2
+SMARCA4_HomDel,Focal Copy Number,CNA,SMARCA4
+INPPL1_HomDel,Focal Copy Number,CNA,INPPL1
+RB1_HomDel,Focal Copy Number,CNA,RB1
+MED12_HomDel,Focal Copy Number,CNA,MED12
+PRKCI_HomDel,Focal Copy Number,CNA,PRKCI
+RAC1_HomDel,Focal Copy Number,CNA,RAC1
+CARD11_HomDel,Focal Copy Number,CNA,CARD11
+H3C2_HomDel,Focal Copy Number,CNA,H3C2
+NOTCH1_HomDel,Focal Copy Number,CNA,NOTCH1
+FGFR4_HomDel,Focal Copy Number,CNA,FGFR4
+MTOR_HomDel,Focal Copy Number,CNA,MTOR
+PTCH1_HomDel,Focal Copy Number,CNA,PTCH1
+MET_HomDel,Focal Copy Number,CNA,MET
+FGFR2_HomDel,Focal Copy Number,CNA,FGFR2
+BRCA1_HomDel,Focal Copy Number,CNA,BRCA1
+BRCA2_HomDel,Focal Copy Number,CNA,BRCA2
+IDH2_HomDel,Focal Copy Number,CNA,IDH2
+IDH1_HomDel,Focal Copy Number,CNA,IDH1
+SETD2_HomDel,Focal Copy Number,CNA,SETD2
+FGFR3_HomDel,Focal Copy Number,CNA,FGFR3
+FGFR1_HomDel,Focal Copy Number,CNA,FGFR1
+PTPN11_HomDel,Focal Copy Number,CNA,PTPN11
+TCF7L2_HomDel,Focal Copy Number,CNA,TCF7L2
+KIT_HomDel,Focal Copy Number,CNA,KIT
+FOXA1_HomDel,Focal Copy Number,CNA,FOXA1
+HRAS_HomDel,Focal Copy Number,CNA,HRAS
+RRAS2_HomDel,Focal Copy Number,CNA,RRAS2
+PPP6C_HomDel,Focal Copy Number,CNA,PPP6C
+TP53_HomDel,Focal Copy Number,CNA,TP53
+GNAQ_HomDel,Focal Copy Number,CNA,GNAQ
+ESR1_HomDel,Focal Copy Number,CNA,ESR1
+NTRK2_HomDel,Focal Copy Number,CNA,NTRK2
+STAT3_HomDel,Focal Copy Number,CNA,STAT3
+VHL_HomDel,Focal Copy Number,CNA,VHL
+GNAS_HomDel,Focal Copy Number,CNA,GNAS
+PPP2R1A_HomDel,Focal Copy Number,CNA,PPP2R1A
+MAP2K1_HomDel,Focal Copy Number,CNA,MAP2K1
+TERT_HomDel,Focal Copy Number,CNA,TERT
+SMARCB1_HomDel,Focal Copy Number,CNA,SMARCB1
+SPOP_HomDel,Focal Copy Number,CNA,SPOP
+BCL2_HomDel,Focal Copy Number,CNA,BCL2
+AKT1_HomDel,Focal Copy Number,CNA,AKT1
+EIF1AX_HomDel,Focal Copy Number,CNA,EIF1AX
+NTRK1_HomDel,Focal Copy Number,CNA,NTRK1
+NTRK3_HomDel,Focal Copy Number,CNA,NTRK3
+MYC_HomDel,Focal Copy Number,CNA,MYC
+PMS2_HomDel,Focal Copy Number,CNA,PMS2
+RAF1_HomDel,Focal Copy Number,CNA,RAF1
+KRAS_HomDel,Focal Copy Number,CNA,KRAS
+POLE_HomDel,Focal Copy Number,CNA,POLE
+PIK3R2_HomDel,Focal Copy Number,CNA,PIK3R2
+PIK3R1_HomDel,Focal Copy Number,CNA,PIK3R1
+MYD88_HomDel,Focal Copy Number,CNA,MYD88
+RHOA_HomDel,Focal Copy Number,CNA,RHOA
+IKZF1_HomDel,Focal Copy Number,CNA,IKZF1
+TP63_HomDel,Focal Copy Number,CNA,TP63
+MAPK1_HomDel,Focal Copy Number,CNA,MAPK1
+KDM6A_HomDel,Focal Copy Number,CNA,KDM6A
+BCOR_HomDel,Focal Copy Number,CNA,BCOR
+DICER1_HomDel,Focal Copy Number,CNA,DICER1
+SOS1_HomDel,Focal Copy Number,CNA,SOS1
+CIC_HomDel,Focal Copy Number,CNA,CIC
+NRAS_HomDel,Focal Copy Number,CNA,NRAS
+MLH1_HomDel,Focal Copy Number,CNA,MLH1
+DNMT3A_HomDel,Focal Copy Number,CNA,DNMT3A
+GNA11_HomDel,Focal Copy Number,CNA,GNA11
+AR_HomDel,Focal Copy Number,CNA,AR
+DIS3_HomDel,Focal Copy Number,CNA,DIS3
+BRAF_HomDel,Focal Copy Number,CNA,BRAF
+AKT1_ONCOGENIC,Oncogenic Mutation,Mutation,AKT1_ONCOGENIC
+ALK_ONCOGENIC,Oncogenic Mutation,Mutation,ALK_ONCOGENIC
+APC_ONCOGENIC,Oncogenic Mutation,Mutation,APC_ONCOGENIC
+ARAF_ONCOGENIC,Oncogenic Mutation,Mutation,ARAF_ONCOGENIC
+ARID1A_ONCOGENIC,Oncogenic Mutation,Mutation,ARID1A_ONCOGENIC
+ARID2_ONCOGENIC,Oncogenic Mutation,Mutation,ARID2_ONCOGENIC
+AR_ONCOGENIC,Oncogenic Mutation,Mutation,AR_ONCOGENIC
+ASXL1_ONCOGENIC,Oncogenic Mutation,Mutation,ASXL1_ONCOGENIC
+ATM_ONCOGENIC,Oncogenic Mutation,Mutation,ATM_ONCOGENIC
+B2M_ONCOGENIC,Oncogenic Mutation,Mutation,B2M_ONCOGENIC
+BAP1_ONCOGENIC,Oncogenic Mutation,Mutation,BAP1_ONCOGENIC
+BCL2_ONCOGENIC,Oncogenic Mutation,Mutation,BCL2_ONCOGENIC
+BCOR_ONCOGENIC,Oncogenic Mutation,Mutation,BCOR_ONCOGENIC
+BRAF_ONCOGENIC,Oncogenic Mutation,Mutation,BRAF_ONCOGENIC
+BRCA1_ONCOGENIC,Oncogenic Mutation,Mutation,BRCA1_ONCOGENIC
+BRCA2_ONCOGENIC,Oncogenic Mutation,Mutation,BRCA2_ONCOGENIC
+CARD11_ONCOGENIC,Oncogenic Mutation,Mutation,CARD11_ONCOGENIC
+CBFB_ONCOGENIC,Oncogenic Mutation,Mutation,CBFB_ONCOGENIC
+CBL_ONCOGENIC,Oncogenic Mutation,Mutation,CBL_ONCOGENIC
+CCND1_ONCOGENIC,Oncogenic Mutation,Mutation,CCND1_ONCOGENIC
+CD79B_ONCOGENIC,Oncogenic Mutation,Mutation,CD79B_ONCOGENIC
+CDH1_ONCOGENIC,Oncogenic Mutation,Mutation,CDH1_ONCOGENIC
+CDK12_ONCOGENIC,Oncogenic Mutation,Mutation,CDK12_ONCOGENIC
+CDK4_ONCOGENIC,Oncogenic Mutation,Mutation,CDK4_ONCOGENIC
+CDKN2A_ONCOGENIC,Oncogenic Mutation,Mutation,CDKN2A_ONCOGENIC
+CHEK2_ONCOGENIC,Oncogenic Mutation,Mutation,CHEK2_ONCOGENIC
+CIC_ONCOGENIC,Oncogenic Mutation,Mutation,CIC_ONCOGENIC
+CREBBP_ONCOGENIC,Oncogenic Mutation,Mutation,CREBBP_ONCOGENIC
+CTCF_ONCOGENIC,Oncogenic Mutation,Mutation,CTCF_ONCOGENIC
+CTNNB1_ONCOGENIC,Oncogenic Mutation,Mutation,CTNNB1_ONCOGENIC
+DICER1_ONCOGENIC,Oncogenic Mutation,Mutation,DICER1_ONCOGENIC
+DIS3_ONCOGENIC,Oncogenic Mutation,Mutation,DIS3_ONCOGENIC
+DNMT3A_ONCOGENIC,Oncogenic Mutation,Mutation,DNMT3A_ONCOGENIC
+EGFR_ONCOGENIC,Oncogenic Mutation,Mutation,EGFR_ONCOGENIC
+EIF1AX_ONCOGENIC,Oncogenic Mutation,Mutation,EIF1AX_ONCOGENIC
+EP300_ONCOGENIC,Oncogenic Mutation,Mutation,EP300_ONCOGENIC
+ERBB2_ONCOGENIC,Oncogenic Mutation,Mutation,ERBB2_ONCOGENIC
+ERBB3_ONCOGENIC,Oncogenic Mutation,Mutation,ERBB3_ONCOGENIC
+ERCC2_ONCOGENIC,Oncogenic Mutation,Mutation,ERCC2_ONCOGENIC
+ESR1_ONCOGENIC,Oncogenic Mutation,Mutation,ESR1_ONCOGENIC
+EZH2_ONCOGENIC,Oncogenic Mutation,Mutation,EZH2_ONCOGENIC
+FBXW7_ONCOGENIC,Oncogenic Mutation,Mutation,FBXW7_ONCOGENIC
+FGFR1_ONCOGENIC,Oncogenic Mutation,Mutation,FGFR1_ONCOGENIC
+FGFR2_ONCOGENIC,Oncogenic Mutation,Mutation,FGFR2_ONCOGENIC
+FGFR3_ONCOGENIC,Oncogenic Mutation,Mutation,FGFR3_ONCOGENIC
+FGFR4_ONCOGENIC,Oncogenic Mutation,Mutation,FGFR4_ONCOGENIC
+FLT3_ONCOGENIC,Oncogenic Mutation,Mutation,FLT3_ONCOGENIC
+FOXA1_ONCOGENIC,Oncogenic Mutation,Mutation,FOXA1_ONCOGENIC
+FOXL2_ONCOGENIC,Oncogenic Mutation,Mutation,FOXL2_ONCOGENIC
+FOXO1_ONCOGENIC,Oncogenic Mutation,Mutation,FOXO1_ONCOGENIC
+FOXP1_ONCOGENIC,Oncogenic Mutation,Mutation,FOXP1_ONCOGENIC
+FUBP1_ONCOGENIC,Oncogenic Mutation,Mutation,FUBP1_ONCOGENIC
+GAB2_ONCOGENIC,Oncogenic Mutation,Mutation,GAB2_ONCOGENIC
+GATA3_ONCOGENIC,Oncogenic Mutation,Mutation,GATA3_ONCOGENIC
+GNA11_ONCOGENIC,Oncogenic Mutation,Mutation,GNA11_ONCOGENIC
+GNAQ_ONCOGENIC,Oncogenic Mutation,Mutation,GNAQ_ONCOGENIC
+GNAS_ONCOGENIC,Oncogenic Mutation,Mutation,GNAS_ONCOGENIC
+H3-3A_ONCOGENIC,Oncogenic Mutation,Mutation,H3-3A_ONCOGENIC
+H3C2_ONCOGENIC,Oncogenic Mutation,Mutation,H3C2_ONCOGENIC
+HRAS_ONCOGENIC,Oncogenic Mutation,Mutation,HRAS_ONCOGENIC
+IDH1_ONCOGENIC,Oncogenic Mutation,Mutation,IDH1_ONCOGENIC
+IDH2_ONCOGENIC,Oncogenic Mutation,Mutation,IDH2_ONCOGENIC
+IKZF1_ONCOGENIC,Oncogenic Mutation,Mutation,IKZF1_ONCOGENIC
+INPPL1_ONCOGENIC,Oncogenic Mutation,Mutation,INPPL1_ONCOGENIC
+JAK1_ONCOGENIC,Oncogenic Mutation,Mutation,JAK1_ONCOGENIC
+JAK2_ONCOGENIC,Oncogenic Mutation,Mutation,JAK2_ONCOGENIC
+KDM6A_ONCOGENIC,Oncogenic Mutation,Mutation,KDM6A_ONCOGENIC
+KEAP1_ONCOGENIC,Oncogenic Mutation,Mutation,KEAP1_ONCOGENIC
+KIT_ONCOGENIC,Oncogenic Mutation,Mutation,KIT_ONCOGENIC
+KNSTRN_ONCOGENIC,Oncogenic Mutation,Mutation,KNSTRN_ONCOGENIC
+KRAS_ONCOGENIC,Oncogenic Mutation,Mutation,KRAS_ONCOGENIC
+MAP2K1_ONCOGENIC,Oncogenic Mutation,Mutation,MAP2K1_ONCOGENIC
+MAP2K2_ONCOGENIC,Oncogenic Mutation,Mutation,MAP2K2_ONCOGENIC
+MAPK1_ONCOGENIC,Oncogenic Mutation,Mutation,MAPK1_ONCOGENIC
+MAX_ONCOGENIC,Oncogenic Mutation,Mutation,MAX_ONCOGENIC
+MDM2_ONCOGENIC,Oncogenic Mutation,Mutation,MDM2_ONCOGENIC
+MED12_ONCOGENIC,Oncogenic Mutation,Mutation,MED12_ONCOGENIC
+MET_ONCOGENIC,Oncogenic Mutation,Mutation,MET_ONCOGENIC
+MLH1_ONCOGENIC,Oncogenic Mutation,Mutation,MLH1_ONCOGENIC
+MSH2_ONCOGENIC,Oncogenic Mutation,Mutation,MSH2_ONCOGENIC
+MSH3_ONCOGENIC,Oncogenic Mutation,Mutation,MSH3_ONCOGENIC
+MSH6_ONCOGENIC,Oncogenic Mutation,Mutation,MSH6_ONCOGENIC
+MTOR_ONCOGENIC,Oncogenic Mutation,Mutation,MTOR_ONCOGENIC
+MYCN_ONCOGENIC,Oncogenic Mutation,Mutation,MYCN_ONCOGENIC
+MYC_ONCOGENIC,Oncogenic Mutation,Mutation,MYC_ONCOGENIC
+MYD88_ONCOGENIC,Oncogenic Mutation,Mutation,MYD88_ONCOGENIC
+MYOD1_ONCOGENIC,Oncogenic Mutation,Mutation,MYOD1_ONCOGENIC
+NF1_ONCOGENIC,Oncogenic Mutation,Mutation,NF1_ONCOGENIC
+NFE2L2_ONCOGENIC,Oncogenic Mutation,Mutation,NFE2L2_ONCOGENIC
+NOTCH1_ONCOGENIC,Oncogenic Mutation,Mutation,NOTCH1_ONCOGENIC
+NRAS_ONCOGENIC,Oncogenic Mutation,Mutation,NRAS_ONCOGENIC
+NTRK1_ONCOGENIC,Oncogenic Mutation,Mutation,NTRK1_ONCOGENIC
+NUP93_ONCOGENIC,Oncogenic Mutation,Mutation,NUP93_ONCOGENIC
+PALB2_ONCOGENIC,Oncogenic Mutation,Mutation,PALB2_ONCOGENIC
+PDGFRA_ONCOGENIC,Oncogenic Mutation,Mutation,PDGFRA_ONCOGENIC
+PHF6_ONCOGENIC,Oncogenic Mutation,Mutation,PHF6_ONCOGENIC
+PIK3CA_ONCOGENIC,Oncogenic Mutation,Mutation,PIK3CA_ONCOGENIC
+PIK3CB_ONCOGENIC,Oncogenic Mutation,Mutation,PIK3CB_ONCOGENIC
+PIK3R1_ONCOGENIC,Oncogenic Mutation,Mutation,PIK3R1_ONCOGENIC
+PIK3R2_ONCOGENIC,Oncogenic Mutation,Mutation,PIK3R2_ONCOGENIC
+PIM1_ONCOGENIC,Oncogenic Mutation,Mutation,PIM1_ONCOGENIC
+PMS2_ONCOGENIC,Oncogenic Mutation,Mutation,PMS2_ONCOGENIC
+POLE_ONCOGENIC,Oncogenic Mutation,Mutation,POLE_ONCOGENIC
+POT1_ONCOGENIC,Oncogenic Mutation,Mutation,POT1_ONCOGENIC
+PPM1D_ONCOGENIC,Oncogenic Mutation,Mutation,PPM1D_ONCOGENIC
+PPP2R1A_ONCOGENIC,Oncogenic Mutation,Mutation,PPP2R1A_ONCOGENIC
+PPP6C_ONCOGENIC,Oncogenic Mutation,Mutation,PPP6C_ONCOGENIC
+PTCH1_ONCOGENIC,Oncogenic Mutation,Mutation,PTCH1_ONCOGENIC
+PTEN_ONCOGENIC,Oncogenic Mutation,Mutation,PTEN_ONCOGENIC
+PTPN11_ONCOGENIC,Oncogenic Mutation,Mutation,PTPN11_ONCOGENIC
+RAC1_ONCOGENIC,Oncogenic Mutation,Mutation,RAC1_ONCOGENIC
+RAF1_ONCOGENIC,Oncogenic Mutation,Mutation,RAF1_ONCOGENIC
+RB1_ONCOGENIC,Oncogenic Mutation,Mutation,RB1_ONCOGENIC
+RET_ONCOGENIC,Oncogenic Mutation,Mutation,RET_ONCOGENIC
+RHOA_ONCOGENIC,Oncogenic Mutation,Mutation,RHOA_ONCOGENIC
+RIT1_ONCOGENIC,Oncogenic Mutation,Mutation,RIT1_ONCOGENIC
+ROS1_ONCOGENIC,Oncogenic Mutation,Mutation,ROS1_ONCOGENIC
+RRAS2_ONCOGENIC,Oncogenic Mutation,Mutation,RRAS2_ONCOGENIC
+RXRA_ONCOGENIC,Oncogenic Mutation,Mutation,RXRA_ONCOGENIC
+SF3B1_ONCOGENIC,Oncogenic Mutation,Mutation,SF3B1_ONCOGENIC
+SMAD3_ONCOGENIC,Oncogenic Mutation,Mutation,SMAD3_ONCOGENIC
+SMAD4_ONCOGENIC,Oncogenic Mutation,Mutation,SMAD4_ONCOGENIC
+SMARCA4_ONCOGENIC,Oncogenic Mutation,Mutation,SMARCA4_ONCOGENIC
+SMARCB1_ONCOGENIC,Oncogenic Mutation,Mutation,SMARCB1_ONCOGENIC
+SOS1_ONCOGENIC,Oncogenic Mutation,Mutation,SOS1_ONCOGENIC
+SPOP_ONCOGENIC,Oncogenic Mutation,Mutation,SPOP_ONCOGENIC
+SRSF2_ONCOGENIC,Oncogenic Mutation,Mutation,SRSF2_ONCOGENIC
+STAT3_ONCOGENIC,Oncogenic Mutation,Mutation,STAT3_ONCOGENIC
+STK11_ONCOGENIC,Oncogenic Mutation,Mutation,STK11_ONCOGENIC
+TCF7L2_ONCOGENIC,Oncogenic Mutation,Mutation,TCF7L2_ONCOGENIC
+TERT_ONCOGENIC,Oncogenic Mutation,Mutation,TERT_ONCOGENIC
+TET2_ONCOGENIC,Oncogenic Mutation,Mutation,TET2_ONCOGENIC
+TGFBR1_ONCOGENIC,Oncogenic Mutation,Mutation,TGFBR1_ONCOGENIC
+TGFBR2_ONCOGENIC,Oncogenic Mutation,Mutation,TGFBR2_ONCOGENIC
+TP53_ONCOGENIC,Oncogenic Mutation,Mutation,TP53_ONCOGENIC
+TP63_ONCOGENIC,Oncogenic Mutation,Mutation,TP63_ONCOGENIC
+TSC1_ONCOGENIC,Oncogenic Mutation,Mutation,TSC1_ONCOGENIC
+TSC2_ONCOGENIC,Oncogenic Mutation,Mutation,TSC2_ONCOGENIC
+U2AF1_ONCOGENIC,Oncogenic Mutation,Mutation,U2AF1_ONCOGENIC
+VHL_ONCOGENIC,Oncogenic Mutation,Mutation,VHL_ONCOGENIC
+XPO1_ONCOGENIC,Oncogenic Mutation,Mutation,XPO1_ONCOGENIC
+NTRK2_ONCOGENIC,Oncogenic Mutation,Mutation,NTRK2_ONCOGENIC
+NTRK3_ONCOGENIC,Oncogenic Mutation,Mutation,NTRK3_ONCOGENIC
+PAK5_ONCOGENIC,Oncogenic Mutation,Mutation,PAK5_ONCOGENIC
+PRKCI_ONCOGENIC,Oncogenic Mutation,Mutation,PRKCI_ONCOGENIC
+SETD2_ONCOGENIC,Oncogenic Mutation,Mutation,SETD2_ONCOGENIC
+STK19_ONCOGENIC,Oncogenic Mutation,Mutation,STK19_ONCOGENIC
+BAP1,Any Mutation,Mutation,BAP1
+CD79B,Any Mutation,Mutation,CD79B
+CDK12,Any Mutation,Mutation,CDK12
+CHEK2,Any Mutation,Mutation,CHEK2
+FOXP1,Any Mutation,Mutation,FOXP1
+H3C8,Any Mutation,Mutation,H3C8
+JAK2,Any Mutation,Mutation,JAK2
+MAP2K2,Any Mutation,Mutation,MAP2K2
+NOTCH4,Any Mutation,Mutation,NOTCH4
+PALB2,Any Mutation,Mutation,PALB2
+PHF6,Any Mutation,Mutation,PHF6
+PIM1,Any Mutation,Mutation,PIM1
+POT1,Any Mutation,Mutation,POT1
+PPM1D,Any Mutation,Mutation,PPM1D
+RAD54L,Any Mutation,Mutation,RAD54L
+SRSF2,Any Mutation,Mutation,SRSF2
+STAG2,Any Mutation,Mutation,STAG2
+BAP1_TRUNC,Truncating Mutation,Mutation,BAP1
+CD79B_TRUNC,Truncating Mutation,Mutation,CD79B
+CDK12_TRUNC,Truncating Mutation,Mutation,CDK12
+CHEK2_TRUNC,Truncating Mutation,Mutation,CHEK2
+FOXP1_TRUNC,Truncating Mutation,Mutation,FOXP1
+H3C8_TRUNC,Truncating Mutation,Mutation,H3C8
+JAK2_TRUNC,Truncating Mutation,Mutation,JAK2
+MAP2K2_TRUNC,Truncating Mutation,Mutation,MAP2K2
+NOTCH4_TRUNC,Truncating Mutation,Mutation,NOTCH4
+PALB2_TRUNC,Truncating Mutation,Mutation,PALB2
+PHF6_TRUNC,Truncating Mutation,Mutation,PHF6
+PIM1_TRUNC,Truncating Mutation,Mutation,PIM1
+POT1_TRUNC,Truncating Mutation,Mutation,POT1
+PPM1D_TRUNC,Truncating Mutation,Mutation,PPM1D
+RAD54L_TRUNC,Truncating Mutation,Mutation,RAD54L
+SRSF2_TRUNC,Truncating Mutation,Mutation,SRSF2
+STAG2_TRUNC,Truncating Mutation,Mutation,STAG2
+BAP1_hotspot,Gene Specific Hotspot,Hotspots,BAP1
+CD79B_hotspot,Gene Specific Hotspot,Hotspots,CD79B
+CDK12_hotspot,Gene Specific Hotspot,Hotspots,CDK12
+CHEK2_hotspot,Gene Specific Hotspot,Hotspots,CHEK2
+FOXP1_hotspot,Gene Specific Hotspot,Hotspots,FOXP1
+MAP2K2_hotspot,Gene Specific Hotspot,Hotspots,MAP2K2
+PIM1_hotspot,Gene Specific Hotspot,Hotspots,PIM1
+PPM1D_hotspot,Gene Specific Hotspot,Hotspots,PPM1D
+SRSF2_hotspot,Gene Specific Hotspot,Hotspots,SRSF2
+STAG2_hotspot,Gene Specific Hotspot,Hotspots,STAG2
+BAP1.E31del,Allele Specific Hotspot,Hotspots,BAP1
+BAP1.K25_D34delinsN,Allele Specific Hotspot,Hotspots,BAP1
+BAP1.K25_Q28del,Allele Specific Hotspot,Hotspots,BAP1
+BAP1.Y33del,Allele Specific Hotspot,Hotspots,BAP1
+CD79B.X185_splice,Allele Specific Hotspot,Hotspots,CD79B
+CD79B.Y197D,Allele Specific Hotspot,Hotspots,CD79B
+CD79B.Y197S,Allele Specific Hotspot,Hotspots,CD79B
+CDK12.R890H,Allele Specific Hotspot,Hotspots,CDK12
+CHEK2.R346C,Allele Specific Hotspot,Hotspots,CHEK2
+CHEK2.R346G,Allele Specific Hotspot,Hotspots,CHEK2
+CHEK2.R346H,Allele Specific Hotspot,Hotspots,CHEK2
+CHEK2.R346S,Allele Specific Hotspot,Hotspots,CHEK2
+FOXP1.R514C,Allele Specific Hotspot,Hotspots,FOXP1
+FOXP1.R514H,Allele Specific Hotspot,Hotspots,FOXP1
+FOXP1.S448L,Allele Specific Hotspot,Hotspots,FOXP1
+FOXP1.X511_splice,Allele Specific Hotspot,Hotspots,FOXP1
+MAP2K2.F57L,Allele Specific Hotspot,Hotspots,MAP2K2
+MAP2K2.F57V,Allele Specific Hotspot,Hotspots,MAP2K2
+PIM1.G28D,Allele Specific Hotspot,Hotspots,PIM1
+PIM1.Q37H,Allele Specific Hotspot,Hotspots,PIM1
+PIM1.S97N,Allele Specific Hotspot,Hotspots,PIM1
+PIM1.S97R,Allele Specific Hotspot,Hotspots,PIM1
+PPM1D.E525*,Allele Specific Hotspot,Hotspots,PPM1D
+SRSF2.P95H,Allele Specific Hotspot,Hotspots,SRSF2
+SRSF2.P95L,Allele Specific Hotspot,Hotspots,SRSF2
+SRSF2.P95R,Allele Specific Hotspot,Hotspots,SRSF2
+SRSF2.P95_R102del,Allele Specific Hotspot,Hotspots,SRSF2
+SRSF2.P95_R117del,Allele Specific Hotspot,Hotspots,SRSF2
+SRSF2.Y92_H99del,Allele Specific Hotspot,Hotspots,SRSF2
+STAG2.R216*,Allele Specific Hotspot,Hotspots,STAG2
+STAG2.R216Q,Allele Specific Hotspot,Hotspots,STAG2
+JAK2_Amp,Focal Copy Number,CNA,JAK2
+CDK12_Amp,Focal Copy Number,CNA,CDK12
+FOXP1_Amp,Focal Copy Number,CNA,FOXP1
+RAD54L_Amp,Focal Copy Number,CNA,RAD54L
+H3C8_Amp,Focal Copy Number,CNA,H3C8
+NOTCH4_Amp,Focal Copy Number,CNA,NOTCH4
+PPM1D_Amp,Focal Copy Number,CNA,PPM1D
+SRSF2_Amp,Focal Copy Number,CNA,SRSF2
+CHEK2_Amp,Focal Copy Number,CNA,CHEK2
+PALB2_Amp,Focal Copy Number,CNA,PALB2
+PHF6_Amp,Focal Copy Number,CNA,PHF6
+CD79B_Amp,Focal Copy Number,CNA,CD79B
+MAP2K2_Amp,Focal Copy Number,CNA,MAP2K2
+PIM1_Amp,Focal Copy Number,CNA,PIM1
+STAG2_Amp,Focal Copy Number,CNA,STAG2
+POT1_Amp,Focal Copy Number,CNA,POT1
+BAP1_Amp,Focal Copy Number,CNA,BAP1
+JAK2_HomDel,Focal Copy Number,CNA,JAK2
+CDK12_HomDel,Focal Copy Number,CNA,CDK12
+FOXP1_HomDel,Focal Copy Number,CNA,FOXP1
+RAD54L_HomDel,Focal Copy Number,CNA,RAD54L
+H3C8_HomDel,Focal Copy Number,CNA,H3C8
+NOTCH4_HomDel,Focal Copy Number,CNA,NOTCH4
+PPM1D_HomDel,Focal Copy Number,CNA,PPM1D
+SRSF2_HomDel,Focal Copy Number,CNA,SRSF2
+CHEK2_HomDel,Focal Copy Number,CNA,CHEK2
+PALB2_HomDel,Focal Copy Number,CNA,PALB2
+PHF6_HomDel,Focal Copy Number,CNA,PHF6
+CD79B_HomDel,Focal Copy Number,CNA,CD79B
+MAP2K2_HomDel,Focal Copy Number,CNA,MAP2K2
+PIM1_HomDel,Focal Copy Number,CNA,PIM1
+STAG2_HomDel,Focal Copy Number,CNA,STAG2
+POT1_HomDel,Focal Copy Number,CNA,POT1
+BAP1_HomDel,Focal Copy Number,CNA,BAP1
+H3C8_ONCOGENIC,Oncogenic Mutation,Mutation,H3C8_ONCOGENIC
+NOTCH4_ONCOGENIC,Oncogenic Mutation,Mutation,NOTCH4_ONCOGENIC
+RAD54L_ONCOGENIC,Oncogenic Mutation,Mutation,RAD54L_ONCOGENIC
+STAG2_ONCOGENIC,Oncogenic Mutation,Mutation,STAG2_ONCOGENIC
+ACAA,Substitution Count,Signature,ACAA
+ACAC,Substitution Count,Signature,ACAC
+ACAG,Substitution Count,Signature,ACAG
+ACAT,Substitution Count,Signature,ACAT
+CCAA,Substitution Count,Signature,CCAA
+CCAC,Substitution Count,Signature,CCAC
+CCAG,Substitution Count,Signature,CCAG
+CCAT,Substitution Count,Signature,CCAT
+GCAA,Substitution Count,Signature,GCAA
+GCAC,Substitution Count,Signature,GCAC
+GCAG,Substitution Count,Signature,GCAG
+GCAT,Substitution Count,Signature,GCAT
+TCAA,Substitution Count,Signature,TCAA
+TCAC,Substitution Count,Signature,TCAC
+TCAG,Substitution Count,Signature,TCAG
+TCAT,Substitution Count,Signature,TCAT
+ACGA,Substitution Count,Signature,ACGA
+ACGC,Substitution Count,Signature,ACGC
+ACGG,Substitution Count,Signature,ACGG
+ACGT,Substitution Count,Signature,ACGT
+CCGA,Substitution Count,Signature,CCGA
+CCGC,Substitution Count,Signature,CCGC
+CCGG,Substitution Count,Signature,CCGG
+CCGT,Substitution Count,Signature,CCGT
+GCGA,Substitution Count,Signature,GCGA
+GCGC,Substitution Count,Signature,GCGC
+GCGG,Substitution Count,Signature,GCGG
+GCGT,Substitution Count,Signature,GCGT
+TCGA,Substitution Count,Signature,TCGA
+TCGC,Substitution Count,Signature,TCGC
+TCGG,Substitution Count,Signature,TCGG
+TCGT,Substitution Count,Signature,TCGT
+ACTA,Substitution Count,Signature,ACTA
+ACTC,Substitution Count,Signature,ACTC
+ACTG,Substitution Count,Signature,ACTG
+ACTT,Substitution Count,Signature,ACTT
+CCTA,Substitution Count,Signature,CCTA
+CCTC,Substitution Count,Signature,CCTC
+CCTG,Substitution Count,Signature,CCTG
+CCTT,Substitution Count,Signature,CCTT
+GCTA,Substitution Count,Signature,GCTA
+GCTC,Substitution Count,Signature,GCTC
+GCTG,Substitution Count,Signature,GCTG
+GCTT,Substitution Count,Signature,GCTT
+TCTA,Substitution Count,Signature,TCTA
+TCTC,Substitution Count,Signature,TCTC
+TCTG,Substitution Count,Signature,TCTG
+TCTT,Substitution Count,Signature,TCTT
+ATAA,Substitution Count,Signature,ATAA
+ATAC,Substitution Count,Signature,ATAC
+ATAG,Substitution Count,Signature,ATAG
+ATAT,Substitution Count,Signature,ATAT
+CTAA,Substitution Count,Signature,CTAA
+CTAC,Substitution Count,Signature,CTAC
+CTAG,Substitution Count,Signature,CTAG
+CTAT,Substitution Count,Signature,CTAT
+GTAA,Substitution Count,Signature,GTAA
+GTAC,Substitution Count,Signature,GTAC
+GTAG,Substitution Count,Signature,GTAG
+GTAT,Substitution Count,Signature,GTAT
+TTAA,Substitution Count,Signature,TTAA
+TTAC,Substitution Count,Signature,TTAC
+TTAG,Substitution Count,Signature,TTAG
+TTAT,Substitution Count,Signature,TTAT
+ATCA,Substitution Count,Signature,ATCA
+ATCC,Substitution Count,Signature,ATCC
+ATCG,Substitution Count,Signature,ATCG
+ATCT,Substitution Count,Signature,ATCT
+CTCA,Substitution Count,Signature,CTCA
+CTCC,Substitution Count,Signature,CTCC
+CTCG,Substitution Count,Signature,CTCG
+CTCT,Substitution Count,Signature,CTCT
+GTCA,Substitution Count,Signature,GTCA
+GTCC,Substitution Count,Signature,GTCC
+GTCG,Substitution Count,Signature,GTCG
+GTCT,Substitution Count,Signature,GTCT
+TTCA,Substitution Count,Signature,TTCA
+TTCC,Substitution Count,Signature,TTCC
+TTCG,Substitution Count,Signature,TTCG
+TTCT,Substitution Count,Signature,TTCT
+ATGA,Substitution Count,Signature,ATGA
+ATGC,Substitution Count,Signature,ATGC
+ATGG,Substitution Count,Signature,ATGG
+ATGT,Substitution Count,Signature,ATGT
+CTGA,Substitution Count,Signature,CTGA
+CTGC,Substitution Count,Signature,CTGC
+CTGG,Substitution Count,Signature,CTGG
+CTGT,Substitution Count,Signature,CTGT
+GTGA,Substitution Count,Signature,GTGA
+GTGC,Substitution Count,Signature,GTGC
+GTGG,Substitution Count,Signature,GTGG
+GTGT,Substitution Count,Signature,GTGT
+TTGA,Substitution Count,Signature,TTGA
+TTGC,Substitution Count,Signature,TTGC
+TTGG,Substitution Count,Signature,TTGG
+TTGT,Substitution Count,Signature,TTGT
+ALK_fusion,Intergenic Fusion,Fusion,ALK
+BRAF_fusion,Intergenic Fusion,Fusion,BRAF
+EGFR_SV,Intragenic Fusion,Fusion,EGFR
+ETV6_fusion,Intergenic Fusion,Fusion,ETV6
+EWSR1_fusion,Intergenic Fusion,Fusion,EWSR1
+FGFR2_fusion,Intergenic Fusion,Fusion,FGFR2
+FGFR3_SV,Intragenic Fusion,Fusion,FGFR3
+FGFR3_fusion,Intergenic Fusion,Fusion,FGFR3
+MET_SV,Intragenic Fusion,Fusion,MET
+NTRK1_fusion,Intergenic Fusion,Fusion,NTRK1
+NTRK2_fusion,Intergenic Fusion,Fusion,NTRK2
+NTRK3_fusion,Intergenic Fusion,Fusion,NTRK3
+PAX8_fusion,Intergenic Fusion,Fusion,PAX8
+RET_fusion,Intergenic Fusion,Fusion,RET
+ROS1_fusion,Intergenic Fusion,Fusion,ROS1
+STK11_SV,Intragenic Fusion,Fusion,STK11
+STK11_fusion,Intergenic Fusion,Fusion,STK11
+TMPRSS2_fusion,Intergenic Fusion,Fusion,TMPRSS2
+Sig_Age,Signature Calculation,Signature,Sig_Age
+Sig_APOBEC,Signature Calculation,Signature,Sig_APOBEC
+Sig_BRCA,Signature Calculation,Signature,Sig_BRCA
+Sig_Smoking,Signature Calculation,Signature,Sig_Smoking
+Sig_MMR,Signature Calculation,Signature,Sig_MMR
+Sig_UV,Signature Calculation,Signature,Sig_UV
+Sig_TMZ,Signature Calculation,Signature,Sig_TMZ
+Sig_POLE,Signature Calculation,Signature,Sig_POLE
+NOTCH_PATHWAY,Other (Pathway),Other,NOTCH_PATHWAY
+CELL_CYCLE_PATHWAY,Other (Pathway),Other,CELL_CYCLE_PATHWAY
+MYC_PATHWAY,Other (Pathway),Other,MYC_PATHWAY
+DDR_PATHWAY,Other (Pathway),Other,DDR_PATHWAY
+WNT_PATHWAY,Other (Pathway),Other,WNT_PATHWAY
+EPIGENETIC_PATHWAY,Other (Pathway),Other,EPIGENETIC_PATHWAY
+HIPPO_PATHWAY,Other (Pathway),Other,HIPPO_PATHWAY
+NRF2_PATHWAY,Other (Pathway),Other,NRF2_PATHWAY
+PI3K_PATHWAY,Other (Pathway),Other,PI3K_PATHWAY
+TGF_BETA_PATHWAY,Other (Pathway),Other,TGF_BETA_PATHWAY
+RTK_RAS_PATHWAY,Other (Pathway),Other,RTK_RAS_PATHWAY
+TP53_PATHWAY,Other (Pathway),Other,TP53_PATHWAY

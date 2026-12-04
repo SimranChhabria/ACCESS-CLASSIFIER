@@ -1,0 +1,37 @@
+ Integers,Cancer_Type
+ 0,Adrenocortical.Carcinoma
+ 1,Bladder.Cancer
+ 2,Breast.Cancer
+ 3,Cholangiocarcinoma
+ 4,Colorectal.Cancer
+ 5,Cutaneous.Squamous.Cell.Carcinoma
+ 6,Endometrial.Cancer
+ 7,Esophagogastric.Cancer
+ 8,Gallbladder.Cancer
+ 9,Gastrointestinal.Neuroendocrine.Tumor
+10,Gastrointestinal.Stromal.Tumor
+11,Germ.Cell.Tumor
+12,Glioma
+13,HPV_Ano-Genital.Cancer
+14,Head.and.Neck.Squamous.Cell.Cancer
+15,Hepatocellular.Carcinoma
+16,Lung.Neuroendocrine.Tumor
+17,Malignant.Peripheral.Nerve.Sheath.Tumor
+18,Melanoma
+19,Merkel.Cell.Carcinoma
+20,Mesothelioma
+21,Neuroblastoma
+22,Non.Small.Cell.Lung.Cancer
+23,Ovarian.Cancer
+24,Pancreatic.Cancer
+25,Pancreatic.Neuroendocrine.Tumor
+26,Prostate.Cancer
+27,Renal.Cell.Cancer
+28,Retinoblastoma
+29,Salivary.Gland.Cancer
+30,Sarcoma.NOS
+31,Sex.Cord.Stromal.Tumor
+32,Small.Cell.Lung.Cancer
+33,Thymic.Tumor
+34,Thyroid.Cancer
+35,Uveal.Melanoma
